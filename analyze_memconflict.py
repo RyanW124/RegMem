@@ -25,6 +25,7 @@ import matplotlib.pyplot as plt
 # under 3:1 on the surface, so every series also has its own marker and summary.md gives the numbers).
 # Line style = the midterm's RegMem reject policies.
 STYLE = {'extract': ('(a) append-only', '#2a78d6', '-', 'o'),
+         'extract-exc': ('(a+) append-only + condition facts', '#2a78d6', '--', 'v'),
          'summarize': ('(b) unverified consolidation', '#eb6834', '-', 's'),
          'regmem': ('(c) RegMem', '#1baf7a', '-', '^'),
          'regmem-append': ('(c) RegMem, append on reject', '#1baf7a', '--', '^'),
