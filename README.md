@@ -67,3 +67,8 @@ state. Timestamps are UTC. Relative output paths resolve from the working direct
 Errored runs save the completed events plus exception type/message before reraising;
 operations or partial verifier results that never returned cannot be recorded.
 File-writing errors propagate. Logs contain the supplied memory and evidence.
+
+## Benchmarks
+
+See [HaluMem-Medium evaluation](HALUMEM.md) for the session-by-session runner,
+Slurm command, and official scoring handoff.
