@@ -1,6 +1,5 @@
 """Wrapper for LLMs."""
 
-
 from typing import TypeVar
 
 import torch
@@ -8,7 +7,6 @@ import outlines
 from outlines import Generator
 from pydantic import BaseModel
 from transformers import AutoModelForCausalLM, AutoTokenizer
-
 
 T = TypeVar("T", bound=BaseModel)
 
@@ -113,11 +111,14 @@ class LLM:
     ) -> list[str]:
         prompts = [self._format_prompt(system_prompt, p) for p in user_prompts]
 
-        outputs = self._run_batched(lambda chunk: self.outlines_model.batch(
-            chunk,
-            max_new_tokens=self.max_new_tokens,
-            temperature=self.temperature,
-        ), prompts)
+        outputs = self._run_batched(
+            lambda chunk: self.outlines_model.batch(
+                chunk,
+                max_new_tokens=self.max_new_tokens,
+                temperature=self.temperature,
+            ),
+            prompts,
+        )
         return [output.strip() for output in outputs]
 
     @torch.inference_mode()
@@ -130,11 +131,14 @@ class LLM:
         prompts = [self._format_prompt(system_prompt, p) for p in user_prompts]
         generator = self._generator(schema)
 
-        responses = self._run_batched(lambda chunk: generator.batch(
-            chunk,
-            max_new_tokens=self.max_new_tokens,
-            temperature=self.temperature,
-        ), prompts)
+        responses = self._run_batched(
+            lambda chunk: generator.batch(
+                chunk,
+                max_new_tokens=self.max_new_tokens,
+                temperature=self.temperature,
+            ),
+            prompts,
+        )
         return [schema.model_validate_json(r) for r in responses]
 
     def _run_batched(self, run, prompts: list[str]) -> list[str]:
@@ -142,7 +146,7 @@ class LLM:
         # exceed GPU memory. On out-of-memory, halve the chunk size and retry the same chunk.
         outputs, start, size = [], 0, self.batch_size
         while start < len(prompts):
-            chunk = prompts[start:start + size]
+            chunk = prompts[start : start + size]
             try:
                 outputs.extend(run(chunk))
             except torch.cuda.OutOfMemoryError:
