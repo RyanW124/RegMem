@@ -13,12 +13,12 @@ from copy import deepcopy
 from dataclasses import asdict
 from pathlib import Path
 
-from regmem import ConsolidationEngine, Consolidator, RegressionGenerator, SuiteCurator, TransitionChecker, Verifier
-from regmem.proposer import apply_memory_operations
+from regmem import ConsolidationEngine, Consolidator, MemoryTester, RegressionGenerator, SuiteCurator, TransitionChecker, Verifier
+from regmem.proposer import apply_memory_operations, clean_operations
 from regmem.regression import apply_regression_operations
-from regmem.typedefs import (DecisionCase, MemoryItem, MemoryOperation, MemoryState, RegressionSuite,
+from regmem.typedefs import (DecisionCase, ExceptionTest, MemoryItem, MemoryOperation, MemoryState, RegressionSuite,
                              RegressionSuiteOperation)
-from run_memconflict import ANSWER_SYSTEM_PROMPT, answer_prompt, load_llm, memory_tokens, trim
+from run_memconflict import ANSWER_SYSTEM_PROMPT, NoProbes, answer_prompt, load_llm, memory_tokens, trim
 
 
 DATA_REVISION = "cb04336aa1b732d4b24f5186c552456b4099806e"
@@ -108,12 +108,40 @@ def cached_probes(args, llm, user, sessions, path):
     return cache
 
 
-class FrozenProbes:
-    def __init__(self):
-        self.operations = []
-
-    def propose(self, suite, evidence):
-        return list(self.operations)
+def cached_exceptions(args, llm, user, sessions, path):
+    """Cache session-only condition facts once for RegMem and append-only control."""
+    evidence_hashes = [digest(session_evidence(s)) for s in sessions]
+    session_hashes = [digest(json.dumps(s, ensure_ascii=False, sort_keys=True)) for s in sessions]
+    config = {"uuid": user["uuid"], "model": args.model, "seed": args.seed,
+              "data_revision": DATA_REVISION}
+    if path.exists() and not args.overwrite:
+        cache = json.loads(path.read_text(encoding="utf-8"))
+        common = min(len(cache.get("sessions", [])), len(sessions))
+        if (cache.get("config") != config or
+                cache.get("evidence_hashes", [])[:common] != evidence_hashes[:common] or
+                cache.get("session_hashes", [])[:common] != session_hashes[:common]):
+            raise ValueError(f"{path} belongs to different data or settings; use --overwrite")
+    else:
+        cache = {"config": config, "evidence_hashes": [], "session_hashes": [],
+                 "sessions": [], "errors": []}
+    if (len(cache["sessions"]) != len(cache["evidence_hashes"]) or
+            len(cache["sessions"]) != len(cache["session_hashes"])):
+        raise ValueError(f"Incomplete exception cache: {path}")
+    tester = MemoryTester(llm)
+    for cycle in range(len(cache["sessions"]), len(sessions)):
+        try:
+            tests = ([] if sessions[cycle].get("is_generated_qa_session", False)
+                     else tester.write_exceptions(session_evidence(sessions[cycle])))
+        except ValueError as error:
+            cache["errors"].append({"cycle": cycle, "error": f"{type(error).__name__}: {error}"})
+            tests = []
+        cache["sessions"].append([test.model_dump() for test in tests])
+        cache["evidence_hashes"].append(evidence_hashes[cycle])
+        cache["session_hashes"].append(session_hashes[cycle])
+        write_json_atomic(path, cache)
+        print(f"[exceptions inst{args.instance}] session {cycle + 1}/{len(sessions)}: "
+              f"{len(tests)} conditions", flush=True)
+    return [[ExceptionTest(**test) for test in row] for row in cache["sessions"][:len(sessions)]]
 
 
 def memory_from_dict(value):
@@ -183,23 +211,31 @@ def official_user(user, sessions, rows):
     return result
 
 
-def run_arm(args, arm, budget, llm, user, sessions, cache, out):
+def run_arm(args, arm, budget, llm, user, sessions, cache, exceptions, out):
     name = f"{arm}_b{budget}" if budget else arm
     path = out / "arms" / f"inst{args.instance}_{name}.jsonl"
     official_path = out / "official" / f"inst{args.instance}_{name}.json"
     count = lambda memory: memory_tokens(llm, memory)
-    consolidator, verifier, frozen = Consolidator(llm), Verifier(llm), FrozenProbes()
+    consolidator, verifier = Consolidator(llm), Verifier(llm)
+    regmem = arm == "regmem"
     engine = ConsolidationEngine(
-        consolidator, frozen, verifier, max_repairs=args.max_repairs,
-        curator=SuiteCurator(llm) if arm == "regmem" else None,
+        consolidator, NoProbes(), verifier, max_repairs=args.max_repairs,
+        curator=SuiteCurator(llm) if regmem else None,
         transition_checker=TransitionChecker(llm) if arm == "trustmem" else None,
         token_budget=budget or None, count_tokens=count,
-        test_budget=budget // args.tokens_per_test if budget and arm == "regmem" else None)
-    config = {"uuid": user["uuid"], "data": str(Path(args.data).resolve()), "model": args.model,
+        test_budget=budget // args.tokens_per_test if budget and regmem else None,
+        tester=MemoryTester(llm) if regmem else None,
+        keep_new_facts=arm in ("regmem", "trustmem"))
+    exception_digest = (digest(json.dumps([[test.model_dump() for test in row] for row in exceptions],
+                                         ensure_ascii=False, sort_keys=True))
+                        if arm in ("extract-exc", "regmem") else None)
+    config = {"protocol_version": 2, "uuid": user["uuid"],
+              "data": str(Path(args.data).resolve()), "model": args.model,
               "seed": args.seed, "budget": budget, "arm": arm, "sessions": len(sessions),
               "evidence_hashes": cache["evidence_hashes"][:len(sessions)],
               "session_hashes": cache["session_hashes"][:len(sessions)],
               "probe_operations": cache["sessions"][:len(sessions)],
+              "exception_digest": exception_digest,
               "max_repairs": args.max_repairs, "tokens_per_test": args.tokens_per_test,
               "batch_size": args.batch_size, "max_new_tokens": args.max_new_tokens}
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -214,20 +250,29 @@ def run_arm(args, arm, budget, llm, user, sessions, cache, out):
         raise ValueError(f"{path} has more cycles than requested")
     memory = memory_from_dict(rows[-1]["memory_state"]) if rows else MemoryState()
     gate = suite_from_dict(rows[-1]["gate_state"]) if rows else RegressionSuite()
-    generated_count = sum(len(ops) for ops in cache["sessions"][:len(rows)])
+    shared = RegressionSuite()
+    for operations in cache["sessions"][:len(rows)]:
+        shared = apply_regression_operations(shared, [RegressionSuiteOperation(**op) for op in operations])
     with path.open("a", encoding="utf-8") as log:
         for cycle in range(len(rows), len(sessions)):
             session = sessions[cycle]
             evidence = session_evidence(session)
+            consolidator.extractions[evidence] = [MemoryOperation(**op) for op in cache["extractions"][cycle]]
+            if engine.tester is not None:
+                engine.tester.exceptions[evidence] = exceptions[cycle]
+            shared = apply_regression_operations(
+                shared, [RegressionSuiteOperation(**op) for op in cache["sessions"][cycle]])
             start = time.monotonic()
             before = deepcopy(memory)
-            frozen.operations = [RegressionSuiteOperation(**op) for op in cache["sessions"][cycle]] if arm == "regmem" else []
-            generated_count += len(cache["sessions"][cycle])
             row = {"cycle": cycle, "start_time": session.get("start_time")}
             try:
-                if arm == "extract":
+                if arm in ("extract", "extract-exc"):
                     operations = [MemoryOperation(**op) for op in cache["extractions"][cycle]]
                     memory = apply_memory_operations(memory, operations)
+                    if arm == "extract-exc":
+                        extra = [MemoryOperation(action="WRITE", target_id=None, content=test.fact)
+                                 for test in exceptions[cycle]]
+                        memory = apply_memory_operations(memory, clean_operations(memory, extra))
                     row["status"] = "appended"
                 else:
                     result = engine.consolidate(memory, gate, evidence, save_run=args.save_traces,
@@ -236,7 +281,9 @@ def run_arm(args, arm, budget, llm, user, sessions, cache, out):
                                failed_test_ids=result.verification.failed_test_ids, **result.blocking)
                     gate = result.suite
                     if result.accepted:
-                        memory, row["status"] = result.memory, "accepted"
+                        memory = result.memory
+                        row["status"] = ("new_facts_only" if result.blocking.get("new_facts_only")
+                                         else "accepted")
                     elif arm == "summarize":
                         memory = apply_memory_operations(memory, result.operations)
                         row["status"] = "over_budget"
@@ -250,7 +297,6 @@ def run_arm(args, arm, budget, llm, user, sessions, cache, out):
                             memory, [MemoryOperation(**op) for op in cache["extractions"][cycle]])
                     except Exception as fallback_error:
                         row["fallback_error"] = f"{type(fallback_error).__name__}: {fallback_error}"
-            gate.next_id = generated_count
             memory, row["trimmed_items"] = trim(memory, budget, count)
             row["ingest_ms"] = round((time.monotonic() - start) * 1000, 1)
             row["extracted_memories"] = changed_items(before, memory)
@@ -263,8 +309,16 @@ def run_arm(args, arm, budget, llm, user, sessions, cache, out):
             except Exception as error:
                 row["eval_error"] = f"{type(error).__name__}: {error}"
                 answers = ["unknown"] * len(questions)
+            if cycle == len(sessions) - 1 and shared.tests:
+                try:
+                    diagnostic = verifier.verify(memory, shared)
+                    row["probe_pass_rate"] = (sum(result.passed for result in diagnostic.results) /
+                                               len(diagnostic.results))
+                except Exception as error:
+                    row["probe_eval_error"] = f"{type(error).__name__}: {error}"
             row.update(qa_answers=answers, memory_state=asdict(memory), gate_state=asdict(gate),
                        memory_tokens=count(memory), gate_size=len(gate.tests),
+                       gate_exceptions=sum(test.id.startswith("e") for test in gate.tests),
                        seconds=round(time.monotonic() - start, 1))
             log.write(json.dumps(row, ensure_ascii=False) + "\n")
             log.flush()
@@ -280,7 +334,7 @@ def main(argv=None):
     parser.add_argument("--data", default="data/halumem/HaluMem-Medium.jsonl")
     parser.add_argument("--instance", type=int, required=True, help="zero-based user row in the HaluMem JSONL")
     parser.add_argument("--arm", nargs="+", required=True,
-                        choices=["probes", "extract", "summarize", "regmem", "trustmem"])
+                        choices=["probes", "extract", "extract-exc", "summarize", "regmem", "trustmem"])
     parser.add_argument("--budget", nargs="+", type=int, default=[2000], help="memory token caps; 0 means no cap")
     parser.add_argument("--model", default="Qwen/Qwen3-8B", help="HF model ID, or stub for a GPU-free smoke run")
     parser.add_argument("--out", default="results/halumem")
@@ -338,10 +392,14 @@ def main(argv=None):
     if (cache.get("evidence_hashes", [])[:len(sessions)] != hashes or
             cache.get("session_hashes", [])[:len(sessions)] != session_hashes):
         parser.error(f"{cache_path} does not match selected sessions")
+    needs_exceptions = {"extract-exc", "regmem"} & set(args.arm)
+    exceptions = (cached_exceptions(args, llm, user, sessions,
+                                    out / "exceptions" / f"inst{args.instance}.json")
+                  if needs_exceptions else [])
     for budget in args.budget:
         for arm in args.arm:
             if arm != "probes":
-                run_arm(args, arm, budget, llm, user, sessions, cache, out)
+                run_arm(args, arm, budget, llm, user, sessions, cache, exceptions, out)
 
 
 if __name__ == "__main__":

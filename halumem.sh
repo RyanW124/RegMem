@@ -8,7 +8,7 @@
 #SBATCH -o %x-%j.out
 
 # Submit from the RegMem checkout with an already prepared Python environment.
-# Example: sbatch --array=0-19 halumem.sh --arm probes extract summarize regmem --budget 2000
+# Example: sbatch --array=0-19 halumem.sh --arm probes extract extract-exc summarize regmem trustmem --budget 2000
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:-$PWD}"
 if [[ -n ${SLURM_ARRAY_TASK_ID:-} ]]; then
