@@ -10,12 +10,22 @@ repair patches and are checked against the same frozen suite again. Acceptance
 requires every test the current memory passes to still pass; new tests join the
 suite only if the accepted memory passes them.
 
+New facts come from the evidence alone and are added in code; the model only edits older
+items. Code also drops repeated or invalid operations and turns a REVISE that shares no
+content word with its item into a WRITE, so it cannot overwrite an unrelated fact.
+
 Optional engine arguments: `token_budget` (with `count_tokens`) makes a candidate
 over the budget fail the check, so repair has to compress. `curator=SuiteCurator(llm)`
 with `test_budget` revises tests whose changeable fact the evidence updates and prunes
 the suite to `test_budget` before the proposal, so it can never drop a test to let a
 candidate pass. `transition_checker=TransitionChecker(llm)` adds a TrustMem-style
-review of each update (coverage, preservation, faithfulness).
+review of each update (coverage, preservation, faithfulness). `tester=MemoryTester(llm)`
+writes tests tied to one memory item each: a test joins only if it passes on memory and
+fails once code deletes that item. It blocks an update only when that item was changed or
+removed. The tester also finds conditions and exceptions in the evidence and adds the ones
+memory cannot answer. `keep_new_facts=True` retries a rejected update with its new facts
+alone, making room by dropping the oldest items no test needs. `mutation_score.py` deletes
+random facts from saved memories and reports how many deletions the suite catches.
 
 ```python
 from regmem import ConsolidationEngine, Consolidator, RegressionGenerator, Verifier

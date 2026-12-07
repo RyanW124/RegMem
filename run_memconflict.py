@@ -2,11 +2,15 @@
 
   probes     generate the shared probe suite once (first k per session that the session's own extraction
              passes) and cache that extraction -> {out}/probes/inst{i}.json
-  extract    arm (a), append-only: replays each session's cached extraction (empty memory, so WRITE-only)
-  summarize  arm (b), unverified consolidation: Consolidator output applied every session
-  regmem     arm (c): cumulative regression suite gate; a rejected update rolls back
-  trustmem   arm (d): TrustMem-style check of each transition (old memory, session, candidate); a rejected
-             update rolls back
+  extract      arm (a), append-only: replays each session's cached extraction (empty memory, so WRITE-only)
+  extract-exc  arm (a) plus the condition and exception facts RegMem's test writer finds, with no tests
+  summarize    arm (b), unverified consolidation: Consolidator output applied every session
+  regmem       arm (c): cumulative suite of tests tied to memory items (MemoryTester) gates every update
+  trustmem     arm (d): TrustMem-style check of each transition (old memory, session, candidate)
+
+Arms (b) to (d) start from the same cached extraction; the model only edits older items. A rejected update
+is retried with its new facts alone (regmem, trustmem), then rolls back. The shared probe suite measures
+every arm and is not in RegMem's suite. Condition facts are written once -> {out}/exceptions/inst{i}.json.
 
 Each arm runs once per --budget (0 = no cap). Under a budget the consolidator is told it, a candidate over
 it fails the check (so repair has to compress), and as a last resort any memory still over it drops its
@@ -27,12 +31,14 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-from regmem import ConsolidationEngine, Consolidator, RegressionGenerator, SuiteCurator, TransitionChecker, Verifier
-from regmem.proposer import apply_memory_operations
+from regmem import (ConsolidationEngine, Consolidator, MemoryTester, RegressionGenerator, SuiteCurator,
+                    TransitionChecker, Verifier)
+from regmem.proposer import apply_memory_operations, clean_operations
 from regmem.regression import apply_regression_operations
-from regmem.typedefs import (ConsolidationOutput, JudgeResult, MemoryOperation, MemoryState, RegressionSuite,
-                             RegressionSuiteOperation, RegressionSuiteOutput, SuiteEdit, SuiteEditOutput,
-                             TransitionVerdict)
+from regmem.typedefs import (ConsolidationOutput, ExceptionTest, ExceptionTestOutput, ItemTest, ItemTestOutput,
+                             JudgeResult, MemoryEditOutput, MemoryMerge, MemoryOperation, MemoryPrune,
+                             MemoryState, RegressionSuite, RegressionSuiteOperation, RegressionSuiteOutput,
+                             RepairOutput, SuiteEdit, SuiteEditOutput, TransitionVerdict)
 
 # Answer and judge prompts from MemConflict (github.com/TaoZhen1110/MemConflict: Evaluation/eval_memzero.py,
 # Evaluation/eval_scoring.py), with the white-box retrieval inputs and metrics removed.
@@ -120,13 +126,10 @@ def session_evidence(session):
     return f"[Session date: {session.get('Date')}]\n" + '\n'.join(lines)
 
 
-class CachedProbes:
-    """Stands in for RegressionGenerator so every arm is measured on the identical probe suite."""
-    def __init__(self, ops_by_evidence):
-        self.ops_by_evidence = ops_by_evidence
-
+class NoProbes:
+    """Stands in for RegressionGenerator: the shared probes only measure, and MemoryTester writes RegMem's tests."""
     def propose(self, suite, evidence):
-        return self.ops_by_evidence.get(evidence, [])  # arms without tests get none
+        return []
 
 
 def extract(consolidator, memory, evidence):
@@ -157,7 +160,7 @@ class StubLLM:
         if schema is RegressionSuiteOutput:
             return schema(operations=[RegressionSuiteOperation(action='WRITE', target_id=None, query=f'stub probe {roll}.{n}?',
                                                                expected_answer=f'stub {roll}.{n}') for n in range(4)])
-        if schema is ConsolidationOutput:
+        if schema in (ConsolidationOutput, RepairOutput):
             payload = json.loads(prompt)
             if any({'expected_answer', 'reason'} & set(f) for f in payload.get('failed_checks', [])):
                 raise SystemExit('gold answer leaked into the repair payload')  # not caught by the runner
@@ -168,6 +171,21 @@ class StubLLM:
             if roll >= 97:  # an invalid op now and then, to exercise error handling
                 ops.append(MemoryOperation(action='REVISE', target_id='no-such-id', content='x'))
             return schema(operations=ops)
+        if schema is MemoryEditOutput:
+            payload = json.loads(prompt)
+            prunes = [MemoryPrune(reason='stub minor', target_id=x['id']) for x in payload['memory'][:roll % 4]]
+            if roll >= 95:
+                prunes.append(MemoryPrune(reason='stub bad id', target_id='999999'))
+            merges = [MemoryMerge(target_id=payload['memory'][-1]['id'], content=f'unrelated {roll}')] if roll < 40 else []
+            return schema(merges=merges if payload['memory'] else [], prunes=prunes)
+        if schema is ItemTestOutput:
+            return schema(tests=[ItemTest(target_id=x['id'], query=f"stub item {x['content'][:40]}?", expected_answer='stub')
+                                 for x in json.loads(prompt)['items'][:3]]
+                          + [ItemTest(target_id='999999', query='stub?', expected_answer='stub')])
+        if schema is ExceptionTestOutput:
+            said = json.loads(prompt)['conversation'][-60:]
+            return schema(tests=[ExceptionTest(fact=said, query=f'When does stub {roll} apply?', expected_answer='stub'),
+                                 ExceptionTest(fact='Ungrounded copied prompt example', query='x?', expected_answer='y')])
         if schema is SuiteEditOutput:
             payload = json.loads(prompt)
             old = [t for t in payload['tests'] if not t['new']]
@@ -176,8 +194,8 @@ class StubLLM:
             edits += [SuiteEdit(reason='stub minor', target_id=t['id'], action='PRUNE', expected_answer=None)
                       for t in payload['tests'][1:1 + max(0, extra - 1)]]  # one short, to exercise the fallback
             if roll >= 95:
-                edits.append(SuiteEdit(reason='stub bad id', target_id='no-such-id', action='PRUNE', expected_answer=None))
-            return schema(edits=edits)
+                edits.append(SuiteEdit(reason='stub bad id', target_id='x999999', action='PRUNE', expected_answer=None))
+            return schema(edits=edits[:6])
         if schema is TransitionVerdict:
             return schema(problems=['stub: a new fact is missing'] if roll < 30 else [])
         if schema is JudgeResult:
@@ -243,27 +261,55 @@ def make_probes(args, llm, instance, sessions, path):
     print(f'wrote {path} ({len(suite.tests)} probes, {len(errors)} errored sessions)')
 
 
-def run_arm(args, arm, budget, llm, instance, sessions, probes, out):
+def load_exceptions(args, llm, sessions, out):
+    """Condition and exception facts per session, written once so every arm that uses them gets the same ones."""
+    path = out / 'exceptions' / f'inst{args.instance}.json'
+    if path.exists():
+        cached = json.loads(path.read_text())
+        if cached['model'] == args.model and len(cached['sessions']) >= len(sessions):
+            return [[ExceptionTest(**t) for t in tests] for tests in cached['sessions'][:len(sessions)]]
+    tester, per_session = MemoryTester(llm), []
+    for c, session in enumerate(sessions):
+        try:
+            per_session.append(tester.write_exceptions(session_evidence(session)))
+        except ValueError as error:  # malformed JSON costs this session's exceptions, not the run
+            per_session.append([])
+            print(f'[exceptions inst{args.instance}] session {c + 1}: {type(error).__name__}: {error}', flush=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({'model': args.model, 'sessions': [[t.model_dump() for t in tests] for tests in per_session]},
+                               ensure_ascii=False, indent=1))
+    print(f'wrote {path} ({sum(map(len, per_session))} exceptions)', flush=True)
+    return per_session
+
+
+def run_arm(args, arm, budget, llm, instance, sessions, probes, exceptions, out):
     name = f'{arm}_b{budget}' if budget else arm  # uncapped runs keep the midterm names
     trace_dir = out / 'traces' / f'inst{args.instance}_{name}'
     ops_by_cycle = [[RegressionSuiteOperation(**op) for op in ops] for ops in probes['sessions'][:len(sessions)]]
     cached = probes.get('extractions')  # probes files from the midterm have none: extract live instead
-    consolidator, verifier = Consolidator(llm), Verifier(llm)
+    evidences = [session_evidence(s) for s in sessions]
+    facts = {e: [MemoryOperation(**op) for op in ops] for e, ops in zip(evidences, cached or [])}
+    consolidator, verifier = Consolidator(llm, facts), Verifier(llm)
 
     def count(memory):
         return memory_tokens(llm, memory)
 
     def append_session(memory, c, evidence):
-        if cached is None:
-            return extract(consolidator, memory, evidence)
-        return apply_memory_operations(memory, [MemoryOperation(**op) for op in cached[c]])
+        memory = (extract(consolidator, memory, evidence) if cached is None
+                  else apply_memory_operations(memory, [MemoryOperation(**op) for op in cached[c]]))
+        if arm == 'extract-exc':
+            memory = apply_memory_operations(memory, clean_operations(memory, [
+                MemoryOperation(content=t.fact, action='WRITE', target_id=None) for t in exceptions[c]]))
+        return memory
 
-    tests = CachedProbes({session_evidence(s): ops for s, ops in zip(sessions, ops_by_cycle)} if arm == 'regmem' else {})
-    engine = ConsolidationEngine(consolidator, tests, verifier, max_repairs=args.max_repairs,
-                                 curator=SuiteCurator(llm) if arm == 'regmem' else None,
+    regmem = arm == 'regmem'
+    engine = ConsolidationEngine(consolidator, NoProbes(), verifier, max_repairs=args.max_repairs,
+                                 curator=SuiteCurator(llm) if regmem else None,
                                  transition_checker=TransitionChecker(llm) if arm == 'trustmem' else None,
                                  token_budget=budget or None, count_tokens=count,
-                                 test_budget=budget // args.tokens_per_test if budget and arm == 'regmem' else None)
+                                 test_budget=budget // args.tokens_per_test if budget and regmem else None,
+                                 tester=MemoryTester(llm, dict(zip(evidences, exceptions))) if regmem else None,
+                                 keep_new_facts=arm in ('regmem', 'trustmem'))
     memory, gate, shared, issued_static = MemoryState(), RegressionSuite(), RegressionSuite(), []
     path = out / 'arms' / f'inst{args.instance}_{name}.jsonl'
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -271,11 +317,11 @@ def run_arm(args, arm, budget, llm, instance, sessions, probes, out):
         log.write(json.dumps({'header': True, 'arm': arm, 'budget': budget, 'test_budget': engine.test_budget,
                               'args': vars(args), 'instance_id': instance.get('ID'), 'n_sessions': len(sessions)}) + '\n')
         for c, session in enumerate(sessions):
-            evidence, ops, start = session_evidence(session), ops_by_cycle[c], time.time()
+            evidence, ops, start = evidences[c], ops_by_cycle[c], time.time()
             shared = apply_regression_operations(shared, ops)
             row = {'cycle': c, 'session_id': session.get('Session_ID'), 'date': session.get('Date')}
             try:
-                if arm == 'extract':
+                if arm.startswith('extract'):
                     memory, row['status'] = append_session(memory, c, evidence), 'appended'
                 else:
                     result = engine.consolidate(memory, gate, evidence, save_run=True, output_dir=trace_dir)
@@ -283,9 +329,10 @@ def run_arm(args, arm, budget, llm, instance, sessions, probes, out):
                                failed_test_ids=result.verification.failed_test_ids, **result.blocking)
                     gate = result.suite
                     if result.accepted:
-                        memory, row['status'] = result.memory, 'accepted'
+                        memory = result.memory
+                        row['status'] = 'new_facts_only' if result.blocking.get('new_facts_only') else 'accepted'
                     elif arm == 'summarize':  # nothing checks content, so only the budget failed: trim below
-                        memory, row['status'] = apply_memory_operations(memory, result.operations), 'over_budget'
+                        memory, row['status'] = apply_memory_operations(result.memory, result.operations), 'over_budget'
                     else:  # roll back: keep the previous memory
                         row['status'] = 'rejected'
             except Exception as error:  # malformed or invalid LLM output must not end the run
@@ -295,7 +342,6 @@ def run_arm(args, arm, budget, llm, instance, sessions, probes, out):
                         memory = append_session(memory, c, evidence)
                     except Exception as fallback_error:
                         row['fallback_error'] = f'{type(fallback_error).__name__}: {fallback_error}'
-            gate.next_id = shared.next_id  # keep gate test ids equal to shared-suite ids, even after errors
             memory, row['trimmed_items'] = trim(memory, budget, count)
             checkpoint = (c + 1) % args.checkpoint_every == 0 or c == len(sessions) - 1
             questions = session.get('Session_Questions') or []
@@ -312,7 +358,10 @@ def run_arm(args, arm, budget, llm, instance, sessions, probes, out):
                 row['eval_error'] = f'{type(error).__name__}: {error}'
             row.update(checkpoint=checkpoint, memory=[asdict(x) for x in memory.items],
                        memory_tokens=memory_tokens(llm, memory), gate_size=len(gate.tests),
+                       gate_exceptions=sum(t.id.startswith('e') for t in gate.tests),
                        shared_size=len(shared.tests), seconds=round(time.time() - start, 1))
+            if checkpoint:
+                row['gate'] = [asdict(t) for t in gate.tests]
             log.write(json.dumps(row, ensure_ascii=False) + '\n')
             log.flush()
             print(f"[{name} inst{args.instance}] cycle {c + 1}/{len(sessions)} {row['status']}"
@@ -325,7 +374,7 @@ def run_arm(args, arm, budget, llm, instance, sessions, probes, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('--arm', required=True, nargs='+', choices=['probes', 'extract', 'summarize', 'regmem', 'trustmem'],
+    parser.add_argument('--arm', required=True, nargs='+', choices=['probes', 'extract', 'extract-exc', 'summarize', 'regmem', 'trustmem'],
                         help='one or more, run in one process (startup costs minutes on the cluster)')
     parser.add_argument('--budget', type=int, nargs='+', default=[0],
                         help='memory token budgets; each arm runs once per budget (0 = no cap)')
@@ -365,9 +414,11 @@ def main():
             raise SystemExit(f'{probes_path} covers {len(probes["sessions"])} sessions; rerun --arm probes')
         if probes['args']['model'] != args.model:
             print(f"warning: probes were generated with {probes['args']['model']}, these arms run {args.model}")
+        needs_exceptions = {'extract-exc', 'regmem'} & set(arms)
+        exceptions = load_exceptions(args, llm, sessions, out) if needs_exceptions else []
         for budget in args.budget:
             for arm in arms:
-                run_arm(args, arm, budget, llm, instance, sessions, probes, out)
+                run_arm(args, arm, budget, llm, instance, sessions, probes, exceptions, out)
 
 
 if __name__ == '__main__':
