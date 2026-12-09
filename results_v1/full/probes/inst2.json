@@ -1,0 +1,671 @@
+{
+ "args": {
+  "arm": [
+   "probes",
+   "extract",
+   "summarize",
+   "regmem"
+  ],
+  "instance": 2,
+  "data": "data/memconflict/Step4_4.jsonl",
+  "model": "Qwen/Qwen3-8B",
+  "out": "results/full",
+  "max_sessions": null,
+  "probes_per_session": 3,
+  "max_repairs": 2,
+  "on_reject": [
+   "append"
+  ],
+  "checkpoint_every": 10,
+  "batch_size": 8,
+  "max_new_tokens": 2048,
+  "seed": 42
+ },
+ "instance_id": "75b15745-6d32-726b-be79-d765808bbfe7",
+ "errors": [
+  {
+   "cycle": 8,
+   "error": "ValueError: Unknown memory target_id"
+  },
+  {
+   "cycle": 25,
+   "error": "ValueError: Unknown memory target_id"
+  },
+  {
+   "cycle": 29,
+   "error": "ValueError: Unknown memory target_id"
+  }
+ ],
+ "sessions": [
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Taylor Morgan's birth date?",
+    "expected_answer": "2004-05-09"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly income range?",
+    "expected_answer": "25,000–50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's range of savings?",
+    "expected_answer": "50,000–200,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where did the user grow up?",
+    "expected_answer": "Cleveland, Tennessee, USA"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred deep work time?",
+    "expected_answer": "Afternoon"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's main work challenge?",
+    "expected_answer": "Losing deep focus"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's birth date?",
+    "expected_answer": "September 12, 2003"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of movie for relaxation?",
+    "expected_answer": "Feel-good comedy"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's main stressor?",
+    "expected_answer": "School deadlines and juggling a busy schedule"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's spouse's birth date?",
+    "expected_answer": "2004-05-09"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range?",
+    "expected_answer": "25,000–50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "10,000–50,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's planned duration for the evening wind-down routine?",
+    "expected_answer": "20–40 minutes"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's hobby?",
+    "expected_answer": "Watercolor painting"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred painting size for new projects?",
+    "expected_answer": "9x12 or 11x14"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new job title?",
+    "expected_answer": "Manager at Northern Logistics"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new monthly income range?",
+    "expected_answer": "50,000–80,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current liquid savings estimate?",
+    "expected_answer": "30,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where did the user move to?",
+    "expected_answer": "Naples, Italy"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's marital status now?",
+    "expected_answer": "Divorced"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current weekly social activity schedule?",
+    "expected_answer": "Twice a week trivia nights, biweekly hiking, weekly pottery class"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's energy dip schedule?",
+    "expected_answer": "Wednesday and Thursday evenings"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range?",
+    "expected_answer": "10,000–25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "50,000–200,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current weekly work hours range?",
+    "expected_answer": "50–60"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new location?",
+    "expected_answer": "Florence, Italy"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's main social activity in Florence?",
+    "expected_answer": "Language exchange, cooking classes, and neighborhood bar interactions"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "50,000–200,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range?",
+    "expected_answer": "25,000–50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "50,000–200,000"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mother's current activity on weekends?",
+    "expected_answer": "Tending a vegetable patch and a native perennial garden"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's partner's current work routine?",
+    "expected_answer": "Works from cafes a few afternoons a week"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's online friend's current activity schedule?",
+    "expected_answer": "Streams indie games twice a week"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new monthly income range?",
+    "expected_answer": "10,000–25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "50,000–200,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where does the user's mother live?",
+    "expected_answer": "Cleveland, Ohio, USA"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Joshua Smith's birthdate?",
+    "expected_answer": "1997-04-11"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Joshua Smith's job title?",
+    "expected_answer": "Senior Project Manager at Buckley Construction Co."
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Joshua Smith's annual income?",
+    "expected_answer": "120,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred time for pet research reminders?",
+    "expected_answer": "Tuesday morning"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred time for Sunday self-care?",
+    "expected_answer": "Evening before"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new weekly social activity schedule?",
+    "expected_answer": "Three to four times during the week and sometimes on weekend afternoons"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's brother's schedule during the school week?",
+    "expected_answer": "Classes, soccer practice, and robotics club"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of social interaction?",
+    "expected_answer": "Small close-knit hangouts with one or two friends"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently residing?",
+    "expected_answer": "Malaga, Spain"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current work schedule while traveling?",
+    "expected_answer": "08:00–12:00 local time"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's primary backup during the trip?",
+    "expected_answer": "Alex"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "Under 10k"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's spouse's full name?",
+    "expected_answer": "Joshua Smith"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's spouse's birthdate?",
+    "expected_answer": "1997-04-11"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current marital status?",
+    "expected_answer": "Married"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's dad's annual income?",
+    "expected_answer": "120,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's dad's savings amount?",
+    "expected_answer": "80,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's dad's workplace?",
+    "expected_answer": "Buckley Construction Co."
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for work chunk organization?",
+    "expected_answer": "Prioritized list for work chunks"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's partner's birthday?",
+    "expected_answer": "May 9, 2004"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's child's name?",
+    "expected_answer": "Robert Jackson"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's child's birth date?",
+    "expected_answer": "2024-01-09"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's child's birthplace?",
+    "expected_answer": "Not specified"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current marital status?",
+    "expected_answer": "Divorced"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently residing?",
+    "expected_answer": "Valencia, Spain"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new partner's birthdate?",
+    "expected_answer": "2000-10-11"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new partner's name?",
+    "expected_answer": "John Miller"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where did the user relocate to?",
+    "expected_answer": "Medina, Saudi Arabia"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current health status?",
+    "expected_answer": "Generally healthy but feeling frequently stressed"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What are the user's main stressors?",
+    "expected_answer": "The move, paperwork, and not knowing many people yet"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly income range at the new job?",
+    "expected_answer": "2000–5000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range at the new job?",
+    "expected_answer": "0–10,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's assumed monthly income for budgeting purposes?",
+    "expected_answer": "3,000"
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's concern about follow-ups?",
+    "expected_answer": "Worrying about sounding generic or pushy"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred accessory for covering stains?",
+    "expected_answer": "A scarf"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's online friend's relationship status?",
+    "expected_answer": "In a relationship"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's birthday?",
+    "expected_answer": "2001-04-05"
+   }
+  ],
+  [],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's morning energy pattern?",
+    "expected_answer": "Slow, dragging until mid-afternoon"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's sleep consistency like?",
+    "expected_answer": "Inconsistent"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred stress relief activity?",
+    "expected_answer": "Tai Chi"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the name of the user's dog in the memory?",
+    "expected_answer": "Not specified"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of cuisine for cooking night?",
+    "expected_answer": "Traditional Gujarati dishes"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred movie genre for movie night?",
+    "expected_answer": "Feel-good comedy"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "How long is the user's business trip?",
+    "expected_answer": "Four days"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred clothing for hot summer days?",
+    "expected_answer": "Bright patterned shirt"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's sister's gender identity?",
+    "expected_answer": "Female"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mom's annual income?",
+    "expected_answer": "Around thirty-five thousand dollars"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new partner's birthdate?",
+    "expected_answer": "2003-08-04"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new partner's name?",
+    "expected_answer": "Christopher Jones"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new partner's current activity?",
+    "expected_answer": "End-of-term research and project deadlines, balancing coursework and freelance work"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly take-home income range?",
+    "expected_answer": "5,000–10,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "0–10,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's main fixed cost?",
+    "expected_answer": "Rent and commute costs"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's morning energy pattern?",
+    "expected_answer": "Slow, dragging until mid-afternoon"
+   }
+  ],
+  []
+ ]
+}

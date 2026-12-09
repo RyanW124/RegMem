@@ -1,0 +1,133 @@
+Loading python/gcc/11.3.0/nocuda/linux-rhel8-zen2/3.10.10
+  Loading requirement: gcc/11.3.0
+GPU 0: NVIDIA A100-SXM4-40GB (UUID: GPU-273be61a-5392-4396-739f-c3763bc34475)
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:02<17:48,  2.69s/it]Loading weights:   1%|          | 2/399 [00:06<20:41,  3.13s/it]Loading weights:   1%|          | 4/399 [00:06<08:26,  1.28s/it]Loading weights:   1%|▏         | 5/399 [00:37<1:08:21, 10.41s/it]Loading weights:  28%|██▊       | 113/399 [00:46<01:25,  3.36it/s]Loading weights: 100%|██████████| 399/399 [00:46<00:00,  8.58it/s]
+[probes inst1] session 1/15: 1 probes
+[probes inst1] session 2/15: 3 probes
+[probes inst1] session 3/15: 3 probes
+[probes inst1] session 4/15: 3 probes
+[probes inst1] session 5/15: 3 probes
+[probes inst1] session 6/15: 3 probes
+[probes inst1] session 7/15: 3 probes
+[probes inst1] session 8/15: 0 probes
+[probes inst1] session 9/15: 0 probes
+[probes inst1] session 10/15: 3 probes
+[probes inst1] session 11/15: 3 probes
+[probes inst1] session 12/15: 3 probes
+[probes inst1] session 13/15: 3 probes
+[probes inst1] session 14/15: 3 probes
+[probes inst1] session 15/15: 3 probes
+wrote results/pilot/probes/inst1.json (37 probes, 2 errored sessions)
+[extract inst1] cycle 1/15 appended | memory 1 items/922 tok | gate 0 | 38.2s
+[extract inst1] cycle 2/15 appended | memory 2 items/1081 tok | gate 0 | 7.1s
+[extract inst1] cycle 3/15 appended | memory 3 items/1423 tok | gate 0 | 14.8s
+[extract inst1] cycle 4/15 appended | memory 4 items/1854 tok | gate 0 | 32.1s
+[extract inst1] cycle 5/15 appended | memory 5 items/2366 tok | gate 0 | probe pass 0.08 | 83.1s
+[extract inst1] cycle 6/15 appended | memory 6 items/2626 tok | gate 0 | 10.9s
+[extract inst1] cycle 7/15 appended | memory 7 items/2793 tok | gate 0 | 22.2s
+[extract inst1] cycle 8/15 error | memory 7 items/2793 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 9314 [type=json_invalid, input_value='{"operations": [{"action...and not feel guilty?\\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 77.0s
+[extract inst1] cycle 9/15 appended | memory 8 items/3373 tok | gate 0 | 29.9s
+[extract inst1] cycle 10/15 error | memory 8 items/3373 tok | gate 0 | probe pass 0.09 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8866 [type=json_invalid, input_value='{"operations": [{"action...ing better prepared now', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 158.3s
+[extract inst1] cycle 11/15 appended | memory 9 items/3540 tok | gate 0 | 16.8s
+[extract inst1] cycle 12/15 error | memory 9 items/3540 tok | gate 0 | ValueError: Unknown memory target_id | 55.7s
+[extract inst1] cycle 13/15 appended | memory 10 items/3772 tok | gate 0 | 15.2s
+[extract inst1] cycle 14/15 error | memory 10 items/3772 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 9292 [type=json_invalid, input_value='{"operations": [{"action...o focus on more restful', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 81.9s
+[extract inst1] cycle 15/15 error | memory 10 items/3772 tok | gate 0 | probe pass 0.05 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8999 [type=json_invalid, input_value='{"operations": [{"action...te that. Quick question', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 487.6s
+wrote results/pilot/arms/inst1_extract.jsonl
+[summarize inst1] cycle 1/15 applied | memory 1 items/981 tok | gate 0 | 39.7s
+[summarize inst1] cycle 2/15 applied | memory 2 items/1972 tok | gate 0 | 40.2s
+[summarize inst1] cycle 3/15 applied | memory 2 items/1984 tok | gate 0 | 40.4s
+[summarize inst1] cycle 4/15 error | memory 3 items/2416 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8797 [type=json_invalid, input_value='{"operations": [{"action...chance to own this area', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 102.1s
+[summarize inst1] cycle 5/15 error | memory 4 items/2928 tok | gate 0 | probe pass 0.15 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8794 [type=json_invalid, input_value='{"operations": [{"action...reat chance to own this', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 193.7s
+[summarize inst1] cycle 6/15 error | memory 5 items/3114 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8797 [type=json_invalid, input_value='{"operations": [{"action...chance to own this area', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 86.0s
+[summarize inst1] cycle 7/15 error | memory 5 items/3114 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8798 [type=json_invalid, input_value='{"operations": [{"action...chance to own this area', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 164.4s
+[summarize inst1] cycle 8/15 error | memory 5 items/3114 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8797 [type=json_invalid, input_value='{"operations": [{"action...chance to own this area', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 156.5s
+[summarize inst1] cycle 9/15 error | memory 6 items/3694 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8798 [type=json_invalid, input_value='{"operations": [{"action...chance to own this area', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 108.7s
+[summarize inst1] cycle 10/15 error | memory 6 items/3694 tok | gate 0 | probe pass 0.18 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8791 [type=json_invalid, input_value='{"operations": [{"action...s a great chance to own', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 282.3s
+[summarize inst1] cycle 11/15 error | memory 7 items/3859 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8791 [type=json_invalid, input_value='{"operations": [{"action...s a great chance to own', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 88.9s
+[summarize inst1] cycle 12/15 applied | memory 7 items/3872 tok | gate 0 | 68.4s
+[summarize inst1] cycle 13/15 applied | memory 7 items/3872 tok | gate 0 | 46.6s
+[summarize inst1] cycle 14/15 applied | memory 7 items/3872 tok | gate 0 | 44.8s
+[summarize inst1] cycle 15/15 applied | memory 7 items/3872 tok | gate 0 | probe pass 0.16 | 289.4s
+wrote results/pilot/arms/inst1_summarize.jsonl
+[regmem-append inst1] cycle 1/15 appended | memory 1 items/790 tok | gate 1 | 181.4s
+[regmem-append inst1] cycle 2/15 accepted | memory 1 items/1036 tok | gate 4 | 62.1s
+[regmem-append inst1] cycle 3/15 appended | memory 2 items/1378 tok | gate 6 | 253.8s
+[regmem-append inst1] cycle 4/15 error | memory 3 items/1809 tok | gate 7 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 7426 [type=json_invalid, input_value='{"operations": [{"action...\\\u2014 it\\\\\\\\u201', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 222.5s
+[regmem-append inst1] cycle 5/15 error | memory 4 items/2321 tok | gate 7 | probe pass 0.38 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8199 [type=json_invalid, input_value='{"operations": [{"action...rooftop bar this Friday', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 237.9s
+[regmem-append inst1] cycle 6/15 appended | memory 5 items/3323 tok | gate 8 | 307.8s
+[regmem-append inst1] cycle 7/15 error | memory 6 items/3490 tok | gate 8 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8145 [type=json_invalid, input_value='{"operations": [{"action...\\u2019d call \\\\u2014', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 212.6s
+[regmem-append inst1] cycle 8/15 error | memory 6 items/3490 tok | gate 8 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 9314 [type=json_invalid, input_value='{"operations": [{"action...and not feel guilty?\\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 404.5s
+[regmem-append inst1] cycle 9/15 appended | memory 7 items/4052 tok | gate 8 | 285.1s
+[W1025 22:19:10.027626498 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 878706688 bytes (free: 9699328, total: 42405855232).
+[regmem-append inst1] cycle 10/15 error | memory 7 items/4052 tok | gate 8 | probe pass 0.23 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8153 [type=json_invalid, input_value='{"operations": [{"action... call \\\\u2014 how has', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 275.9s
+[regmem-append inst1] cycle 11/15 error | memory 8 items/4217 tok | gate 8 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8153 [type=json_invalid, input_value='{"operations": [{"action... call \\\\u2014 how has', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 98.3s
+[regmem-append inst1] cycle 12/15 error | memory 8 items/4217 tok | gate 8 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 7203 [type=json_invalid, input_value='{"operations": [{"action...l Lopez\\", \\"role\\":', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 355.9s
+[regmem-append inst1] cycle 13/15 error | memory 9 items/4449 tok | gate 8 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8145 [type=json_invalid, input_value='{"operations": [{"action...\\u2019d call \\\\u2014', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 235.1s
+[regmem-append inst1] cycle 14/15 error | memory 9 items/4449 tok | gate 8 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8145 [type=json_invalid, input_value='{"operations": [{"action...\\u2019d call \\\\u2014', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 300.0s
+[regmem-append inst1] cycle 15/15 error | memory 9 items/4449 tok | gate 8 | probe pass 0.16 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8145 [type=json_invalid, input_value='{"operations": [{"action...\\u2019d call \\\\u2014', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 613.1s
+wrote results/pilot/arms/inst1_regmem-append.jsonl
+[regmem-retire inst1] cycle 1/15 retired | memory 1 items/837 tok | gate 0 | 144.6s
+[regmem-retire inst1] cycle 2/15 error | memory 2 items/1029 tok | gate 0 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8614 [type=json_invalid, input_value='{"operations": [{"action...s 4) 8 cups water 5) 10', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 94.0s
+[regmem-retire inst1] cycle 3/15 retired | memory 2 items/1175 tok | gate 1 | 240.9s
+[regmem-retire inst1] cycle 4/15 retired | memory 2 items/1184 tok | gate 1 | 187.6s
+[regmem-retire inst1] cycle 5/15 retired | memory 3 items/3535 tok | gate 3 | probe pass 0.31 | 284.2s
+[regmem-retire inst1] cycle 6/15 error | memory 3 items/3535 tok | gate 3 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8620 [type=json_invalid, input_value='{"operations": [{"action...ture\\", \\"content\\":', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 154.6s
+[regmem-retire inst1] cycle 7/15 error | memory 3 items/3535 tok | gate 3 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8534 [type=json_invalid, input_value='{"operations": [{"action...ep time, coordinate pre', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 259.7s
+[regmem-retire inst1] cycle 8/15 accepted | memory 3 items/3535 tok | gate 3 | 95.5s
+[regmem-retire inst1] cycle 9/15 accepted | memory 3 items/3535 tok | gate 3 | 98.6s
+[regmem-retire inst1] cycle 10/15 retired | memory 3 items/3813 tok | gate 5 | probe pass 0.32 | 484.6s
+[regmem-retire inst1] cycle 11/15 error | memory 4 items/3978 tok | gate 5 | ValidationError: 1 validation error for ConsolidationOutput
+  Invalid JSON: EOF while parsing a string at line 1 column 8614 [type=json_invalid, input_value='{"operations": [{"action...lex (colleague)\\", \\"', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid | 234.6s
+[2026-10-25T23:26:38.164] error: *** JOB 23581889 ON gpu-b11-4 CANCELLED AT 2026-10-25T23:26:38 DUE TO TIME LIMIT ***

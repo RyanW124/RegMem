@@ -1,0 +1,803 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "sessions": [
+  [
+   {
+    "fact": "User drinks iced oolong tea mid-afternoon when in the studio or after fieldwork.",
+    "query": "When does the user drink iced oolong tea?",
+    "expected_answer": "When in the studio or after fieldwork"
+   },
+   {
+    "fact": "User uses a phone status of 'In field - limited reception, back at 1pm. For urgent issues, text 'URGENT'.' during fieldwork.",
+    "query": "What phone status does the user use during fieldwork?",
+    "expected_answer": "In field - limited reception, back at 1pm. For urgent issues, text 'URGENT'"
+   },
+   {
+    "fact": "User has a standing afternoon meeting some days that lacks an agenda and runs long.",
+    "query": "When does the user have a standing afternoon meeting?",
+    "expected_answer": "Some days"
+   }
+  ],
+  [
+   {
+    "fact": "User uses heat packs when their back feels tight.",
+    "query": "When does the user use heat packs?",
+    "expected_answer": "When their back feels tight"
+   },
+   {
+    "fact": "User prefers to work from the couch with a laptop.",
+    "query": "Where does the user usually work from?",
+    "expected_answer": "From the couch with a laptop"
+   },
+   {
+    "fact": "User uses phone reminders for stretches.",
+    "query": "How does the user stay on track with stretches?",
+    "expected_answer": "By using phone reminders"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers walking-distance options for healthcare services.",
+    "query": "What distance does the user prefer for healthcare services?",
+    "expected_answer": "Walking distance"
+   },
+   {
+    "fact": "User prefers budget-friendly events and activities.",
+    "query": "What type of events does the user prefer?",
+    "expected_answer": "Budget-friendly"
+   },
+   {
+    "fact": "User prefers accessible venues for events and activities.",
+    "query": "What accessibility preference does the user have for events?",
+    "expected_answer": "Accessible"
+   }
+  ],
+  [
+   {
+    "fact": "User invites Sophie for a quick route on the bike.",
+    "query": "When does the user invite Sophie for a bike ride?",
+    "expected_answer": "When cycling in the evenings"
+   },
+   {
+    "fact": "User sends a short 'how's it going' message after locking up the bike.",
+    "query": "What triggers the user to send a check-in message?",
+    "expected_answer": "After locking up the bike"
+   },
+   {
+    "fact": "User prefers spontaneous stops with Sophie.",
+    "query": "How does the user prefer to meet Sophie?",
+    "expected_answer": "Spontaneously"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers a breathable gym tank for on-deck work and relaxation.",
+    "query": "What clothing does the user prefer for on-deck work and relaxation?",
+    "expected_answer": "Breathable gym tank"
+   },
+   {
+    "fact": "User keeps savings liquid to cover travel and shipyard visits.",
+    "query": "Why does the user keep savings liquid?",
+    "expected_answer": "To cover travel and shipyard visits"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers to cook on weeknights.",
+    "query": "When does the user prefer to cook?",
+    "expected_answer": "On weeknights"
+   },
+   {
+    "fact": "User likes to cook spicy and comforting food after a long day.",
+    "query": "What type of food does the user like to cook after a long day?",
+    "expected_answer": "Spicy and comforting food"
+   },
+   {
+    "fact": "User sometimes feels pressure from family expectations about settling down.",
+    "query": "When does the user feel pressure from family expectations?",
+    "expected_answer": "When family talks about settling down"
+   }
+  ],
+  [
+   {
+    "fact": "User mentions their back pain when sitting for long periods.",
+    "query": "When does the user experience back pain?",
+    "expected_answer": "After sitting for long periods"
+   },
+   {
+    "fact": "User prefers low-impact activities for dates.",
+    "query": "What type of activities does the user prefer for dates?",
+    "expected_answer": "Low-impact activities"
+   }
+  ],
+  [
+   {
+    "fact": "User uses romantic movies for escapism when feeling like they need to escape.",
+    "query": "When does the user use romantic movies for escapism?",
+    "expected_answer": "When feeling like they need to escape"
+   },
+   {
+    "fact": "User drinks espresso every morning to keep up with their busy schedule.",
+    "query": "When does the user drink espresso?",
+    "expected_answer": "Every morning"
+   },
+   {
+    "fact": "User sends a voice note to a friend when they feel seen or understood.",
+    "query": "When does the user send a voice note to a friend?",
+    "expected_answer": "When they feel seen or understood"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers an umbrella over a raincoat in light rain but is concerned about wind.",
+    "query": "What is the user's preference for rain gear in light rain?",
+    "expected_answer": "Umbrella over raincoat"
+   },
+   {
+    "fact": "User prefers to combine errands to save time on a tight schedule.",
+    "query": "Does the user combine errands when they have a tight schedule?",
+    "expected_answer": "Yes, to save time"
+   }
+  ],
+  [
+   {
+    "fact": "User adopts a cat if the landlord approves.",
+    "query": "Under what condition does the user adopt a cat?",
+    "expected_answer": "If the landlord approves"
+   },
+   {
+    "fact": "User sends a pet request email to the landlord.",
+    "query": "What action does the user take regarding the landlord about a cat?",
+    "expected_answer": "Sends a pet request email"
+   },
+   {
+    "fact": "User notifies the previous country's bank about the move.",
+    "query": "What does the user do with their previous country's bank upon moving?",
+    "expected_answer": "Notifies the previous country's bank"
+   }
+  ],
+  [
+   {
+    "fact": "User offers to help with carrying bags up stairs when needed.",
+    "query": "When does the user offer to help with carrying bags up stairs?",
+    "expected_answer": "When needed"
+   },
+   {
+    "fact": "User sends a quick message to offer help with light errands.",
+    "query": "When does the user send a quick message to offer help with light errands?",
+    "expected_answer": "Before bed"
+   },
+   {
+    "fact": "User offers to help with simple stretches if asked.",
+    "query": "When does the user offer to help with simple stretches?",
+    "expected_answer": "If asked"
+   }
+  ],
+  [
+   {
+    "fact": "User handles freelancer payments directly for the small company.",
+    "query": "Who handles freelancer payments at the company?",
+    "expected_answer": "User"
+   },
+   {
+    "fact": "User handles freelancer payments directly for the small company.",
+    "query": "Does the company have a dedicated finance team for freelancer payments?",
+    "expected_answer": "No"
+   },
+   {
+    "fact": "User handles freelancer payments directly for the small company.",
+    "query": "Who is responsible for freelancer payments at the company?",
+    "expected_answer": "User"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers shorter social events or one event per day to avoid being drained.",
+    "query": "What type of social events does the user prefer?",
+    "expected_answer": "Shorter social events or one event per day"
+   },
+   {
+    "fact": "User needs a transition ritual between work and social life to reduce the jarring effect.",
+    "query": "What does the user do to transition between work and social life?",
+    "expected_answer": "Uses a transition ritual"
+   }
+  ],
+  [
+   {
+    "fact": "User prioritises sleep and maintains a consistent bedtime schedule.",
+    "query": "What does the user prioritise and maintain in their routine?",
+    "expected_answer": "Consistent bedtime schedule"
+   },
+   {
+    "fact": "User logs daily entries in the tracker every evening.",
+    "query": "When does the user fill in the tracker entries?",
+    "expected_answer": "Every evening"
+   },
+   {
+    "fact": "User asks for a short evening routine to help with sleep.",
+    "query": "When does the user need help with sleep?",
+    "expected_answer": "In the evening"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers to delay errands until the weather eases off.",
+    "query": "When does the user prefer to delay errands?",
+    "expected_answer": "When the weather eases off"
+   },
+   {
+    "fact": "User plans to take their dad out for a short drive only if the weather is not bad.",
+    "query": "When does the user plan to take their dad out for a short drive?",
+    "expected_answer": "If the weather is not bad"
+   }
+  ],
+  [
+   {
+    "fact": "User drinks coffee when they have time in the morning.",
+    "query": "When does the user drink coffee?",
+    "expected_answer": "When they have time in the morning"
+   },
+   {
+    "fact": "User enjoys a single cup of strong coffee sometimes.",
+    "query": "When does the user enjoy a single cup of strong coffee?",
+    "expected_answer": "Sometimes"
+   }
+  ],
+  [
+   {
+    "fact": "User uses an external keyboard when the laptop keyboard is sticky.",
+    "query": "When does the user use an external keyboard?",
+    "expected_answer": "When the laptop keyboard is sticky"
+   },
+   {
+    "fact": "User drinks decaf when working a night shift.",
+    "query": "When does the user drink decaf?",
+    "expected_answer": "When working a night shift"
+   },
+   {
+    "fact": "User sends a playful message to their brother when they are less keyed up.",
+    "query": "When does the user send a playful message to their brother?",
+    "expected_answer": "When they are less keyed up"
+   }
+  ],
+  [
+   {
+    "fact": "User avoids caffeine after 2pm.",
+    "query": "When does the user avoid caffeine?",
+    "expected_answer": "After 2pm"
+   },
+   {
+    "fact": "User uses white noise to help with sleep.",
+    "query": "What does the user use to help with sleep?",
+    "expected_answer": "White noise"
+   },
+   {
+    "fact": "User scrolls on devices before bed.",
+    "query": "What does the user do before bed?",
+    "expected_answer": "Scrolls on devices"
+   }
+  ],
+  [
+   {
+    "fact": "User visits father when on a flexible schedule.",
+    "query": "When does the user visit their father?",
+    "expected_answer": "When on a flexible schedule"
+   },
+   {
+    "fact": "User prioritizes rest when free.",
+    "query": "What does the user prioritize when free?",
+    "expected_answer": "Rest"
+   }
+  ],
+  [
+   {
+    "fact": "User keeps in touch with friends intentionally.",
+    "query": "When does the user keep in touch with friends?",
+    "expected_answer": "Intentionally"
+   },
+   {
+    "fact": "User avoids making friends feel sidelined when dating.",
+    "query": "How does the user avoid making friends feel sidelined?",
+    "expected_answer": "Avoids making friends feel sidelined"
+   },
+   {
+    "fact": "User plans low-key dates that feel meaningful without pressure.",
+    "query": "What type of dates does the user plan?",
+    "expected_answer": "Low-key dates"
+   }
+  ],
+  [
+   {
+    "fact": "User prioritizes product pieces that unlock revenue when scaling the product.",
+    "query": "What does the user prioritize when scaling the product?",
+    "expected_answer": "Product pieces that unlock revenue"
+   },
+   {
+    "fact": "User defers personal pay when the company needs cash.",
+    "query": "When does the user defer personal pay?",
+    "expected_answer": "When the company needs cash"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers low-effort social contact when adjusting to a new place.",
+    "query": "What type of social contact does the user prefer when adjusting to a new place?",
+    "expected_answer": "Low-effort social contact"
+   },
+   {
+    "fact": "User drinks decaf when working a night shift.",
+    "query": "When does the user drink decaf?",
+    "expected_answer": "When working a night shift"
+   },
+   {
+    "fact": "User feels guilty when not responding quickly to messages.",
+    "query": "When does the user feel guilty about not responding to messages?",
+    "expected_answer": "When not responding quickly to messages"
+   }
+  ],
+  [
+   {
+    "fact": "User prioritizes liquidity and tracks expenses to manage short-term budgeting.",
+    "query": "What does the user prioritize for short-term budgeting?",
+    "expected_answer": "Prioritizes liquidity and tracks expenses"
+   },
+   {
+    "fact": "User seeks clarity on compensation and equity structure early in the role.",
+    "query": "What does the user seek clarity on early in the role?",
+    "expected_answer": "Compensation and equity structure"
+   }
+  ],
+  [
+   {
+    "fact": "User avoids social events when feeling worn out.",
+    "query": "When does the user avoid social events?",
+    "expected_answer": "When feeling worn out"
+   },
+   {
+    "fact": "User cancels dinners and doesn't attend a friend's birthday when feeling worn out.",
+    "query": "What social events does the user avoid?",
+    "expected_answer": "Dinners and friend's birthdays"
+   },
+   {
+    "fact": "User sends a concise message to a close friend explaining they're recharging.",
+    "query": "What does the user do to communicate their need for solitude?",
+    "expected_answer": "Sends a concise message to a close friend"
+   }
+  ],
+  [
+   {
+    "fact": "User keeps their current last name for social purposes.",
+    "query": "Does the user plan to change their last name socially or legally?",
+    "expected_answer": "Keeps current last name for now"
+   },
+   {
+    "fact": "User sends thank-you notes within three months of the wedding.",
+    "query": "When does the user send thank-you notes after a wedding?",
+    "expected_answer": "Within three months"
+   },
+   {
+    "fact": "User updates official documents before changing their legal name.",
+    "query": "When does the user update official documents?",
+    "expected_answer": "Before changing legal name"
+   }
+  ],
+  [
+   {
+    "fact": "User uses a digital checklist for tracking Matthew's milestones.",
+    "query": "How does the user track Matthew's milestones?",
+    "expected_answer": "Using a digital checklist"
+   },
+   {
+    "fact": "User prefers a digital tracker over a printable one for daily logs.",
+    "query": "What format does the user prefer for daily logs?",
+    "expected_answer": "Digital tracker"
+   },
+   {
+    "fact": "User wants reminders for childcare options in three months.",
+    "query": "When does the user plan to re-evaluate childcare options?",
+    "expected_answer": "In three months"
+   }
+  ],
+  [
+   {
+    "fact": "User socializes less when work ramps up.",
+    "query": "When does the user socialize less?",
+    "expected_answer": "When work ramps up"
+   },
+   {
+    "fact": "User prefers one-on-one interactions over large-group settings when tired.",
+    "query": "What type of interactions does the user prefer when tired?",
+    "expected_answer": "One-on-one interactions over large-group settings"
+   },
+   {
+    "fact": "User sends asynchronous messages to friends when busy.",
+    "query": "When does the user send asynchronous messages to friends?",
+    "expected_answer": "When busy"
+   }
+  ],
+  [
+   {
+    "fact": "User updates beneficiaries when handling financial accounts.",
+    "query": "When does the user update beneficiaries?",
+    "expected_answer": "When handling financial accounts"
+   },
+   {
+    "fact": "User uses casual language in communication with their ex.",
+    "query": "When does the user use casual language?",
+    "expected_answer": "When communicating with their ex"
+   }
+  ],
+  [
+   {
+    "fact": "User celebrates small wins with a glass of red wine.",
+    "query": "What does the user do to celebrate small wins?",
+    "expected_answer": "Drinks a glass of red wine"
+   },
+   {
+    "fact": "User leans on their neighbor for practical tips.",
+    "query": "Who does the user lean on for practical tips?",
+    "expected_answer": "Their neighbor"
+   },
+   {
+    "fact": "User sometimes gets impostor syndrome and shares questions rather than hiding them.",
+    "query": "How does the user handle impostor syndrome?",
+    "expected_answer": "Shares questions rather than hiding them"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers minimal tech for remembering details.",
+    "query": "Does the user prefer tech or analog methods for remembering details?",
+    "expected_answer": "Minimal tech"
+   },
+   {
+    "fact": "User needs help saying no politely.",
+    "query": "Does the user need help with declining invitations politely?",
+    "expected_answer": "Yes"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers prepaid SIM for quick activation.",
+    "query": "What type of SIM does the user prefer?",
+    "expected_answer": "Prepaid SIM"
+   },
+   {
+    "fact": "User leans toward ACT Fibernet for broadband but is open to Airtel if installation is better.",
+    "query": "What broadband provider does the user prefer?",
+    "expected_answer": "ACT Fibernet"
+   },
+   {
+    "fact": "User wants in-chat reminders and message templates for SIM, broadband installation, and doctor registration.",
+    "query": "What type of reminders does the user want?",
+    "expected_answer": "In-chat reminders and message templates"
+   }
+  ],
+  [
+   {
+    "fact": "User takes a short nap when they need it and it's before 3 p.m.",
+    "query": "When does the user take a nap?",
+    "expected_answer": "Before 3 p.m."
+   },
+   {
+    "fact": "User drinks caffeine after 2 p.m. sometimes.",
+    "query": "When does the user drink caffeine?",
+    "expected_answer": "After 2 p.m."
+   },
+   {
+    "fact": "User takes a 10-minute movement break mid-morning, midday, and mid-afternoon.",
+    "query": "When does the user take movement breaks?",
+    "expected_answer": "Mid-morning, midday, and mid-afternoon"
+   }
+  ],
+  [
+   {
+    "fact": "User sometimes bikes to work but avoids it in wind and rain.",
+    "query": "When does the user avoid biking to work?",
+    "expected_answer": "In wind and rain"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers weekend mornings for calls with family.",
+    "query": "When does the user prefer to schedule calls with family?",
+    "expected_answer": "Weekend mornings"
+   },
+   {
+    "fact": "User schedules a tentative calendar event for a call with their brother.",
+    "query": "How does the user handle scheduling a call with their brother?",
+    "expected_answer": "Schedules a tentative calendar event"
+   }
+  ],
+  [
+   {
+    "fact": "User keeps an emergency shirt handy when having back-to-back calls.",
+    "query": "When does the user keep an emergency shirt handy?",
+    "expected_answer": "When having back-to-back calls"
+   },
+   {
+    "fact": "User labels microwave-safe mugs to avoid mistakes.",
+    "query": "When does the user label microwave-safe mugs?",
+    "expected_answer": "To avoid mistakes"
+   }
+  ],
+  [
+   {
+    "fact": "User drinks tea before bed to track mood.",
+    "query": "When does the user track mood?",
+    "expected_answer": "Before bed"
+   },
+   {
+    "fact": "User helps neighbor with gardening tasks that don't involve heavy lifting.",
+    "query": "What tasks does the user help with at the neighbor's garden?",
+    "expected_answer": "Tasks that don't involve heavy lifting"
+   }
+  ],
+  [
+   {
+    "fact": "User drinks espressos later in the morning.",
+    "query": "When does the user drink espressos?",
+    "expected_answer": "Later in the morning"
+   },
+   {
+    "fact": "User ends up on their laptop in the evenings.",
+    "query": "When does the user use their laptop?",
+    "expected_answer": "In the evenings"
+   },
+   {
+    "fact": "User hasn't been taking deliberate walks in the morning light.",
+    "query": "When does the user get morning light?",
+    "expected_answer": "Not at all"
+   }
+  ],
+  [
+   {
+    "fact": "User adds a note about a neighbor's health condition when planning activities involving physical tasks.",
+    "query": "When does the user mention the neighbor's health condition?",
+    "expected_answer": "When planning activities involving physical tasks"
+   },
+   {
+    "fact": "User mentions the neighbor's back discomfort is from lifting and childcare duties.",
+    "query": "What is the cause of the neighbor's back discomfort?",
+    "expected_answer": "From lifting and childcare duties"
+   },
+   {
+    "fact": "User wants to remind themselves to ask William about health considerations before planning activities.",
+    "query": "When does the user want to remind themselves about health considerations?",
+    "expected_answer": "Before planning physically demanding activities"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers shorter outings when feeling low on energy.",
+    "query": "When does the user prefer shorter outings?",
+    "expected_answer": "When feeling low on energy"
+   },
+   {
+    "fact": "User modifies plans to avoid long evenings when physically drained.",
+    "query": "When does the user modify plans to avoid long evenings?",
+    "expected_answer": "When physically drained"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers sweet treats when stressed.",
+    "query": "When does the user prefer sweet treats?",
+    "expected_answer": "When stressed"
+   },
+   {
+    "fact": "User craves something sweet around mid-afternoon.",
+    "query": "When does the user crave something sweet?",
+    "expected_answer": "Around mid-afternoon"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers to have brunch at home instead of eating out.",
+    "query": "When does the user prefer to have brunch?",
+    "expected_answer": "At home"
+   },
+   {
+    "fact": "User likes indie comedies for movie nights.",
+    "query": "What type of movies does the user prefer for movie nights?",
+    "expected_answer": "Indie comedies"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers low-effort daily check-ins plus one scheduled longer call each week.",
+    "query": "What type of communication does the user prefer?",
+    "expected_answer": "Low-effort daily check-ins plus one scheduled longer call each week"
+   },
+   {
+    "fact": "User prefers budget-friendly options for coworking and language practice.",
+    "query": "What type of options does the user prefer for coworking and language practice?",
+    "expected_answer": "Budget-friendly options"
+   }
+  ],
+  [
+   {
+    "fact": "User records voice notes when feeling emotional about a memory.",
+    "query": "When does the user record voice notes?",
+    "expected_answer": "When feeling emotional about a memory"
+   },
+   {
+    "fact": "User prefers small, manageable steps for memory preservation.",
+    "query": "What does the user prefer when preserving memories?",
+    "expected_answer": "Small, manageable steps"
+   },
+   {
+    "fact": "User uses a voice note to capture sensory details and feelings about a memory.",
+    "query": "What does the user use to capture sensory details and feelings?",
+    "expected_answer": "A voice note"
+   }
+  ],
+  [
+   {
+    "fact": "User sends messages to close friends for support when feeling overwhelmed.",
+    "query": "When does the user send messages to close friends for support?",
+    "expected_answer": "When feeling overwhelmed"
+   },
+   {
+    "fact": "User prefers to update social media privately with close friends.",
+    "query": "When does the user update social media?",
+    "expected_answer": "When feeling ready to share privately"
+   }
+  ],
+  [
+   {
+    "fact": "User delegates report prep when they have a senior analyst available.",
+    "query": "When does the user delegate report prep?",
+    "expected_answer": "When they have a senior analyst available"
+   },
+   {
+    "fact": "User uses a meeting pushback script when asked to join a late meeting.",
+    "query": "When does the user use a meeting pushback script?",
+    "expected_answer": "When asked to join a late meeting"
+   },
+   {
+    "fact": "User automates savings when they have a monthly income in the 25,000–50,000 range.",
+    "query": "When does the user automate savings?",
+    "expected_answer": "When they have a monthly income in the 25,000–50,000 range"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers low-key social interactions, such as short meetups and voice notes.",
+    "query": "What types of social interactions does the user prefer?",
+    "expected_answer": "Low-key social interactions"
+   },
+   {
+    "fact": "User sends a short message to a friend proposing a 45-minute coffee meeting on a specific day and time.",
+    "query": "When does the user propose meeting a friend?",
+    "expected_answer": "When proposing a 45-minute coffee meeting"
+   },
+   {
+    "fact": "User tracks mood and social interactions daily in a notebook using a specific template.",
+    "query": "How does the user track mood and social interactions?",
+    "expected_answer": "Daily in a notebook using a specific template"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers a witty but not too silly one-liner for meetings.",
+    "query": "What type of one-liner does the user prefer for meetings?",
+    "expected_answer": "Witty but not too silly"
+   },
+   {
+    "fact": "User uses a blazer to hide stains during meetings.",
+    "query": "What does the user use to hide stains during meetings?",
+    "expected_answer": "A blazer"
+   }
+  ],
+  [
+   {
+    "fact": "User brings a compact umbrella when it's drizzly.",
+    "query": "When does the user bring a compact umbrella?",
+    "expected_answer": "When it's drizzly"
+   },
+   {
+    "fact": "User prefers small snacks like chicken nuggets when relaxing at home or needing a quick meal.",
+    "query": "When does the user prefer small snacks like chicken nuggets?",
+    "expected_answer": "When relaxing at home or needing a quick meal"
+   },
+   {
+    "fact": "User suggests visiting their friend's place instead of going out if it's wet.",
+    "query": "When does the user suggest visiting their friend's place instead of going out?",
+    "expected_answer": "If it's wet"
+   }
+  ],
+  [
+   {
+    "fact": "User calls a friend once a week.",
+    "query": "How often does the user call a friend?",
+    "expected_answer": "Once a week"
+   },
+   {
+    "fact": "User journals a couple times a week.",
+    "query": "How often does the user journal?",
+    "expected_answer": "A couple times a week"
+   }
+  ],
+  [
+   {
+    "fact": "User avoids eye contact and pauses when discussing sensitive topics.",
+    "query": "When does the user avoid eye contact and pause?",
+    "expected_answer": "When discussing sensitive topics"
+   },
+   {
+    "fact": "User prefers non-spoiler discussions and asks for interpretation first.",
+    "query": "When does the user prefer non-spoiler discussions?",
+    "expected_answer": "When discussing film endings"
+   },
+   {
+    "fact": "User rewatch films to notice subtleties and details.",
+    "query": "When does the user rewatch films?",
+    "expected_answer": "To notice subtleties and details"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers solo walks when feeling anxious before a presentation.",
+    "query": "When does the user prefer solo walks?",
+    "expected_answer": "When feeling anxious before a presentation"
+   },
+   {
+    "fact": "User uses a sticky note with a breathing reminder during meetings.",
+    "query": "When does the user use a sticky note with a breathing reminder?",
+    "expected_answer": "During meetings"
+   }
+  ],
+  [
+   {
+    "fact": "User watches big Hollywood blockbusters on late night movie nights.",
+    "query": "What type of movies does the user watch on late night movie nights?",
+    "expected_answer": "Big Hollywood blockbusters"
+   },
+   {
+    "fact": "User drinks decaf when working a night shift.",
+    "query": "When does the user drink decaf?",
+    "expected_answer": "When working a night shift"
+   },
+   {
+    "fact": "User uses a post-it checklist for tracking tiny habits.",
+    "query": "What method does the user use for tracking tiny habits?",
+    "expected_answer": "Post-it checklist"
+   }
+  ],
+  [
+   {
+    "fact": "User prefers hearty dinners after an active day.",
+    "query": "What kind of dinners does the user prefer after an active day?",
+    "expected_answer": "Hearty dinners"
+   },
+   {
+    "fact": "User drinks chili pork stir-fry after an active day.",
+    "query": "What specific dish does the user eat after an active day?",
+    "expected_answer": "Chili pork stir-fry"
+   },
+   {
+    "fact": "User sometimes reads quick business guides during work breaks.",
+    "query": "What does the user read during work breaks?",
+    "expected_answer": "Quick business guides"
+   }
+  ],
+  [
+   {
+    "fact": "User documents technical decisions to help with IP and case studies.",
+    "query": "When does the user document technical decisions?",
+    "expected_answer": "To help with IP and case studies"
+   },
+   {
+    "fact": "User files a provisional patent as soon as they have a concrete, novel system idea.",
+    "query": "When does the user file a provisional patent?",
+    "expected_answer": "As soon as they have a concrete, novel system idea"
+   },
+   {
+    "fact": "User prepares a one-page funding pitch for internal R&D sponsors in the next month.",
+    "query": "When does the user prepare a one-page funding pitch?",
+    "expected_answer": "In the next month"
+   }
+  ]
+ ]
+}
