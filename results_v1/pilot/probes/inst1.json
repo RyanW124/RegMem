@@ -1,0 +1,329 @@
+{
+ "args": {
+  "arm": [
+   "probes",
+   "extract",
+   "summarize",
+   "regmem"
+  ],
+  "instance": 1,
+  "data": "data/memconflict/Step4_4.jsonl",
+  "model": "Qwen/Qwen3-8B",
+  "out": "results/pilot",
+  "max_sessions": 15,
+  "probes_per_session": 3,
+  "max_repairs": 2,
+  "on_reject": [
+   "append",
+   "retire"
+  ],
+  "checkpoint_every": 5,
+  "batch_size": 8,
+  "max_new_tokens": 2048,
+  "seed": 42
+ },
+ "instance_id": "9841f645-49ad-3de3-9010-cef938781102",
+ "errors": [],
+ "sessions": [
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Paul Lopez's monthly income range?",
+    "expected_answer": "10,000–25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the name of Paul Lopez's neighbor?",
+    "expected_answer": "Tom Baker"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the name of Paul Lopez's online friend?",
+    "expected_answer": "Aisha Khan"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where was the user born?",
+    "expected_answer": "Pittsburgh, Pennsylvania"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred light dinner?",
+    "expected_answer": "Vegetable soup"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's hydration goal?",
+    "expected_answer": "8 cups of water daily"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred way to meet new people?",
+    "expected_answer": "Through friends' introductions"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred social activity?",
+    "expected_answer": "Hiking and cooking classes"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's birthday?",
+    "expected_answer": "1988-02-19"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Michelle Williams' birthdate?",
+    "expected_answer": "1988-11-25"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's work background?",
+    "expected_answer": "MBA in Technology & Operations and a B.S. in Mechanical Engineering"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's father's relationship status with Michelle?",
+    "expected_answer": "Not yet introduced"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method of contacting Alex?",
+    "expected_answer": "Slack DM"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method of contacting friends?",
+    "expected_answer": "WhatsApp"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method of contacting their mother?",
+    "expected_answer": "Phone call"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred reset ritual?",
+    "expected_answer": "Stretching and a quick tea"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred time for the reset ritual?",
+    "expected_answer": "2:30 PM"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method of reminding themselves about the reset ritual?",
+    "expected_answer": "Calendar alert"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income from the startup?",
+    "expected_answer": "2,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "How much savings does the user have allocated to the business?",
+    "expected_answer": "30,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's planned monthly burn rate for the startup?",
+    "expected_answer": "5,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mother's birthdate?",
+    "expected_answer": "1962-08-20"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mother's health condition?",
+    "expected_answer": "Type 2 diabetes controlled through diet, metformin, and regular check-ups"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred music genre for creative work?",
+    "expected_answer": "Electronic Dance"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Michelle Williams' birthdate?",
+    "expected_answer": "1988-11-25"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred movie genre for post-dinner relaxation?",
+    "expected_answer": "Feel-good comedies"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred way to include Michelle's birthdate in a private post?",
+    "expected_answer": "I'm over the moon to share that I married Michelle Williams (11/25) \n\nour little personal milestone. Can't wait to celebrate with you all soon."
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method of contacting their mother?",
+    "expected_answer": "Phone call"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mother's health condition?",
+    "expected_answer": "Type 2 diabetes controlled through diet, metformin, and regular check-ups"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mother's birthdate?",
+    "expected_answer": "1962-08-20"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Michael Chen's preferred photography subject?",
+    "expected_answer": "Urban scenes and candid street moments"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Michael Chen's preferred photography theme recently?",
+    "expected_answer": "Light and reflections"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Michael Chen's preferred method for photo editing?",
+    "expected_answer": "Lightroom"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for handling low-priority tasks?",
+    "expected_answer": "Flag for approval"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred time for short breaks during travel?",
+    "expected_answer": "Optional reading break"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred notification method for urgent alerts?",
+    "expected_answer": "Push notification"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently living?",
+    "expected_answer": "Leeds, UK"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for managing incoming packages?",
+    "expected_answer": "Use of parcel lockers"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for updating their bank address?",
+    "expected_answer": "Send a message through NatWest mobile app or visit a branch"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for managing workday rest breaks?",
+    "expected_answer": "60-second breathing break"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred time for the evening wind-down?",
+    "expected_answer": "9:30 PM"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred activity for the morning walk?",
+    "expected_answer": "Sketching"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's reason for feeling disconnected from maternal family?",
+    "expected_answer": "Raised in an orphanage without records or knowledge of a maternal parent"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's father's current occupation?",
+    "expected_answer": "Retired, does occasional consulting work on small municipal projects and helps with home repairs"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for initiating contact with their father?",
+    "expected_answer": "Sending a brief, specific message about a neutral topic"
+   }
+  ]
+ ]
+}

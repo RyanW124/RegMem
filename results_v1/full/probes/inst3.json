@@ -1,0 +1,633 @@
+{
+ "args": {
+  "arm": [
+   "probes",
+   "extract",
+   "summarize",
+   "regmem"
+  ],
+  "instance": 3,
+  "data": "data/memconflict/Step4_4.jsonl",
+  "model": "Qwen/Qwen3-8B",
+  "out": "results/full",
+  "max_sessions": null,
+  "probes_per_session": 3,
+  "max_repairs": 2,
+  "on_reject": [
+   "append"
+  ],
+  "checkpoint_every": 10,
+  "batch_size": 8,
+  "max_new_tokens": 2048,
+  "seed": 42
+ },
+ "instance_id": "2e62aacf-70e2-3d5a-b6bd-6f9ad776893d",
+ "errors": [
+  {
+   "cycle": 23,
+   "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+  }
+ ],
+ "sessions": [
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's name?",
+    "expected_answer": "Lee Min-jun"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical commute routine?",
+    "expected_answer": "Commute into the city for work"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's sleep duration?",
+    "expected_answer": "7 to 8 hours most nights"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where did the user grow up?",
+    "expected_answer": "Suwon, South Korea"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is one activity the user plans to do?",
+    "expected_answer": "Weekend cooking workshop"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred way to signal relationship intentions?",
+    "expected_answer": "Bringing it up casually after a couple of dates"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's date of birth?",
+    "expected_answer": "1984-05-14"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly income range?",
+    "expected_answer": "10,000–25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "10,000–50,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's household composition?",
+    "expected_answer": "Only the user, living alone"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's education background?",
+    "expected_answer": "Elementary Education"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's primary hobby?",
+    "expected_answer": "Playing badminton"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where does the user normally live?",
+    "expected_answer": "Daejeon"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical morning routine at home?",
+    "expected_answer": "Coffee, light email triage, then focused work"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's work schedule during the trip?",
+    "expected_answer": "Mornings start with meetings and afternoon schedules are crowded, working later into the evening"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new residence location?",
+    "expected_answer": "Seoul, South Korea"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's educational background?",
+    "expected_answer": "Seoul National University"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred coffee during warm commutes?",
+    "expected_answer": "Cold brew coffee"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Sharon's birthdate?",
+    "expected_answer": "1978-12-25"
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently living?",
+    "expected_answer": "Istanbul, Turkey"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new residence location?",
+    "expected_answer": "Istanbul, Turkey"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user staying in Istanbul?",
+    "expected_answer": "Kadıköy"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly income range?",
+    "expected_answer": "€2,000–€5,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "€0–€10,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred savings automation percentage?",
+    "expected_answer": "10% of net pay"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range?",
+    "expected_answer": "$10,000–$25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "$10,000–$50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred budget allocation for personal expenses?",
+    "expected_answer": "40% of income"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical sleep duration?",
+    "expected_answer": "7 to 8 hours most nights"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's sleep pattern description?",
+    "expected_answer": "Hit or miss \n- Staying up late, sometimes scrolling\n- Waking earlier than intended"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current activity level?",
+    "expected_answer": "Hasn't exercised in a couple of weeks"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current stress level?",
+    "expected_answer": "Some class deadlines and small annoyances"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical afternoon mood after sugary snacks?",
+    "expected_answer": "Jittery then low energy"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's neighbor's location?",
+    "expected_answer": "Mapo-gu, Seoul, South Korea"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's colleague's birthday?",
+    "expected_answer": "November 20, 1988"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's birthdate?",
+    "expected_answer": "1986-07-22"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical morning routine?",
+    "expected_answer": "Morning walk, then start work"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's planned neighbor interaction?",
+    "expected_answer": "Quick coffee after morning walk on Thursday"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current dietary concern?",
+    "expected_answer": "Reducing salt intake"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "50,000–200,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's primary job role?",
+    "expected_answer": "Junior in the finance team at Tesla"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What type of photography does the user practice?",
+    "expected_answer": "Street and portrait photography"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where did the user grow up?",
+    "expected_answer": "Busan, South Korea"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical camera setup?",
+    "expected_answer": "Crop-sensor camera and a 50mm prime"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently living?",
+    "expected_answer": "Leipzig, Germany"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When did the user move to Leipzig?",
+    "expected_answer": "Last week"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's work schedule during the trip?",
+    "expected_answer": "Mornings start with meetings and afternoon schedules are crowded, working later into the evening"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new legal name?",
+    "expected_answer": "Lee Min-soo"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's classmate's job title?",
+    "expected_answer": "Senior Marketing Manager at BlueWave Technologies"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's classmate's annual salary?",
+    "expected_answer": "\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range in USD?",
+    "expected_answer": "10,000–25,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's highest educational qualification?",
+    "expected_answer": "Master's degree"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What did the user's neighbor mention about their seasonal activity?",
+    "expected_answer": "Swapping seedlings with other neighbors seasonally"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's hobby related to 3D printing and painting?",
+    "expected_answer": "3D printing and painting small models"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred painting technique for small models?",
+    "expected_answer": "Washes and drybrushing"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's planned weekend project?",
+    "expected_answer": "Small modular succulent planter"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Ruth's birthdate?",
+    "expected_answer": "1977-02-01"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently living?",
+    "expected_answer": "Berlin, Germany"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range in USD?",
+    "expected_answer": "10,000–25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range?",
+    "expected_answer": "$10,000–$25,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "$10,000–$50,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's focus work time during the trip?",
+    "expected_answer": "08:00–10:00 local time"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's presentation prep time during the trip?",
+    "expected_answer": "15:00–16:00 local time on Day 2"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's connection check time before meetings during the trip?",
+    "expected_answer": "15-minute buffer before any meeting"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current emotional state?",
+    "expected_answer": "Emotionally distressed"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current work stressor?",
+    "expected_answer": "Colleague's late evenings and on-site visits"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's classmate's annual salary?",
+    "expected_answer": "\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's typical evening comfort food?",
+    "expected_answer": "Warm kimchi jjigae or tteokbokki"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred snack for desk or commute?",
+    "expected_answer": "Small handful of mixed nuts and dried fruit"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Susan's birthdate?",
+    "expected_answer": "1984-01-11"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Susan's preferred type of professional development material?",
+    "expected_answer": "Business Guide"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Susan's preferred type of date?",
+    "expected_answer": "Low-key museum visits and Italian dinners"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new residence location?",
+    "expected_answer": "Singapore"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current monthly income range in SGD?",
+    "expected_answer": "25,000–50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "50,000–200,000"
+   }
+  ],
+  [],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's classmate's job title?",
+    "expected_answer": "Senior Marketing Manager at BlueWave Technologies"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new job title?",
+    "expected_answer": "Senior consulting role at Hengda Manufacturing"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range for budgeting?",
+    "expected_answer": "50,000–200,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is Jennifer's birthdate?",
+    "expected_answer": "1982-01-02"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently living?",
+    "expected_answer": "Kyoto, Japan"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new residence location?",
+    "expected_answer": "Kyoto, Japan"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's temporary housing situation?",
+    "expected_answer": "Furnished short-term apartment for three months"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new job title?",
+    "expected_answer": "Director at Cooperative"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new monthly income range?",
+    "expected_answer": "5,000–10,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "10,000–50,000"
+   }
+  ],
+  []
+ ]
+}
