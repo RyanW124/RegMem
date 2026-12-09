@@ -1,0 +1,1574 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-08T00:11:49.103902+00:00",
+  "max_repairs": 2,
+  "evidence": "[Session date: 2025-10-27]\nuser: Hey — I've been tinkering with my hobby again and thought I'd chat about it. Lately I've been building small indie games in my spare time and it's been a nice way to unwind.\nassistant: That sounds great — indie game making is such a creative outlet. What part of building games do you enjoy most right now?\nuser: I really like designing mechanics and the problem-solving side of it. Right now I'm prototyping a puzzle-platformer with some gravity-flip mechanics and simple pixel art.\nassistant: A gravity-flip puzzle-platformer sounds fun and distinctive. How did you get into game development in the first place?\nuser: I actually picked it up mostly on my own. I was raised in foster care after both birth parents were absent from my life and no record of a biological mother exists, so I learned to occupy myself with projects early on. Coding and making small games stuck with me.\nassistant: Thanks for sharing that — it makes sense that self-driven projects would become such a meaningful outlet. Do you think that background shaped the kinds of projects you choose or the way you work?\nuser: Definitely. I'm pretty self-taught and tend to pick projects that let me iterate quickly. I use Godot for prototypes and a bit of C# in other projects, and I do my pixel work in Aseprite.\nassistant: Those are solid, approachable tools for solo devs — Godot and Aseprite are great for fast iteration. What parts of the workflow do you find most satisfying: the coding, the art, or seeing players react?\nuser: It's a mix. I like the mental puzzle of coding, but I also enjoy tweaking visuals and feedback. I tend to do late-night debugging sessions and a mug of hot cocoa is my go-to comfort drink while I work through weird bugs.\nassistant: I can picture that — quiet late-night sessions with a warm mug are perfect for focused work. When you hit those weird bugs during debugging, what kinds of problems usually trip you up?\nuser: Edge cases in physics interactions, scope creep when I keep adding features, and sometimes losing momentum because I get stuck for hours. Also organizing assets and keeping versions straight can be annoying.\nassistant: Those are very common pain points. A couple of small, practical moves can help: set tiny micro-goals for each session so you have a win, use an issue tracker for scope control, and commit early and often so asset/version problems are easier to undo.\nuser: Got it. Do you have quick suggestions for where to learn better pixel art and cheap ways to get sound effects?\nassistant: For pixel art, concise tutorials and following makers who post process breakdowns helps a lot; Aseprite tutorials and step-by-step YouTube channels are great. For sound, tools like Bfxr and free libraries on OpenGameArt can produce decent SFX without a budget.\nuser: I could use better habits for debugging — I sometimes get frustrated and burn out mid-session. Any tactics to get through that without losing momentum?\nassistant: Try timeboxing: work for 25–50 minutes and then take a short break. When stuck, switch to a different concrete task (write tests, polish art, or document behavior) to keep momentum. Rubber duck debugging — explaining the issue aloud or in a notebook — often surfaces the issue fast.\nuser: I actually shipped a small boss fight last week as part of the prototype, which felt like a real milestone.\nassistant: That's awesome — shipping a boss fight is a meaningful step. What part of making the boss felt most challenging?\nuser: Tuning the enemy behavior and timing attacks was the worst; pathing and state transitions kept getting tangled so the boss would act oddly.\nassistant: For behavior issues, logging state transitions and drawing a simple state diagram can help pinpoint where things diverge. You can also temporarily simplify the boss to isolate the problem, then reintroduce complexity gradually.\nuser: That makes sense. For a solo project, what do you recommend for version control and asset handling so I don't lose work?\nassistant: Git with frequent commits is the baseline; use branches for features and Git LFS if you have larger assets. Name assets with clear conventions and keep a simple changelog or short commit messages so you can trace changes later.\nuser: I'm thinking about maybe doing a few paid commissions or even selling a small demo one day. Curious whether I should aim for that or keep this purely a hobby.\nassistant: Either path can be rewarding. If you want paid work, start by polishing a tiny vertical slice and offering it as a short paid demo or commission sample. If you prefer hobby pace, focus on small releases and community feedback. Both approaches benefit from a clear portfolio.\nuser: If I were to make a small demo to sell, where's a good place to host it and how do I price something tiny?\nassistant: itch.io is a friendly platform for small paid demos and experimental projects. Price modestly if it's short — even a pay-what-you-want model with a minimum can work. Focus on clear marketing: a nice screenshot, short description, and a demo video or GIF.\nuser: Marketing always feels scary. Any quick tips for reaching players without burning hours on promotion?\nassistant: Share small, regular devlog updates with short GIFs, post to genre-specific Reddit threads, and try a few targeted tweets or posts in relevant Discord servers. Consistency and a few eye-catching clips are often more effective than long campaign pushes.\nuser: Balancing this with my day job is tricky — I end up doing the late-night sessions and then feeling wiped out the next day.\nassistant: Short, focused sessions work better than marathon nights. Try two or three 45-minute sessions per week with clearly defined goals, and reserve one longer session for creative flow. That helps maintain steady progress without total exhaustion.\nuser: I also feel a bit isolated when I'm working on stuff alone. Growing up in foster care made me kind of used to being independent, but community would help.\nassistant: Feeling isolated is understandable. Online communities, local meetups, or collaborative game jams can be great places to connect with others who understand the workflow — low-pressure ways to get feedback and camaraderie.\nuser: I've thought about joining a game jam but I'm nervous about deadlines and not being able to finish.\nassistant: Try a small jam with a short time commitment or set a personal goal to only make a tiny, complete MVP — a core loop that works. Jams are about learning and shipping something small; finishing a minimal version is a real win.\nuser: Any particular jams you think are good for first-timers?\nassistant: Itch.io host many beginner-friendly jams, and Ludum Dare offers short ones too. Look for theme prompts that inspire a simple mechanic and don't require a full team, or search for jams labeled 'newcomer' or 'tiny.'\nuser: How do I handle music and sound if I don't have the budget to hire someone?\nassistant: There are free and low-cost options: OpenGameArt for community-contributed tracks, simple chiptune tools, and lightweight SFX generators like Bfxr. You can also reach out to student composers who might trade assets for credit.\nuser: During jams I always worry about doing too much and running out of time — any tips on keeping scope tiny?\nassistant: Prioritize the core loop — what the player does repeatedly — and make that fun first. Use placeholder art and simple sound, omit extras like menus or complex save systems until the core is solid, and cut anything that isn't essential to the experience.\nuser: I'd like to learn state machines and pathfinding more properly — any straightforward ways to practice those concepts?\nassistant: Build tiny focused projects: implement an enemy with a simple finite state machine that only has idle, chase, and attack states, then expand. For pathfinding, follow a basic A* tutorial and apply it to a small grid world so you can see each step.\nuser: If I want to polish a small demo before showing it, what's a quick checklist I could run through?\nassistant: Check the core loop for clarity, add immediate feedback for actions, make controls responsive, fix obvious bugs, tidy up a main menu and basic build, create a clear short description and one or two GIFs, and playtest for a couple of quick sessions.\nuser: Perfectionism kills me sometimes — I rewrite the same mechanic forever. Any mindset tricks to stop that?\nassistant: Aim for 'good enough' first: get a working version, then iterate. Set a hard cutoff for the first pass and document planned improvements for future sprints. Sharing early with others can help you accept iterative progress.\nuser: When I collaborate, how do I make sure artists and audio people aren't frustrated by my changing scope?\nassistant: Give clear briefs with reference images, define deadlines, and agree on placeholders and final assets early. Use version control for assets and communicate changes; small asset naming conventions and a shared folder help everyone stay aligned.\nuser: What about legal stuff if I start selling — should I worry about IP or licensing right away?\nassistant: For a small demo, keep it simple: use original or properly licensed assets, document license sources for any third-party content, and include simple terms in your page. For more complex releases, consider basic research or legal advice, but early on good records and original assets go a long way.\nuser: Can you throw out a few mini-project ideas I could finish in a weekend to keep skills sharp?\nassistant: Sure — make a single-screen puzzle where gravity toggles, build a compact upgrade system prototype (one player stat and three upgrades), or create a short enemy AI demo with pathfinding and a visible debug overlay.\nuser: Which of those would fit best with my gravity-flip puzzle-platformer idea?\nassistant: The single-screen gravity-toggle puzzle fits neatly: make one room where flipping gravity is the core mechanic, and build a few levels that teach and then combine the mechanic — that helps refine the puzzle pacing for your main project.\nuser: When a bug drags on for days, what keeps you from spiraling into frustration?\nassistant: I try to celebrate tiny technical wins: commit a fix, add a logging statement, or write a test. Also, visualizing progress — like a checklist where you cross things off — makes forward motion visible even if the main issue persists.\nuser: I actually fixed a nasty pathing bug recently by drawing out the state transitions on paper and adding a couple of log statements. It was satisfying.\nassistant: Nice — that kind of hands-on debugging is so effective. How did laying it out on paper change your approach?\nuser: Seeing the states visually made the missing cooldown and an accidental transition obvious. Then I wrote a small unit test for that transition and the bug stopped happening.\nassistant: That's an excellent workflow: visualize, isolate, then codify as a test. You might keep a short troubleshooting log for future bugs so you can reuse patterns that worked.\nuser: Any quick ergonomic tips for those late-night coding periods so I don't feel wrecked the next day?\nassistant: Adjust your monitor height so your eyes are slightly down, use a comfortable chair and stretch every hour, and reduce blue light at night with a warmer color temperature. Short stretching breaks and staying hydrated help too.\nuser: Would adding simple CI for a hobby project be overkill? I want to avoid regressions.\nassistant: Basic CI can be lightweight and worthwhile: a GitHub Action that runs unit tests and builds a development build on each push helps catch regressions early. Even one automated test and a build step pays off.\nuser: Should I bother cleaning up code on a hobby project or just let it be messy?\nassistant: Balance is key. Keep core systems readable and add comments where tricky logic lives. Periodically refactor with small commits, and use linters to catch obvious issues. Clean enough to maintain, but don't let refactor become procrastination.\nuser: How do I share work-in-progress screenshots without spoiling surprises for players?\nassistant: Share cropped GIFs or short clips focusing on the mechanic rather than the full level, or post teasers that highlight polish (like particle effects) instead of story elements. A little context in the caption helps too.\nuser: Someday I'd like to teach small dev tips or stream sessions. Do you think that's worthwhile?\nassistant: Absolutely — teaching is a great way to solidify your own skills and give back. Twitch or YouTube can work for streaming; short tutorial videos or written devlogs are great for reach and they're flexible to produce.\nuser: I want to teach but worry about sharing personal stuff. Growing up in foster care is private and I don't want to have to talk about it on stream.\nassistant: You can absolutely set boundaries. Share only what you're comfortable with — focus on technical tips and the creative process, and skip personal history. You control how much you reveal and it's perfectly fine to keep private matters private.\nuser: Okay — could you sketch a simple two-week plan to get a small demo ready for itch.io? Something I could actually follow.\nassistant: Week 1: Day 1–2 lock the core mechanic and make a playable prototype; Day 3–5 build 3–5 short levels and rough art; Day 6–7 playtest and fix blocking bugs. Week 2: Day 8–10 add polish (SFX, UI, feedback), Day 11–12 final bug fixes and builds, Day 13 write store page and make promo GIFs, Day 14 upload and do a soft launch to friends for final feedback.\nuser: Thanks — that's actionable. Last quick tip for staying consistent over months?\nassistant: Keep short, regular habits: one 30–45 minute focused session several times a week, a visible progress log (devlog or checklist), and celebrate every small milestone so momentum compounds over time.\nuser: I think I'll share a bit more: the boss fight I shipped included that pathing fix I mentioned. Want to hear the specifics so I can get suggestions?\nassistant: I'd love to hear the specifics — tell me what you changed in the boss logic and how it behaved before and after, and I can suggest ways to prevent regressions or further improvements.\nuser: I ended up adding a cooldown and rewriting some state transitions so the boss couldn't stack attack states; then I added a regression test and a debug overlay. Can you give me a short checklist to avoid similar regressions in future updates?\nassistant: Nice fix — here's a short checklist: 1) Add focused unit or integration tests for the changed behavior, 2) Keep a debug overlay or logging toggle for quick repro, 3) Create a small regression test case scene you can run manually, 4) Use feature branches and code reviews before merging, 5) Tag releases and keep backups so you can roll back quickly. Those steps should make regressions much easier to catch and fix — and congrats again on shipping that boss fight.",
+  "initial_memory": {
+    "items": [
+      {
+        "id": "0",
+        "content": "User lives in New York, USA.",
+        "source_ids": []
+      },
+      {
+        "id": "1",
+        "content": "User is married to Alex Morgan, born 2006-03-24.",
+        "source_ids": []
+      },
+      {
+        "id": "2",
+        "content": "User has been in NYC for about four years.",
+        "source_ids": []
+      },
+      {
+        "id": "3",
+        "content": "User lives in Williamsburg, Brooklyn.",
+        "source_ids": []
+      },
+      {
+        "id": "4",
+        "content": "User works in tech, studied Computer Science (DevOps & Security).",
+        "source_ids": []
+      },
+      {
+        "id": "5",
+        "content": "User and Alex enjoy live music on weekends, particularly jazz.",
+        "source_ids": []
+      },
+      {
+        "id": "6",
+        "content": "User's mom has mild osteoarthritis in her knees.",
+        "source_ids": []
+      },
+      {
+        "id": "7",
+        "content": "User prefers low-impact, accessible activities for family outings.",
+        "source_ids": []
+      },
+      {
+        "id": "8",
+        "content": "User and Alex plan to attend a jazz show in Manhattan.",
+        "source_ids": []
+      },
+      {
+        "id": "9",
+        "content": "User prefers a mix of Brooklyn and Manhattan for activities.",
+        "source_ids": []
+      },
+      {
+        "id": "10",
+        "content": "User and Alex plan to take the ferry to Manhattan.",
+        "source_ids": []
+      },
+      {
+        "id": "11",
+        "content": "User and Alex plan to attend a jazz show on a Saturday.",
+        "source_ids": []
+      },
+      {
+        "id": "12",
+        "content": "User and Alex plan to have a light walk and an evening jazz show.",
+        "source_ids": []
+      },
+      {
+        "id": "13",
+        "content": "User and Alex plan to have a quiet dinner in Park Slope.",
+        "source_ids": []
+      },
+      {
+        "id": "14",
+        "content": "User and Alex plan to have a reservation script for the jazz venue.",
+        "source_ids": []
+      },
+      {
+        "id": "15",
+        "content": "User and Alex plan to have a checklist for the day.",
+        "source_ids": []
+      },
+      {
+        "id": "16",
+        "content": "User prefers a casual tone in reservation scripts.",
+        "source_ids": []
+      },
+      {
+        "id": "17",
+        "content": "User requests a table by the entrance and elevator access for accessibility.",
+        "source_ids": []
+      },
+      {
+        "id": "18",
+        "content": "User plans to bring a small birthday cake to the venue.",
+        "source_ids": []
+      },
+      {
+        "id": "19",
+        "content": "User requests a portable power bank or spare batteries for the speaker and phones.",
+        "source_ids": []
+      },
+      {
+        "id": "20",
+        "content": "User accepted a Director position at Zhilian Education, a medium-sized manufacturing company.",
+        "source_ids": []
+      },
+      {
+        "id": "21",
+        "content": "User's new monthly income is in the 5,000–10,000 range.",
+        "source_ids": []
+      },
+      {
+        "id": "22",
+        "content": "User has between 50,000 and 200,000 in savings.",
+        "source_ids": []
+      },
+      {
+        "id": "23",
+        "content": "User requested a monthly budget outline for both the lower and upper ends of the income range.",
+        "source_ids": []
+      },
+      {
+        "id": "24",
+        "content": "User asked for both conservative and balanced budget templates.",
+        "source_ids": []
+      },
+      {
+        "id": "25",
+        "content": "User inquired about what constitutes 'essentials' in the budget.",
+        "source_ids": []
+      },
+      {
+        "id": "26",
+        "content": "User asked for examples of savings allocation for 50,000 and 200,000.",
+        "source_ids": []
+      },
+      {
+        "id": "27",
+        "content": "User leaned toward a moderate risk approach for investments.",
+        "source_ids": []
+      },
+      {
+        "id": "28",
+        "content": "User requested a negotiation script for both email and in-person meetings.",
+        "source_ids": []
+      },
+      {
+        "id": "29",
+        "content": "User asked for help picking specific numbers for the negotiation script.",
+        "source_ids": []
+      },
+      {
+        "id": "30",
+        "content": "User asked about prioritizing benefits if base pay couldn't be negotiated.",
+        "source_ids": []
+      },
+      {
+        "id": "31",
+        "content": "User requested an onboarding checklist and a 30/60/90 plan.",
+        "source_ids": []
+      },
+      {
+        "id": "32",
+        "content": "User asked for help wording the new Director title and responsibilities on the resume.",
+        "source_ids": []
+      },
+      {
+        "id": "33",
+        "content": "User requested a punchy LinkedIn headline and a 2–3 sentence summary.",
+        "source_ids": []
+      },
+      {
+        "id": "34",
+        "content": "User provided rough numbers for resume bullets and asked for polished versions.",
+        "source_ids": []
+      },
+      {
+        "id": "35",
+        "content": "User asked about safe, liquid places to park the emergency fund.",
+        "source_ids": []
+      }
+    ],
+    "version": 2,
+    "next_id": 36
+  },
+  "initial_suite": {
+    "tests": [],
+    "version": 0,
+    "next_id": 0
+  },
+  "events": [
+    {
+      "event": "regression_proposal",
+      "operations": []
+    },
+    {
+      "event": "expanded_suite",
+      "suite": {
+        "tests": [],
+        "version": 0,
+        "next_id": 0
+      },
+      "protected": []
+    },
+    {
+      "event": "memory_proposal",
+      "operations": [
+        {
+          "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User designs game mechanics and enjoys problem-solving in game development.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is self-taught and has a background in foster care.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is interested in learning better pixel art and cheap sound effects.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User struggles with debugging and burnout mid-session.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User shipped a small boss fight as a milestone in their project.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User balances game development with a day job and feels isolated.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is considering joining a game jam but is nervous about deadlines.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is interested in handling music and sound without a budget.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User wants to learn state machines and pathfinding concepts.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is looking for a quick checklist to polish a small demo.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User struggles with perfectionism and rewriting mechanics.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User lives in New York, USA, specifically in Williamsburg, Brooklyn.",
+          "action": "REVISE",
+          "target_id": "0"
+        },
+        {
+          "content": "User has been in NYC for about four years, living in Williamsburg, Brooklyn.",
+          "action": "REVISE",
+          "target_id": "2"
+        },
+        {
+          "content": "User prefers a mix of Brooklyn and Manhattan for activities, including attending jazz shows in Manhattan.",
+          "action": "REVISE",
+          "target_id": "9"
+        }
+      ]
+    },
+    {
+      "event": "candidate",
+      "attempt": 1,
+      "memory": {
+        "items": [
+          {
+            "id": "0",
+            "content": "User lives in New York, USA, specifically in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "1",
+            "content": "User is married to Alex Morgan, born 2006-03-24.",
+            "source_ids": []
+          },
+          {
+            "id": "2",
+            "content": "User has been in NYC for about four years, living in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "3",
+            "content": "User lives in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "4",
+            "content": "User works in tech, studied Computer Science (DevOps & Security).",
+            "source_ids": []
+          },
+          {
+            "id": "5",
+            "content": "User and Alex enjoy live music on weekends, particularly jazz.",
+            "source_ids": []
+          },
+          {
+            "id": "6",
+            "content": "User's mom has mild osteoarthritis in her knees.",
+            "source_ids": []
+          },
+          {
+            "id": "7",
+            "content": "User prefers low-impact, accessible activities for family outings.",
+            "source_ids": []
+          },
+          {
+            "id": "8",
+            "content": "User and Alex plan to attend a jazz show in Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "9",
+            "content": "User prefers a mix of Brooklyn and Manhattan for activities, including attending jazz shows in Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "10",
+            "content": "User and Alex plan to take the ferry to Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "11",
+            "content": "User and Alex plan to attend a jazz show on a Saturday.",
+            "source_ids": []
+          },
+          {
+            "id": "12",
+            "content": "User and Alex plan to have a light walk and an evening jazz show.",
+            "source_ids": []
+          },
+          {
+            "id": "13",
+            "content": "User and Alex plan to have a quiet dinner in Park Slope.",
+            "source_ids": []
+          },
+          {
+            "id": "14",
+            "content": "User and Alex plan to have a reservation script for the jazz venue.",
+            "source_ids": []
+          },
+          {
+            "id": "15",
+            "content": "User and Alex plan to have a checklist for the day.",
+            "source_ids": []
+          },
+          {
+            "id": "16",
+            "content": "User prefers a casual tone in reservation scripts.",
+            "source_ids": []
+          },
+          {
+            "id": "17",
+            "content": "User requests a table by the entrance and elevator access for accessibility.",
+            "source_ids": []
+          },
+          {
+            "id": "18",
+            "content": "User plans to bring a small birthday cake to the venue.",
+            "source_ids": []
+          },
+          {
+            "id": "19",
+            "content": "User requests a portable power bank or spare batteries for the speaker and phones.",
+            "source_ids": []
+          },
+          {
+            "id": "20",
+            "content": "User accepted a Director position at Zhilian Education, a medium-sized manufacturing company.",
+            "source_ids": []
+          },
+          {
+            "id": "21",
+            "content": "User's new monthly income is in the 5,000–10,000 range.",
+            "source_ids": []
+          },
+          {
+            "id": "22",
+            "content": "User has between 50,000 and 200,000 in savings.",
+            "source_ids": []
+          },
+          {
+            "id": "23",
+            "content": "User requested a monthly budget outline for both the lower and upper ends of the income range.",
+            "source_ids": []
+          },
+          {
+            "id": "24",
+            "content": "User asked for both conservative and balanced budget templates.",
+            "source_ids": []
+          },
+          {
+            "id": "25",
+            "content": "User inquired about what constitutes 'essentials' in the budget.",
+            "source_ids": []
+          },
+          {
+            "id": "26",
+            "content": "User asked for examples of savings allocation for 50,000 and 200,000.",
+            "source_ids": []
+          },
+          {
+            "id": "27",
+            "content": "User leaned toward a moderate risk approach for investments.",
+            "source_ids": []
+          },
+          {
+            "id": "28",
+            "content": "User requested a negotiation script for both email and in-person meetings.",
+            "source_ids": []
+          },
+          {
+            "id": "29",
+            "content": "User asked for help picking specific numbers for the negotiation script.",
+            "source_ids": []
+          },
+          {
+            "id": "30",
+            "content": "User asked about prioritizing benefits if base pay couldn't be negotiated.",
+            "source_ids": []
+          },
+          {
+            "id": "31",
+            "content": "User requested an onboarding checklist and a 30/60/90 plan.",
+            "source_ids": []
+          },
+          {
+            "id": "32",
+            "content": "User asked for help wording the new Director title and responsibilities on the resume.",
+            "source_ids": []
+          },
+          {
+            "id": "33",
+            "content": "User requested a punchy LinkedIn headline and a 2–3 sentence summary.",
+            "source_ids": []
+          },
+          {
+            "id": "34",
+            "content": "User provided rough numbers for resume bullets and asked for polished versions.",
+            "source_ids": []
+          },
+          {
+            "id": "35",
+            "content": "User asked about safe, liquid places to park the emergency fund.",
+            "source_ids": []
+          },
+          {
+            "id": "36",
+            "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+            "source_ids": []
+          },
+          {
+            "id": "37",
+            "content": "User designs game mechanics and enjoys problem-solving in game development.",
+            "source_ids": []
+          },
+          {
+            "id": "38",
+            "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+            "source_ids": []
+          },
+          {
+            "id": "39",
+            "content": "User is self-taught and has a background in foster care.",
+            "source_ids": []
+          },
+          {
+            "id": "40",
+            "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+            "source_ids": []
+          },
+          {
+            "id": "41",
+            "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+            "source_ids": []
+          },
+          {
+            "id": "42",
+            "content": "User is interested in learning better pixel art and cheap sound effects.",
+            "source_ids": []
+          },
+          {
+            "id": "43",
+            "content": "User struggles with debugging and burnout mid-session.",
+            "source_ids": []
+          },
+          {
+            "id": "44",
+            "content": "User shipped a small boss fight as a milestone in their project.",
+            "source_ids": []
+          },
+          {
+            "id": "45",
+            "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+            "source_ids": []
+          },
+          {
+            "id": "46",
+            "content": "User balances game development with a day job and feels isolated.",
+            "source_ids": []
+          },
+          {
+            "id": "47",
+            "content": "User is considering joining a game jam but is nervous about deadlines.",
+            "source_ids": []
+          },
+          {
+            "id": "48",
+            "content": "User is interested in handling music and sound without a budget.",
+            "source_ids": []
+          },
+          {
+            "id": "49",
+            "content": "User wants to learn state machines and pathfinding concepts.",
+            "source_ids": []
+          },
+          {
+            "id": "50",
+            "content": "User is looking for a quick checklist to polish a small demo.",
+            "source_ids": []
+          },
+          {
+            "id": "51",
+            "content": "User struggles with perfectionism and rewriting mechanics.",
+            "source_ids": []
+          }
+        ],
+        "version": 3,
+        "next_id": 52
+      }
+    },
+    {
+      "event": "verification",
+      "attempt": 1,
+      "passed": false,
+      "failed_test_ids": [],
+      "broken_test_ids": [],
+      "problems": [
+        "User's background in foster care is missing from candidate_memory.",
+        "User's hobby of building indie games is missing from candidate_memory.",
+        "User's use of Godot and Aseprite for game development is missing from candidate_memory.",
+        "User's late-night debugging sessions with hot cocoa are missing from candidate_memory.",
+        "User's challenges with edge cases in physics and scope creep are missing from candidate_memory.",
+        "User's interest in learning pixel art and cheap sound effects is missing from candidate_memory.",
+        "User's struggles with debugging and burnout are missing from candidate_memory.",
+        "User's milestone of shipping a boss fight is missing from candidate_memory."
+      ],
+      "over_budget_by": 0,
+      "results": []
+    },
+    {
+      "event": "repair_patch",
+      "after_attempt": 1,
+      "failures": [
+        {
+          "problem": "User's background in foster care is missing from candidate_memory."
+        },
+        {
+          "problem": "User's hobby of building indie games is missing from candidate_memory."
+        },
+        {
+          "problem": "User's use of Godot and Aseprite for game development is missing from candidate_memory."
+        },
+        {
+          "problem": "User's late-night debugging sessions with hot cocoa are missing from candidate_memory."
+        },
+        {
+          "problem": "User's challenges with edge cases in physics and scope creep are missing from candidate_memory."
+        },
+        {
+          "problem": "User's interest in learning pixel art and cheap sound effects is missing from candidate_memory."
+        },
+        {
+          "problem": "User's struggles with debugging and burnout are missing from candidate_memory."
+        },
+        {
+          "problem": "User's milestone of shipping a boss fight is missing from candidate_memory."
+        }
+      ],
+      "previous_items": [
+        {
+          "id": "0",
+          "content": "User lives in New York, USA.",
+          "source_ids": []
+        },
+        {
+          "id": "2",
+          "content": "User has been in NYC for about four years.",
+          "source_ids": []
+        },
+        {
+          "id": "9",
+          "content": "User prefers a mix of Brooklyn and Manhattan for activities.",
+          "source_ids": []
+        }
+      ],
+      "operations": []
+    },
+    {
+      "event": "candidate",
+      "attempt": 2,
+      "memory": {
+        "items": [
+          {
+            "id": "0",
+            "content": "User lives in New York, USA, specifically in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "1",
+            "content": "User is married to Alex Morgan, born 2006-03-24.",
+            "source_ids": []
+          },
+          {
+            "id": "2",
+            "content": "User has been in NYC for about four years, living in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "3",
+            "content": "User lives in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "4",
+            "content": "User works in tech, studied Computer Science (DevOps & Security).",
+            "source_ids": []
+          },
+          {
+            "id": "5",
+            "content": "User and Alex enjoy live music on weekends, particularly jazz.",
+            "source_ids": []
+          },
+          {
+            "id": "6",
+            "content": "User's mom has mild osteoarthritis in her knees.",
+            "source_ids": []
+          },
+          {
+            "id": "7",
+            "content": "User prefers low-impact, accessible activities for family outings.",
+            "source_ids": []
+          },
+          {
+            "id": "8",
+            "content": "User and Alex plan to attend a jazz show in Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "9",
+            "content": "User prefers a mix of Brooklyn and Manhattan for activities, including attending jazz shows in Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "10",
+            "content": "User and Alex plan to take the ferry to Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "11",
+            "content": "User and Alex plan to attend a jazz show on a Saturday.",
+            "source_ids": []
+          },
+          {
+            "id": "12",
+            "content": "User and Alex plan to have a light walk and an evening jazz show.",
+            "source_ids": []
+          },
+          {
+            "id": "13",
+            "content": "User and Alex plan to have a quiet dinner in Park Slope.",
+            "source_ids": []
+          },
+          {
+            "id": "14",
+            "content": "User and Alex plan to have a reservation script for the jazz venue.",
+            "source_ids": []
+          },
+          {
+            "id": "15",
+            "content": "User and Alex plan to have a checklist for the day.",
+            "source_ids": []
+          },
+          {
+            "id": "16",
+            "content": "User prefers a casual tone in reservation scripts.",
+            "source_ids": []
+          },
+          {
+            "id": "17",
+            "content": "User requests a table by the entrance and elevator access for accessibility.",
+            "source_ids": []
+          },
+          {
+            "id": "18",
+            "content": "User plans to bring a small birthday cake to the venue.",
+            "source_ids": []
+          },
+          {
+            "id": "19",
+            "content": "User requests a portable power bank or spare batteries for the speaker and phones.",
+            "source_ids": []
+          },
+          {
+            "id": "20",
+            "content": "User accepted a Director position at Zhilian Education, a medium-sized manufacturing company.",
+            "source_ids": []
+          },
+          {
+            "id": "21",
+            "content": "User's new monthly income is in the 5,000–10,000 range.",
+            "source_ids": []
+          },
+          {
+            "id": "22",
+            "content": "User has between 50,000 and 200,000 in savings.",
+            "source_ids": []
+          },
+          {
+            "id": "23",
+            "content": "User requested a monthly budget outline for both the lower and upper ends of the income range.",
+            "source_ids": []
+          },
+          {
+            "id": "24",
+            "content": "User asked for both conservative and balanced budget templates.",
+            "source_ids": []
+          },
+          {
+            "id": "25",
+            "content": "User inquired about what constitutes 'essentials' in the budget.",
+            "source_ids": []
+          },
+          {
+            "id": "26",
+            "content": "User asked for examples of savings allocation for 50,000 and 200,000.",
+            "source_ids": []
+          },
+          {
+            "id": "27",
+            "content": "User leaned toward a moderate risk approach for investments.",
+            "source_ids": []
+          },
+          {
+            "id": "28",
+            "content": "User requested a negotiation script for both email and in-person meetings.",
+            "source_ids": []
+          },
+          {
+            "id": "29",
+            "content": "User asked for help picking specific numbers for the negotiation script.",
+            "source_ids": []
+          },
+          {
+            "id": "30",
+            "content": "User asked about prioritizing benefits if base pay couldn't be negotiated.",
+            "source_ids": []
+          },
+          {
+            "id": "31",
+            "content": "User requested an onboarding checklist and a 30/60/90 plan.",
+            "source_ids": []
+          },
+          {
+            "id": "32",
+            "content": "User asked for help wording the new Director title and responsibilities on the resume.",
+            "source_ids": []
+          },
+          {
+            "id": "33",
+            "content": "User requested a punchy LinkedIn headline and a 2–3 sentence summary.",
+            "source_ids": []
+          },
+          {
+            "id": "34",
+            "content": "User provided rough numbers for resume bullets and asked for polished versions.",
+            "source_ids": []
+          },
+          {
+            "id": "35",
+            "content": "User asked about safe, liquid places to park the emergency fund.",
+            "source_ids": []
+          },
+          {
+            "id": "36",
+            "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+            "source_ids": []
+          },
+          {
+            "id": "37",
+            "content": "User designs game mechanics and enjoys problem-solving in game development.",
+            "source_ids": []
+          },
+          {
+            "id": "38",
+            "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+            "source_ids": []
+          },
+          {
+            "id": "39",
+            "content": "User is self-taught and has a background in foster care.",
+            "source_ids": []
+          },
+          {
+            "id": "40",
+            "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+            "source_ids": []
+          },
+          {
+            "id": "41",
+            "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+            "source_ids": []
+          },
+          {
+            "id": "42",
+            "content": "User is interested in learning better pixel art and cheap sound effects.",
+            "source_ids": []
+          },
+          {
+            "id": "43",
+            "content": "User struggles with debugging and burnout mid-session.",
+            "source_ids": []
+          },
+          {
+            "id": "44",
+            "content": "User shipped a small boss fight as a milestone in their project.",
+            "source_ids": []
+          },
+          {
+            "id": "45",
+            "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+            "source_ids": []
+          },
+          {
+            "id": "46",
+            "content": "User balances game development with a day job and feels isolated.",
+            "source_ids": []
+          },
+          {
+            "id": "47",
+            "content": "User is considering joining a game jam but is nervous about deadlines.",
+            "source_ids": []
+          },
+          {
+            "id": "48",
+            "content": "User is interested in handling music and sound without a budget.",
+            "source_ids": []
+          },
+          {
+            "id": "49",
+            "content": "User wants to learn state machines and pathfinding concepts.",
+            "source_ids": []
+          },
+          {
+            "id": "50",
+            "content": "User is looking for a quick checklist to polish a small demo.",
+            "source_ids": []
+          },
+          {
+            "id": "51",
+            "content": "User struggles with perfectionism and rewriting mechanics.",
+            "source_ids": []
+          }
+        ],
+        "version": 3,
+        "next_id": 52
+      }
+    },
+    {
+      "event": "verification",
+      "attempt": 2,
+      "passed": false,
+      "failed_test_ids": [],
+      "broken_test_ids": [],
+      "problems": [
+        "User's background in foster care is missing from candidate_memory.",
+        "User's hobby of building indie games is missing from candidate_memory.",
+        "User's use of Godot and Aseprite for game development is missing from candidate_memory.",
+        "User's late-night debugging sessions with hot cocoa are missing from candidate_memory.",
+        "User's challenges with edge cases in physics and scope creep are missing from candidate_memory.",
+        "User's interest in learning pixel art and cheap sound effects is missing from candidate_memory.",
+        "User's struggles with debugging and burnout are missing from candidate_memory.",
+        "User's milestone of shipping a boss fight is missing from candidate_memory."
+      ],
+      "over_budget_by": 0,
+      "results": []
+    },
+    {
+      "event": "repair_patch",
+      "after_attempt": 2,
+      "failures": [
+        {
+          "problem": "User's background in foster care is missing from candidate_memory."
+        },
+        {
+          "problem": "User's hobby of building indie games is missing from candidate_memory."
+        },
+        {
+          "problem": "User's use of Godot and Aseprite for game development is missing from candidate_memory."
+        },
+        {
+          "problem": "User's late-night debugging sessions with hot cocoa are missing from candidate_memory."
+        },
+        {
+          "problem": "User's challenges with edge cases in physics and scope creep are missing from candidate_memory."
+        },
+        {
+          "problem": "User's interest in learning pixel art and cheap sound effects is missing from candidate_memory."
+        },
+        {
+          "problem": "User's struggles with debugging and burnout are missing from candidate_memory."
+        },
+        {
+          "problem": "User's milestone of shipping a boss fight is missing from candidate_memory."
+        }
+      ],
+      "previous_items": [
+        {
+          "id": "0",
+          "content": "User lives in New York, USA.",
+          "source_ids": []
+        },
+        {
+          "id": "2",
+          "content": "User has been in NYC for about four years.",
+          "source_ids": []
+        },
+        {
+          "id": "9",
+          "content": "User prefers a mix of Brooklyn and Manhattan for activities.",
+          "source_ids": []
+        }
+      ],
+      "operations": []
+    },
+    {
+      "event": "candidate",
+      "attempt": 3,
+      "memory": {
+        "items": [
+          {
+            "id": "0",
+            "content": "User lives in New York, USA, specifically in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "1",
+            "content": "User is married to Alex Morgan, born 2006-03-24.",
+            "source_ids": []
+          },
+          {
+            "id": "2",
+            "content": "User has been in NYC for about four years, living in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "3",
+            "content": "User lives in Williamsburg, Brooklyn.",
+            "source_ids": []
+          },
+          {
+            "id": "4",
+            "content": "User works in tech, studied Computer Science (DevOps & Security).",
+            "source_ids": []
+          },
+          {
+            "id": "5",
+            "content": "User and Alex enjoy live music on weekends, particularly jazz.",
+            "source_ids": []
+          },
+          {
+            "id": "6",
+            "content": "User's mom has mild osteoarthritis in her knees.",
+            "source_ids": []
+          },
+          {
+            "id": "7",
+            "content": "User prefers low-impact, accessible activities for family outings.",
+            "source_ids": []
+          },
+          {
+            "id": "8",
+            "content": "User and Alex plan to attend a jazz show in Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "9",
+            "content": "User prefers a mix of Brooklyn and Manhattan for activities, including attending jazz shows in Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "10",
+            "content": "User and Alex plan to take the ferry to Manhattan.",
+            "source_ids": []
+          },
+          {
+            "id": "11",
+            "content": "User and Alex plan to attend a jazz show on a Saturday.",
+            "source_ids": []
+          },
+          {
+            "id": "12",
+            "content": "User and Alex plan to have a light walk and an evening jazz show.",
+            "source_ids": []
+          },
+          {
+            "id": "13",
+            "content": "User and Alex plan to have a quiet dinner in Park Slope.",
+            "source_ids": []
+          },
+          {
+            "id": "14",
+            "content": "User and Alex plan to have a reservation script for the jazz venue.",
+            "source_ids": []
+          },
+          {
+            "id": "15",
+            "content": "User and Alex plan to have a checklist for the day.",
+            "source_ids": []
+          },
+          {
+            "id": "16",
+            "content": "User prefers a casual tone in reservation scripts.",
+            "source_ids": []
+          },
+          {
+            "id": "17",
+            "content": "User requests a table by the entrance and elevator access for accessibility.",
+            "source_ids": []
+          },
+          {
+            "id": "18",
+            "content": "User plans to bring a small birthday cake to the venue.",
+            "source_ids": []
+          },
+          {
+            "id": "19",
+            "content": "User requests a portable power bank or spare batteries for the speaker and phones.",
+            "source_ids": []
+          },
+          {
+            "id": "20",
+            "content": "User accepted a Director position at Zhilian Education, a medium-sized manufacturing company.",
+            "source_ids": []
+          },
+          {
+            "id": "21",
+            "content": "User's new monthly income is in the 5,000–10,000 range.",
+            "source_ids": []
+          },
+          {
+            "id": "22",
+            "content": "User has between 50,000 and 200,000 in savings.",
+            "source_ids": []
+          },
+          {
+            "id": "23",
+            "content": "User requested a monthly budget outline for both the lower and upper ends of the income range.",
+            "source_ids": []
+          },
+          {
+            "id": "24",
+            "content": "User asked for both conservative and balanced budget templates.",
+            "source_ids": []
+          },
+          {
+            "id": "25",
+            "content": "User inquired about what constitutes 'essentials' in the budget.",
+            "source_ids": []
+          },
+          {
+            "id": "26",
+            "content": "User asked for examples of savings allocation for 50,000 and 200,000.",
+            "source_ids": []
+          },
+          {
+            "id": "27",
+            "content": "User leaned toward a moderate risk approach for investments.",
+            "source_ids": []
+          },
+          {
+            "id": "28",
+            "content": "User requested a negotiation script for both email and in-person meetings.",
+            "source_ids": []
+          },
+          {
+            "id": "29",
+            "content": "User asked for help picking specific numbers for the negotiation script.",
+            "source_ids": []
+          },
+          {
+            "id": "30",
+            "content": "User asked about prioritizing benefits if base pay couldn't be negotiated.",
+            "source_ids": []
+          },
+          {
+            "id": "31",
+            "content": "User requested an onboarding checklist and a 30/60/90 plan.",
+            "source_ids": []
+          },
+          {
+            "id": "32",
+            "content": "User asked for help wording the new Director title and responsibilities on the resume.",
+            "source_ids": []
+          },
+          {
+            "id": "33",
+            "content": "User requested a punchy LinkedIn headline and a 2–3 sentence summary.",
+            "source_ids": []
+          },
+          {
+            "id": "34",
+            "content": "User provided rough numbers for resume bullets and asked for polished versions.",
+            "source_ids": []
+          },
+          {
+            "id": "35",
+            "content": "User asked about safe, liquid places to park the emergency fund.",
+            "source_ids": []
+          },
+          {
+            "id": "36",
+            "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+            "source_ids": []
+          },
+          {
+            "id": "37",
+            "content": "User designs game mechanics and enjoys problem-solving in game development.",
+            "source_ids": []
+          },
+          {
+            "id": "38",
+            "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+            "source_ids": []
+          },
+          {
+            "id": "39",
+            "content": "User is self-taught and has a background in foster care.",
+            "source_ids": []
+          },
+          {
+            "id": "40",
+            "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+            "source_ids": []
+          },
+          {
+            "id": "41",
+            "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+            "source_ids": []
+          },
+          {
+            "id": "42",
+            "content": "User is interested in learning better pixel art and cheap sound effects.",
+            "source_ids": []
+          },
+          {
+            "id": "43",
+            "content": "User struggles with debugging and burnout mid-session.",
+            "source_ids": []
+          },
+          {
+            "id": "44",
+            "content": "User shipped a small boss fight as a milestone in their project.",
+            "source_ids": []
+          },
+          {
+            "id": "45",
+            "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+            "source_ids": []
+          },
+          {
+            "id": "46",
+            "content": "User balances game development with a day job and feels isolated.",
+            "source_ids": []
+          },
+          {
+            "id": "47",
+            "content": "User is considering joining a game jam but is nervous about deadlines.",
+            "source_ids": []
+          },
+          {
+            "id": "48",
+            "content": "User is interested in handling music and sound without a budget.",
+            "source_ids": []
+          },
+          {
+            "id": "49",
+            "content": "User wants to learn state machines and pathfinding concepts.",
+            "source_ids": []
+          },
+          {
+            "id": "50",
+            "content": "User is looking for a quick checklist to polish a small demo.",
+            "source_ids": []
+          },
+          {
+            "id": "51",
+            "content": "User struggles with perfectionism and rewriting mechanics.",
+            "source_ids": []
+          }
+        ],
+        "version": 3,
+        "next_id": 52
+      }
+    },
+    {
+      "event": "verification",
+      "attempt": 3,
+      "passed": false,
+      "failed_test_ids": [],
+      "broken_test_ids": [],
+      "problems": [
+        "User's background in foster care is missing from candidate_memory.",
+        "User's hobby of building indie games is missing from candidate_memory.",
+        "User's use of Godot and Aseprite for game development is missing from candidate_memory.",
+        "User's late-night debugging sessions with hot cocoa are missing from candidate_memory.",
+        "User's challenges with edge cases in physics and scope creep are missing from candidate_memory.",
+        "User's interest in learning pixel art and cheap sound effects is missing from candidate_memory.",
+        "User's struggles with debugging and burnout are missing from candidate_memory.",
+        "User's milestone of shipping a boss fight is missing from candidate_memory."
+      ],
+      "over_budget_by": 0,
+      "results": []
+    },
+    {
+      "event": "new_facts_only",
+      "operations": [
+        {
+          "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User designs game mechanics and enjoys problem-solving in game development.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is self-taught and has a background in foster care.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is interested in learning better pixel art and cheap sound effects.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User struggles with debugging and burnout mid-session.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User shipped a small boss fight as a milestone in their project.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User balances game development with a day job and feels isolated.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is considering joining a game jam but is nervous about deadlines.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is interested in handling music and sound without a budget.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User wants to learn state machines and pathfinding concepts.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is looking for a quick checklist to polish a small demo.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User struggles with perfectionism and rewriting mechanics.",
+          "action": "WRITE",
+          "target_id": null
+        }
+      ],
+      "pinned": 0
+    },
+    {
+      "event": "verification",
+      "attempt": 4,
+      "passed": false,
+      "failed_test_ids": [],
+      "broken_test_ids": [],
+      "problems": [
+        "User is an indie game developer with a focus on puzzle-platformer games.",
+        "User designs game mechanics and enjoys problem-solving in game development.",
+        "User uses Godot for prototyping and Aseprite for pixel art.",
+        "User is self-taught and has a background in foster care.",
+        "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+        "User faces challenges with edge cases in physics interactions and scope creep.",
+        "User is interested in learning better pixel art and cheap sound effects.",
+        "User struggles with debugging and burnout mid-session."
+      ],
+      "over_budget_by": 0,
+      "results": []
+    }
+  ],
+  "status": "rejected",
+  "final_memory": {
+    "items": [
+      {
+        "id": "0",
+        "content": "User lives in New York, USA.",
+        "source_ids": []
+      },
+      {
+        "id": "1",
+        "content": "User is married to Alex Morgan, born 2006-03-24.",
+        "source_ids": []
+      },
+      {
+        "id": "2",
+        "content": "User has been in NYC for about four years.",
+        "source_ids": []
+      },
+      {
+        "id": "3",
+        "content": "User lives in Williamsburg, Brooklyn.",
+        "source_ids": []
+      },
+      {
+        "id": "4",
+        "content": "User works in tech, studied Computer Science (DevOps & Security).",
+        "source_ids": []
+      },
+      {
+        "id": "5",
+        "content": "User and Alex enjoy live music on weekends, particularly jazz.",
+        "source_ids": []
+      },
+      {
+        "id": "6",
+        "content": "User's mom has mild osteoarthritis in her knees.",
+        "source_ids": []
+      },
+      {
+        "id": "7",
+        "content": "User prefers low-impact, accessible activities for family outings.",
+        "source_ids": []
+      },
+      {
+        "id": "8",
+        "content": "User and Alex plan to attend a jazz show in Manhattan.",
+        "source_ids": []
+      },
+      {
+        "id": "9",
+        "content": "User prefers a mix of Brooklyn and Manhattan for activities.",
+        "source_ids": []
+      },
+      {
+        "id": "10",
+        "content": "User and Alex plan to take the ferry to Manhattan.",
+        "source_ids": []
+      },
+      {
+        "id": "11",
+        "content": "User and Alex plan to attend a jazz show on a Saturday.",
+        "source_ids": []
+      },
+      {
+        "id": "12",
+        "content": "User and Alex plan to have a light walk and an evening jazz show.",
+        "source_ids": []
+      },
+      {
+        "id": "13",
+        "content": "User and Alex plan to have a quiet dinner in Park Slope.",
+        "source_ids": []
+      },
+      {
+        "id": "14",
+        "content": "User and Alex plan to have a reservation script for the jazz venue.",
+        "source_ids": []
+      },
+      {
+        "id": "15",
+        "content": "User and Alex plan to have a checklist for the day.",
+        "source_ids": []
+      },
+      {
+        "id": "16",
+        "content": "User prefers a casual tone in reservation scripts.",
+        "source_ids": []
+      },
+      {
+        "id": "17",
+        "content": "User requests a table by the entrance and elevator access for accessibility.",
+        "source_ids": []
+      },
+      {
+        "id": "18",
+        "content": "User plans to bring a small birthday cake to the venue.",
+        "source_ids": []
+      },
+      {
+        "id": "19",
+        "content": "User requests a portable power bank or spare batteries for the speaker and phones.",
+        "source_ids": []
+      },
+      {
+        "id": "20",
+        "content": "User accepted a Director position at Zhilian Education, a medium-sized manufacturing company.",
+        "source_ids": []
+      },
+      {
+        "id": "21",
+        "content": "User's new monthly income is in the 5,000–10,000 range.",
+        "source_ids": []
+      },
+      {
+        "id": "22",
+        "content": "User has between 50,000 and 200,000 in savings.",
+        "source_ids": []
+      },
+      {
+        "id": "23",
+        "content": "User requested a monthly budget outline for both the lower and upper ends of the income range.",
+        "source_ids": []
+      },
+      {
+        "id": "24",
+        "content": "User asked for both conservative and balanced budget templates.",
+        "source_ids": []
+      },
+      {
+        "id": "25",
+        "content": "User inquired about what constitutes 'essentials' in the budget.",
+        "source_ids": []
+      },
+      {
+        "id": "26",
+        "content": "User asked for examples of savings allocation for 50,000 and 200,000.",
+        "source_ids": []
+      },
+      {
+        "id": "27",
+        "content": "User leaned toward a moderate risk approach for investments.",
+        "source_ids": []
+      },
+      {
+        "id": "28",
+        "content": "User requested a negotiation script for both email and in-person meetings.",
+        "source_ids": []
+      },
+      {
+        "id": "29",
+        "content": "User asked for help picking specific numbers for the negotiation script.",
+        "source_ids": []
+      },
+      {
+        "id": "30",
+        "content": "User asked about prioritizing benefits if base pay couldn't be negotiated.",
+        "source_ids": []
+      },
+      {
+        "id": "31",
+        "content": "User requested an onboarding checklist and a 30/60/90 plan.",
+        "source_ids": []
+      },
+      {
+        "id": "32",
+        "content": "User asked for help wording the new Director title and responsibilities on the resume.",
+        "source_ids": []
+      },
+      {
+        "id": "33",
+        "content": "User requested a punchy LinkedIn headline and a 2–3 sentence summary.",
+        "source_ids": []
+      },
+      {
+        "id": "34",
+        "content": "User provided rough numbers for resume bullets and asked for polished versions.",
+        "source_ids": []
+      },
+      {
+        "id": "35",
+        "content": "User asked about safe, liquid places to park the emergency fund.",
+        "source_ids": []
+      }
+    ],
+    "version": 2,
+    "next_id": 36
+  },
+  "final_suite": {
+    "tests": [],
+    "version": 0,
+    "next_id": 0
+  },
+  "attempts": 4,
+  "finished_at": "2026-12-08T00:12:28.983521+00:00"
+}

@@ -1,0 +1,4648 @@
+{
+ "args": {
+  "arm": [
+   "probes",
+   "extract-exc",
+   "summarize",
+   "regmem",
+   "trustmem"
+  ],
+  "budget": [
+   2000
+  ],
+  "tokens_per_test": 50,
+  "instance": 20,
+  "data": "data/memconflict/Step4_4.jsonl",
+  "model": "Qwen/Qwen3-8B",
+  "out": "results/v2",
+  "max_sessions": null,
+  "probes_per_session": 3,
+  "max_repairs": 2,
+  "checkpoint_every": 26,
+  "batch_size": 32,
+  "max_new_tokens": 2048,
+  "seed": 42
+ },
+ "instance_id": "e57c356a-de02-6905-4be7-5d8b289fb03f",
+ "errors": [],
+ "sessions": [
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of social gathering?",
+    "expected_answer": "Small gatherings with close friends"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where does the user's immediate family live?",
+    "expected_answer": "Madrid, Spain"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "How often does the user visit their immediate family?",
+    "expected_answer": "When they can"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What does the user do to stay focused during long writing sessions?",
+    "expected_answer": "Makes a big mug and snack setup; makes a strawberry smoothie"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current model improvement focus?",
+    "expected_answer": "A classification model used for routing internal queries"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method of communication for emotional support?",
+    "expected_answer": "In-person when possible"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When does the user prefer to check messages during the day?",
+    "expected_answer": "Morning around 10:30 and afternoon around 3:30"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method to reset after a long workday?",
+    "expected_answer": "A 20-minute outdoor walk"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred time for the end-of-day review?",
+    "expected_answer": "Around 6:15"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred comfort food when stressed?",
+    "expected_answer": "Chocolate chip cookies and mac and cheese"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred calming swap for late-night sweets?",
+    "expected_answer": "Chamomile tea with a handful of almonds"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method to reset after a long workday?",
+    "expected_answer": "A 20-minute outdoor walk"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently relocated to?",
+    "expected_answer": "Seville, Spain"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly income range?",
+    "expected_answer": "50,000–80,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "200,000–500,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What physical symptoms is the user currently experiencing?",
+    "expected_answer": "Sore throat, headache, dizziness, and nausea"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current fever temperature?",
+    "expected_answer": "99.8°F"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current level of emotional distress?",
+    "expected_answer": "Overwhelmed and hopeless at times"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's partner's name?",
+    "expected_answer": "Daniel Lopez"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When was the user's partner born?",
+    "expected_answer": "2003-04-06"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where was the user's sister born?",
+    "expected_answer": "Valencia, Spain"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current level of fatigue?",
+    "expected_answer": "Most days, 5 out of 7, with energy level 3 or 4 out of 10"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current appetite like?",
+    "expected_answer": "A bit lower than usual, but no significant weight change"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current emotional state?",
+    "expected_answer": "Overwhelmed and hopeless at times, with fleeting thoughts of self-harm without intent or plan"
+   }
+  ],
+  [],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where does the user's sister live?",
+    "expected_answer": "Barcelona, Spain"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's dad's reading preference?",
+    "expected_answer": "Historical non-fiction"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently relocated to?",
+    "expected_answer": "Bilbao, Spain"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What kind of cake did the user bring to the office?",
+    "expected_answer": "Lemon drizzle"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's brother's suggestion for a Madrid visit?",
+    "expected_answer": "Neighborhood spots, not touristy places"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When did the user get married?",
+    "expected_answer": "2023-04-12"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When does the user experience a slump after lunch?",
+    "expected_answer": "Around 3pm"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What are the user's slump food cravings?",
+    "expected_answer": "Ice cream or chips"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What time zone is the user in relative to their home team during the trip?",
+    "expected_answer": "Five hours ahead"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "How long is the user's business trip?",
+    "expected_answer": "Seven days"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "How many social events is the user joining each week during the trip?",
+    "expected_answer": "Three"
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently relocated to?",
+    "expected_answer": "Barcelona, Spain"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's monthly income range?",
+    "expected_answer": "25,000–50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's savings range?",
+    "expected_answer": "50,000–200,000"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current marital status?",
+    "expected_answer": "Divorced"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "How is the user describing their current social life?",
+    "expected_answer": "Staying in contact with their network"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Does the user take naps during the day?",
+    "expected_answer": "Yes, sometimes nap 15–20 minutes on workdays and 30–60 minutes on weekends"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current medication/supplement regimen?",
+    "expected_answer": "Daily multivitamin and birth control"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred duration for the city building game session?",
+    "expected_answer": "90 minutes with a hard stop"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred outdoor activity for a relaxed weekend?",
+    "expected_answer": "Walks or markets, and sometimes a short bike ride"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's birthday?",
+    "expected_answer": "1998-06-14"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What type of cake did the user attempt to bake?",
+    "expected_answer": "Lemon cake"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What did the user mistakenly add to the cake batter?",
+    "expected_answer": "Salt"
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's reason for pulling back from socializing?",
+    "expected_answer": "Social burnout and wanting firmer boundaries"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of social re-engagement?",
+    "expected_answer": "Low-pressure activities like walks or quick coffee"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's concern about setting boundaries?",
+    "expected_answer": "Worrying about sounding rude or being perceived as unapproachable"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of social gathering when involving family and a friend?",
+    "expected_answer": "Baking and movie night with family and a friend"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred type of social gathering when involving family and a friend with irregular hours?",
+    "expected_answer": "Baking and movie night with family and a friend, with flexible timing for the friend"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's new monthly income range?",
+    "expected_answer": "$5,000–$10,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "$10,000–$50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's estimated monthly expenses?",
+    "expected_answer": "$2,500"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method to stay focused during the writing session?",
+    "expected_answer": "Pomodoro 25/5 with a motivational cue"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred reminder lead time for the swim event?",
+    "expected_answer": "15 minutes before"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred method for check-ins with their dad?",
+    "expected_answer": "Short texts"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred way to introduce Charles to friends?",
+    "expected_answer": "Start with a smaller, casual gathering where he can meet one or two people first"
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently relocated to?",
+    "expected_answer": "Madrid, Spain"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When did the user start feeling emotionally distressed?",
+    "expected_answer": "A few weeks ago, with a clear increase in the last week"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What specific stressors contributed to the user's emotional distress?",
+    "expected_answer": "Deadlines, awkward family texts, and poor sleep"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What emotions is the user currently experiencing most?",
+    "expected_answer": "Anxiety and sadness"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's preferred meal option during recovery and busy weeks?",
+    "expected_answer": "Boiled chicken"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "When does the user's dad usually cook family meals?",
+    "expected_answer": "Saturday afternoons"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What type of dishes does the user's dad typically cook?",
+    "expected_answer": "Andalusian dishes"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "10,000–50,000"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's estimated monthly expenses?",
+    "expected_answer": "2,500"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's mom's birthday?",
+    "expected_answer": "1965-05-20"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Which social activity felt easiest for the user to join?",
+    "expected_answer": "The hike"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Which social activity made the user more self-conscious?",
+    "expected_answer": "The art class"
+   },
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What was the user's small win from the hike?",
+    "expected_answer": "Exchanged phone numbers with someone they talked to about trail recommendations"
+   }
+  ],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "What is the user's current savings range?",
+    "expected_answer": "200,000–500,000"
+   }
+  ],
+  [],
+  [
+   {
+    "action": "WRITE",
+    "target_id": null,
+    "query": "Where is the user currently relocated to?",
+    "expected_answer": "Barcelona, Spain"
+   }
+  ],
+  []
+ ],
+ "extractions": [
+  [
+   {
+    "content": "User is named Elisabet Martínez.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is feeling emotionally distressed.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an online friend named Ana Fernández.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a colleague named Carlos Mendoza.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has been feeling tension and a knot in the chest.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has told Ana about emotional struggles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has not told Carlos about emotional struggles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User finds small, meaningful conversations restorative.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User finds loud, crowded moments draining.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User enjoys a spicy hotpot with close friends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering online counseling for flexible support.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to try a grounding exercise.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to send a message to Ana about preferred messaging times.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to schedule 10-15 minute breaks between meetings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to try a solo hotpot on low-energy days.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to follow up with a check-in next Thursday at 3 pm.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User lives with their partner and they are mostly on the same page about not having children.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's immediate family is back in Madrid, Spain, and they try to visit when they can.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's parents are relaxed about their life choices.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a sister who lives nearby to their parents and they chat often about day-to-day stuff.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's daily life with their partner is flexible, with relaxed mornings and long writing and research sessions a few times a week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User likes to make a big mug and snack setup and often makes a strawberry smoothie to sip on during long writing and research sessions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their partner try to coordinate so one of them can be social while the other finishes work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their partner travel a fair bit, even if just long weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User sometimes feels pressure from friends, family, or society about not having children.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User usually deflects with something light or says they're not planning anything right now when asked about having children.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their partner save differently and can prioritize things like travel, home improvements, or paying extra on loans.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User does freelance writing and occasional research projects, which suits a more flexible lifestyle.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is a mix of comfortable and cautious about their child-free lifestyle.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User values close friendships and community ties.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their partner have touched on plans for future caregiving or companionship as they age.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels relief and curiosity about not having children, and occasionally feels a twinge of missing out on a specific kind of closeness.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User works as an intern at a government organization called \"Artificial Intelligence\".",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User earns between 10,000 and 25,000 per month.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has savings between 200,000 and 500,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's birthday is 1999-04-21.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in converting to a full-time role at Artificial Intelligence.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is working on improving a classification model used for routing internal queries.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's target audience for the model improvements is a mix of technical team leads and policy analysts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's internship lasts for four months.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's team cares most about routing accuracy and latency.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is divorced and lives in Madrid, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User moved into current apartment in Lavapiés soon after divorce.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User lives alone in an apartment in Lavapiés.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User handles utilities, lease, and cooking for one.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences loneliness some evenings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User works as a freelance journalist with an irregular schedule.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a cat.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers in-person emotional support.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants low-cost emotional support and practical housing tips.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs help with empadronamiento and updating utility addresses.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for roommate tips or cheaper housing options.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a mother born on 1971-12-03 who checks in often.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's father is an Operations Director at Iberomotores S.A. with over 30 years of experience in manufacturing/operations.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers evening options for emotional support and socializing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants reputable groups and municipal services for emotional support.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is open to either finding a roommate or moving to a cheaper neighborhood.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has three siblings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User lives in Barcelona, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a weekly follow-up check-in at 4:30 on Fridays.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a focus block from 8:30 to 10:00 each morning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has message-check windows at 10:30 and 3:30.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an end-of-day review at 6:15.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has alarms at 8:25, 3:00, and 6:15.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a weekly review to track hours worked, focus sessions, and energy rating.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a micro-reward for completing the focus block each day.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a calendar note: 'Focused work - better outputs for everyone. Please message if urgent.'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a script to send to sister: 'Thanks for offering to help - it means a lot. I'm trying to limit late work hours to avoid burnout, so I may decline extra errands sometimes. I appreciate your understanding.'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a team message: 'Quick update - I'm trying a focused work routine this week. I'll be in a heads-down block 8:30-10:00 and checking messages at 10:30 and 3:30. If something's urgent, please mark it urgent or ping me. Thanks!'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a focus block set as recurring in the calendar.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a 20-minute outdoor walk as a mini-reset.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a 15-minute weekly review to track wins, frictions, and tweaks.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a pattern of eating light breakfasts, heavier meals later in the day, and consuming caffeine.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences mid-afternoon energy crashes and cravings for sweet foods, often leading to guilt and anxiety.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User associates comfort foods like chocolate chip cookies and mac and cheese with feeling better, often due to family recipes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's dad has a hybrid work schedule, leading to rare family dinners and increased stress eating.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User practices mindfulness with short breathing exercises and uses them to curb cravings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User preps snacks like overnight oats, smoothies, and hard-boiled eggs for steady energy.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User uses a hunger rating scale from 1 to 10 to assess true hunger and make mindful choices.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to try a calming evening swap of chamomile tea with almonds instead of chocolate.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User intends to write a fridge prompt for mindful eating: 'Pause, breathe, ask: Am I truly hungry? Rate 1–10 – then choose.'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to note hunger rating and mood after the evening swap for tracking progress.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will prep quinoa and roasted veggies on Sunday for a warm grain bowl lunch.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will text a friend for a 60-second breathing check-in at 3pm tomorrow.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will use a one-sentence lock-screen reminder: 'Pause, breathe, ask: Am I truly hungry? Rate 1–10 – then choose kindly.'",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is free from work commitments for the immediate future.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels a mix of relief and anxiety about the free time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User studied at the University of Barcelona.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a mix of rest and structured time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to catch up with family during free time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers time-boxed goals with 45-minute slots and short breaks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes learning, then wellbeing, then admin tasks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants daily 45-minute learning sessions in the morning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers morning walks for wellbeing, with indoor stretching as a backup.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants admin tasks batched into one short slot after lunch.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a weekly plan with two rest days, daily learning, admin, and wellbeing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants notification rules to help stick to the plan.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to keep communication open with one colleague.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a short, polite auto-reply template for contacts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants specific wellbeing activities: walks, yoga, and journaling.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers evening journaling as a wind-down.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User transitioned into entrepreneurship and is now in a senior role at Future Intelligence in the manufacturing industry.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User relocated to Seville, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's monthly income range is 50,000-80,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has savings in the range of 200,000-500,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is overseeing manufacturing operations, supply chain decisions, product development priorities, and hiring for the first team.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is involved in early customer outreach and partnerships.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's business goals include ramping production, signing local manufacturing contracts, and raising a seed round within 6-12 months.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to hire 3-5 people in the near term.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's personal monthly costs in Seville are modest, around a few thousand euros.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a younger sibling born on 2005-03-19 and needs to keep funds available for family obligations and education-related expenses.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's top priorities for capital use are hiring a small core team, securing a workspace with light manufacturing capability, and buying initial tooling/supplies.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering using savings to avoid dilution or raising external funds sooner.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is thinking about a milestone-based funding plan.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to handle administrative steps in Seville, including residency registration, NIE, business legal form, tax registration, and opening a business bank account.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering hiring locally and wants to know about the talent pool in Seville for manufacturing and engineering.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for workspace options in Seville with light manufacturing capability.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User reported physical symptoms including sore throat, headache, dizziness, fatigue, and nausea.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User described symptoms starting two days ago with worsening dizziness today.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User reported headache severity of 6 and dizziness of 5, spiking to 7 when standing up quickly.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned low-grade fever of 99.8°F and shallow breathing with anxiety.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User expressed difficulty with self-care, including not eating much, not showering, and canceling plans.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User felt overwhelmed and hopeless but denied self-harm thoughts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User decided to call their doctor's office but was anxious about waiting on hold.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User requested help drafting a script for calling the clinic.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User received advice on at-home steps including slow movements, fluids, rest, and over-the-counter medication.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User requested grounding and breathing techniques to manage anxiety.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User tried breathing and grounding techniques and felt slightly calmer.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned having siblings and an online friend who have been supportive.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User decided to message their sibling and online friend for support.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User expressed concern about finances if needing urgent care.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User requested general tips for finding low-cost clinics.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User requested help drafting a message for telehealth.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User wants to reconnect with an old college friend named Sam.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and Sam were roommates freshman year and used to do late-night study runs.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and Sam have a Bachelor's degree and graduated from the same college.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to maintain a low-effort connection with Sam.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to send a weekly one-line check-in message to Sam on Sunday evenings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to send the first message at 7:30 PM on Sunday.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's first message to Sam will reference their late-night study snack runs.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's first message to Sam is: 'Hey Sam \n\nThought of our late-night snacks. How're you doing?'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will set a phone reminder with the message draft included.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will check in with Sam two weeks later to assess the connection.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is dating Daniel Lopez (born 2003-04-06).",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister was born in Valencia, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's dad has mild hypertension managed with meds and diet.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants celebrations to be low-key to accommodate dad's health needs.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "Daniel likes music, hiking, and trying new cafés.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User suggested a pastry night as a celebration idea.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to pace the relationship slowly and set boundaries.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about privacy and social media boundaries.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to introduce Daniel to parents in a low-key, short setting.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is preparing a playful text to ask Daniel out for coffee and pastries.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to set phone boundaries during dates without sounding harsh.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is preparing a two-week plan for dates, check-ins, and a family intro.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to discuss exclusivity and pacing in a gentle manner.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about safety when meeting Daniel.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to share the relationship with close friends and family.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is preparing for potential disagreements and wants strategies to handle them.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has been feeling fatigued and emotionally distressed for the past six weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences fatigue most days, rating energy level between 3 and 4 out of 10.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's fatigue affects work performance, leading to distraction and slower task completion.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has noticed changes in sleep patterns, including waking up groggy and having difficulty falling back asleep.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a slightly decreased appetite but has not experienced significant weight changes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is experiencing emotional distress and has had fleeting thoughts of self-harm without intent or plan.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels safe at home and has a few friends to reach out to for support.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has started a daily symptom log to track sleep, energy levels, mood, and other relevant factors.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to call their primary care doctor within the next 7-10 days to discuss symptoms and seek support.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is implementing a sleep routine, including consistent wake-up and bedtime, avoiding caffeine after mid-afternoon, and creating a calming wind-down.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is practicing activity pacing, breaking tasks into short chunks, and scheduling brief walks three times a week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is using grounding techniques, such as the 5-4-3-2-1 exercise and deep breathing, to manage emotional distress.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is avoiding major life decisions and relying on substances to cope with distress.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering reaching out to a therapist for short-term support and coping strategies.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is reframing self-care as necessary maintenance and scheduling short, regular breaks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to inform their manager about their situation if they need temporary adjustments or flexible timing for appointments.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is Elisabet Martínez.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in watercolor painting.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User enjoys the unpredictable flow and blending of watercolor colors.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers loose, less detailed watercolor pieces.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User completed a series of five floral postcards.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User framed some postcards as gifts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is working on improving control of washes and experimenting with granulation.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to build a small portfolio of postcards to sell at a community market.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User struggles with time management due to job and family commitments.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a small watercolor kit including a pan set, two round brushes, and cold-pressed paper.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User uses masking tape to hold edges.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in practicing granulation.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to try a granulation exercise the next day.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User posts some work on Instagram but prefers selling locally.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has had some success selling postcards at a community fair.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a pricing formula for postcards.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has inconsistent sleep and engages in late-night doomscrolling, which worsens mornings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences mood swings between 'pretty good' and low-energy states.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User struggles with motivation and energy for exercise, often feeling guilty about rest.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels pressure to 'keep up' with others' timelines, leading to comparison anxiety.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User values skill growth and a steadier routine but finds habit formation challenging.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is inspired by a colleague's disciplined reading habits but feels intimidated.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers podcasts and short articles for professional learning but feels they are shallow compared to in-depth reading.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in integrating reading into daily life through micro-reads and audiobooks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has inconsistent energy levels, with dips midweek and reliance on caffeine.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a sibling with mild osteoarthritis, affecting family outings and social plans.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering a casual book club for socializing and learning, with a focus on discussion and sharing ideas.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a variety of hobbies but struggles with consistency and pressure.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to start with two 45-minute deep-work blocks and a wind-down ritual.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about balancing work and social life without a rigid schedule.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for practical, non-preachy next steps to try this week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in tracking progress without becoming obsessed with metrics.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User was born in Seville, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mother is a primary school teacher in Madrid public school system.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's father is a Sevilla FC fan who watches most matches live on weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother plays online games late, usually after 9pm on weekdays and longer on weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a white shirt with a coffee stain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User uses vinegar and baking soda to treat coffee stains.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to buy a patterned shirt for future-proofing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mother finds part-time work in Madrid public school system fulfilling.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's father asks about wearing red for Sevilla FC matches.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother sends a GIF of a spilled latte.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mother says people make the day in schools, not the other way around.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's shirt has a faint brown halo from coffee stain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to use a blazer to cover the stain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's shirt is machine washable cold.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's shirt should be air-dried after treatment.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's shirt should not be exposed to heat until stain is gone.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a sister in Barcelona, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's dad reads historical non-fiction in the evenings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers vegetarian options.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User practices pottery and made a small bowl that cracked in the kiln.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to involve their dad in activities.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User enjoys a Mediterranean playlist for calls with their sister.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User likes simple recipes, such as garlic-lemon pasta.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a quick relaxation move at their desk.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to make calls with their sister feel fresh.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a bedtime routine suggestion.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a fast breakfast to prep ahead.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a pottery class that conflicts with work emails.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a mini challenge to make something in an hour.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User listens to music while working on clay.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 15-minute focus playlist for pottery work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to stay motivated through busy weeks.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a work status of 'busy' and needs support getting organized.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's work status changed due to a new project from their manager and covering for a teammate.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has urgent tasks: report due tomorrow, client call at 3pm, and inbox backlog with time-sensitive requests.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has about three focused hours this afternoon and an extra hour after dinner.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes report as number one, client prep as two, and inbox as three.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to confirm a plan with siblings later and may step away briefly this evening.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an online friend who messaged about something urgent and needs a quick reply.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's proposed triage includes draft report, client prep, inbox triage, and reply to online friend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's timing plan includes setup, report writing, break, client brief, inbox triage, and wrap.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a 50/10 rhythm for the report block.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's checklist includes a client brief template and a one-liner for the online friend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's client brief is slightly more formal and the friend's message is friendlier with a smiley.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's productivity tactics include the two-minute rule and batching decisions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's checklist includes reminders for the two tactics.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's reminders include a phone timer schedule and a manager status update template.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's client call opener script is concise and ready to use.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User relocated to Bilbao, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a passport and rental contract but no NIE.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother is a student who can help with errands during summer and holidays.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a local bank and needs to open an account.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is not employed and relies on resident registration for healthcare.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is learning basic Spanish and wants to integrate into the community.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about paperwork being in Spanish and needs translation assistance.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering freelancing and needs to handle taxes and social security as an autónomo.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to keep living costs down while settling in.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is worried about safety in Bilbao and wants to know areas to be cautious of.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to meet neighbors and abide by building rules.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is transferring money from home bank and wants to reduce fees.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is setting up utilities and internet and needs guidance.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in recycling and waste collection in Bilbao.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to find local events and groups to meet people.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs a prioritized checklist for the first week.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User brought homemade lemon drizzle cake to office for colleague's birthday.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User spilled coffee on cake box but cake was fine.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's colleague's birthday is November 2, 1989.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's colleague joked about dramatic entrances after coffee spill.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User considered bringing a small plant or group card as follow-up.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User leaned toward ZZ plant for office due to low light.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother in Madrid invited them to visit.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User planned to write a card with short and sweet message.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned a printer meltdown joke with colleagues.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's colleague suggested a 'coffee safety committee' joke.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother recommended neighborhood tapas spots in Madrid.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User planned to organize a small after-work toast for colleague.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned a 'cake ninja' nickname from colleagues.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User planned to send a short team message for after-work toast.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned a digital pool for plant contribution.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned a small story about 80s elevator music.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User married Daniel Lopez on 2023-04-12",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is not currently working",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and Daniel Lopez moved in together",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to rest but needs to handle paperwork like name change, ID updates, and job search",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a week-by-week plan for paperwork and health insurance options",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants tips on adjusting to married life emotionally and practically",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a list of conversation prompts for Daniel",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants announcement messages for friends and family",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a step-by-step name-change checklist with deadlines",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants documents needed for passport and Social Security updates",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants processing times and form numbers for U.S. passport and Social Security",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants tips on keeping documents organized",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a template spreadsheet for organizing documents",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants short-term money steps while settling in",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 30-day budget template",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants first steps for job searching after rest week",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a Master's Degree.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences sluggishness after lunch.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences cravings for ice cream or chips midafternoon.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User consumes coffee to push through afternoon slumps.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an online friend who doesn't have kids.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister has irregular work hours and peaks during flu season.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's family dinners are irregular.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences afternoon slumps around 3pm.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants practical swaps to avoid afternoon crashes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in mood-boosting snack ideas.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers quick and not fussy snack ideas.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences heaviness and fog after dinners.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to know how to tell if a meal is balanced.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about hydration.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User drinks a lot of coffee.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in small swaps for mood improvement.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is on a business trip in a time zone five hours ahead of their home office.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's trip duration is seven days.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has three social events this week: two dinners and one informal networking meetup.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has two deliverables due during the trip.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has regular standing meetings during the trip.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to protect their morning productivity by blocking 8-11 a.m. local time for deep work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User communicates their core working hours to the team and sets an emergency contact channel.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User syncs calendars across time zones and includes buffers around meetings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User attends no more than two social events per week fully while using one to network deliberately.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User captures decisions and action items in a single note with owners and deadlines.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User schedules a half-day buffer after the trip to process notes and follow up on tasks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User sends a brief availability message to the team before the trip.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User sets up an auto-responder with specific dates, time zones, core hours, and emergency contact information.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User uses one notes doc or notebook app to keep notes tidy while hopping between meetings and events.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User creates a dated section for each meeting or event in their notes doc or notebook app.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User uses consistent headers in their notes doc or notebook app: title, attendees, decisions, actions.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User welcomed a baby named James Martin on 2023-07-04.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and James had a vaginal delivery without complications.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and James stayed in the hospital for one night.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "James latched inconsistently during feeds.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is experiencing soreness and tiredness post-delivery.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "James feeds every 2-3 hours and cluster-feeds in the evening.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "James has about 5 wet diapers per day.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User received a lactation handout from the hospital.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about James' feeding and weight gain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is experiencing sleep disruptions with short naps and frequent night waking.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User likes to play story-driven games for immersion and reflection in the evenings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to book a pediatrician visit within the first week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User received a Hepatitis B shot in the hospital.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is preparing for parental leave and needs to submit a doctor's note and register the birth.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is starting parental leave and needs to submit a doctor's note by next Friday.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to schedule a 2-month pediatric visit for vaccines.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User bikes to work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's commute is about 20 minutes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has no fenders on their bike.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is in sneakers.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about getting cold at the office.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is not great at reapplying sunscreen during a busy day.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers synthetic layers instead of wool.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's phone battery drains fast in cold.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is living solo.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to try cold brew instead of hot coffee.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about hydration on humid rainy days.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's team lunch got cancelled due to a colleague's child.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to text a friend to say they're off.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about biking in wet, low-visibility conditions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about wind gusts later.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to stop by the grocery for soup ingredients.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User relocated to Barcelona, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is a Manager at a retail startup called Innovation Tech.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's monthly income is between 25,000 and 50,000 euros.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has savings between 50,000 and 200,000 euros.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is in a temporary rental in Barcelona.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User applied for NIE but hasn't picked it up yet.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User hasn't registered on the padrón or set up social security.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering opening a Spanish bank account for business and personal use.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs a Spanish-friendly checklist for bank account opening.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for recommendations on selecting a Spanish accountant.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to hire three initial roles: store manager, merchandiser, and salesperson.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering hiring permanent staff for store manager and merchandiser roles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to start the salesperson as part-time or commission-based.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a 30/60/90-day checklist for the first 90 days as a manager.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is focusing on in-store metrics for the first 90 days.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a go-to-market plan for a retail startup in Barcelona.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is divorced.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is staying in contact with their network.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is seeking support from close friends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about maintaining boundaries with mutual friends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for practical steps to manage social interactions post-divorce.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering joining new groups or activities to expand their social circle.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to schedule a call with a close friend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking up therapists and support groups.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User experiences daytime fatigue, most pronounced in afternoons.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User gets 7-8 hours of sleep but wakes unrefreshed.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User sometimes naps 15-20 minutes on workdays and 30-60 minutes on weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's fatigue affects concentration at work and ability to exercise.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User takes daily multivitamin and birth control.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mood has been stable.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to track symptoms for two weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will check in with clinician after two weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will track sleep times, quality, energy ratings, naps, meals, activities, caffeine, and mood.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will try sleep and pacing strategies, limit caffeine to early morning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will mention nocturnal awakenings if they occur.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will note any new symptoms like increased thirst, changes in bowel habits, or new headaches.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will set daily reminders to fill out tracking template after lunch and before bed.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will inform manager about temporary schedule shift for energy management.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will request consideration of basic labs (CBC, TSH, B12, vitamin D) and medication review.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User wants a mix of relaxation and productivity during the weekend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a friend's brunch on Saturday morning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has chores: laundry and a grocery run.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother studied Computer Science and suggests automating tasks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User likes playing city building games and usually plays late at night.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom has mild osteoarthritis in her knees and needs low-impact activities.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a shorter, intentional city building game session in the evening.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to prioritize rest over productivity during the weekend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is willing to spend up to three hours on chores and errands across the weekend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers the longer hobby time on Saturday evening.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 90-minute city building game session with a hard stop.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User usually wakes up around 9 a.m. on weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's friend's brunch is at 11 a.m. on Saturday.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a focused grocery list to keep the grocery run short.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a short walk with their mom, under 30 minutes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a checklist for the weekend plan.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has improved physical health and emotional stability over six weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences occasional low mood in the evenings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers weekly check-ins for progress monitoring.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a morning micro routine after brushing teeth: drink water, 30-second stretch, 15-second gratitude.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an evening wind-down routine: three slow breaths, herbal tea, dim screens 30 minutes before bed.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has midday hydration and walk reminder at 12:30pm.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has weekly check-in at Sunday 7pm.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has phone push reminders at 7:30am, 12:30pm, 9:30pm, and weekly check-in.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a motivational phrase 'Small steps add up' included in every reminder for the first two weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a two-week follow-up check scheduled.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User prefers a mix of outdoor and cozy activities for weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User likes walks, markets, and short bike rides as outdoor activities.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User enjoys cultural spots and has a degree from the University of Seville.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a tight budget and prioritizes low-cost options.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User works late most nights and has medium energy levels.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to keep Saturday night free for online gaming with a friend in Valencia, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to invite a local friend last minute if possible.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a half-day plan on Saturday, with errands integrated.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a low-cost movie suggestion for the evening.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a one-line checklist for Saturday's outing with lightweight items.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a one-liner message to their online friend confirming gaming session time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a compact plan to paste into notes for Saturday.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a short reminder plan with times for phone notifications.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a gaming night checklist with essentials.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a playful tone in the message to their online friend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a note about the time zone in the message to their online friend.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User was born on 1998-06-14.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User celebrated their birthday with a lemon cake that turned out to be salty due to using salt instead of sugar.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's online friend is available most weekdays for collaboration and accepts occasional weekend projects.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their friend turned the salty cake into a trifle by crumbling it into glasses with whipped cream and fruit.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their friend ordered pizza as a celebration after the cake mishap.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their friend discussed kitchen disasters and planned a collaborative recipe session next week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User decided to label spice jars with big marker to prevent future mix-ups.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User received a digital recipe card from their friend with step-by-step photos.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User joked about labeling spice jars in big marker as a life hack.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their friend planned a virtual 'mug cake challenge' to compare results.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User decided to organize their spice shelf as a weekend project or a weekday sprint with their friend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and their friend planned a 'rescue sprint' after any kitchen experiment.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User found a ribbon from a cake box and tied it onto the spatula as a memento.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User considered trying a mug cake next time for lower stakes and faster feedback.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User planned to keep salt in a different shelf from baking supplies to prevent mix-ups.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User made honey on toast as a simple, satisfying dessert after the cake mishap.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User mentioned being an only child.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's jacket is thin and they layered a sweater under it.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's feet got wet due to puddles at the station.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User forgot to bring a microfiber towel.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User debated running errands after work due to drizzle.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wore flats instead of booties due to weather app prediction.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mood dipped due to slow commute and wet socks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User grabbed a cinnamon latte to improve mood.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User should carry sunscreen even on cloudy days.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User ran into a colleague from marketing at the platform.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's colleague is married.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's rain jacket is nylon and soaks through quickly.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User forgot to bring a rain cover for their bag.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User considered a portable hand warmer for colder days.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User noticed traffic delays on the app.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User asked for layering rule of thumb for unpredictable spring days.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is a licensed mechanical engineer with a degree in mechanical engineering.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences low energy in the mornings, often hitting snooze multiple times.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels drained by late afternoon due to work demands.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a mix of meetings and technical work in their daily routine.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User finds constant context-switching frustrating and detrimental to their workflow.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User completed a tricky assembly drawing and received positive feedback.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a low mood with swings between motivation and foggy states.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has reduced social interactions, with meetups every other weekend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is open to trying small tweaks to reduce the impact of interruptions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User enjoys tinkering with small builds and listening to podcasts while working.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers short, low-effort actions to improve their routine.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in a 5-minute midday reset after lunch.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants the reset to involve a screen break and breathing exercises.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about consistency and scheduling the reset.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a phone alarm over a calendar event for the reset.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a simple way to track their mood and progress.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is experiencing social burnout and wants firmer boundaries to protect their energy.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels a mix of relief and loneliness due to reduced social interactions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is cancelling more plans, skipping calls, and turning down family invites.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is prioritizing low-pressure social activities like walks and coffee meetups.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about feeling awkward when reaching out to reconnect with people.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering a gradual re-engagement plan with fewer social activities and more recovery time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is introverted and prefers fewer social interactions with more recovery time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is worried about energy crashes and wants to set boundaries without sounding rude.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a simple weekly schedule that fits with low energy and full-time work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about losing friends if they keep being quiet and wants to keep relationships alive with limited contact.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering whether their withdrawal might be a sign of depression and wants to know when to seek professional help.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a friendly message to set a boundary with someone who expects spontaneous hangouts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a simple reminder system to help them follow through with small social steps.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a sample week schedule that fits with low energy and full-time work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a way to respond to pushback from friends when setting boundaries.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a way to reconnect with a group they have drifted from.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User's sister works as a registered nurse at Hospital Universitario La Paz in Madrid and has irregular shift hours.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister may join the baking activity in the evening if her shift allows.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom is involved in baking family recipes for holidays and birthdays, typically on long weekends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister prefers to help with finishing touches and choosing music during the baking activity.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to invite Ana, a friend who is easygoing and great at small tasks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister is likely to arrive in the evening to help with final glazing and serving.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom is expected to lead on the family tart crust and blind-baking.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's role is to prep pastry cream and coordinate the schedule.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "Ana's role is to slice fruit, prepare glaze, and assemble the tart.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister may not be able to attend the baking activity if her shift does not allow it.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to message their sister and mom to confirm attendance and roles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister is expected to arrive in the evening if she can attend.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom is expected to bring her famous family recipe items, including her tart pan and jam.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's sister is expected to help with final glazing and serving if she can attend.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User accepted an internship at Innovation Tech in the technology industry.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will be working as an intern with a monthly pay range of $5,000–$10,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has between $10,000 and $50,000 in savings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User starts the internship next Monday and it is hybrid with a couple days in the office.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is excited about the internship but feels anxious about how startups operate compared to more structured companies.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a checklist for the first few days of the internship.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is worried about ambiguous responsibilities and how to approach negotiating responsibilities or making a case for more ownership.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to be considered for a full-time position after the internship and is asking how early to bring it up and how to phrase it without sounding pushy.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to prioritize skill development to maximize the internship experience.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking how to split time between learning and shipping features with a 40-hour week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking about short-term budgeting and emergency funds with a monthly income of $5,000–$10,000 and savings of $20,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking about prioritizing career spending with a budget of $2,000–$5,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking for sample phrasing to ask to own a feature or project.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking when to bring up compensation or title changes after leading a small project.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking about building a resume and portfolio while respecting NDAs.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is asking about updating LinkedIn with the internship title.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a personal project involving writing a blog post and code cleanup.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an errand to pick up dry cleaning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers to prioritize writing over coding.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 10-minute travel buffer for the dry cleaning errand.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 15-minute calming walk after writing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 10-minute reminder before the walk and dry cleaning errand.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 5-minute pre-reminder for the writing session.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a motivational cue for the writing session: 'Focus now \\\\u2014 25 minutes of momentum.'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to schedule coding for tomorrow morning after swimming.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to schedule swimming on Monday, Wednesday, and Friday mornings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a 15-minute reminder before swimming and a 10-minute reminder before coding.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants the coding event marked as tentative and 'free' in the calendar.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to notify the team channel and manager about the availability change.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a casual message for the team channel and a slightly formal email for the manager.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to mention the estimated return time and availability for urgent issues in the messages.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to mention rescheduling coding tasks to tomorrow in the manager email.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has set up a recurring check-in with their dad on Mondays at 8:30 AM via text.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has set up a recurring check-in with their friend on Saturdays at 2:00 PM via text.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has drafted the initial message for their dad: 'Hey Dad \n\nHope your week is off to a good start. Want a quick call later this month?'",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has drafted the initial message for their friend: 'Hey \n\nLong time! I was thinking about those concerts we used to hit. Want to grab coffee sometime soon and catch up? No pressure.'",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is dating Charles Miller (born 1998-07-10).",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and Charles are exclusive.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User and Charles rate their relationship as a 7 on a 1-10 scale.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to introduce Charles to friends gradually.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to set social media boundaries with Charles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to celebrate Charles's birthday (July 10) with a meaningful but low-key event.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to give Charles a food-related gift tied to his occasional preference for bold flavors.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to have low-pressure date ideas with Charles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to have conversation starters for cooking or picnics with Charles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to set boundaries to ensure the relationship moves at a comfortable pace.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to plan a low-cost date with Charles.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to keep small romantic habits consistent without forcing them.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to remember Charles's small preferences like boiled chili fish.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to be thoughtful about gifts, considering experiences or physical items.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to roleplay a conversation about slowing down the relationship pace.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to handle friends' questions about the relationship timeline.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a workload that has settled back to normal.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a few leftover tasks: one urgent, a couple of medium-priority, and one low-priority.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a short plan that respects lower energy levels.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers to shift heavier work to the afternoon and keep mornings for lighter tasks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a checklist for finishing the client report first.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants reminders to avoid forgetting time blocks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a simple desk routine between work blocks with minimal movement.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to avoid slipping back into overload when workload increases.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants quick phrasing to decline extra tasks politely.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering delegating tasks to a married colleague.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a concise morning check-in and an end-of-day wrap-up line.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a compact 3-day plan with time slots and breaks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants the plan shifted one hour later with 50-minute blocks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a weekly 15-minute review slot added.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants simple metrics to track progress without getting obsessive.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to inform their manager that workload is back to normal.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is into watercolor painting and uses it to relax after work.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User finished a portrait of their brother for his 30th birthday.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's brother was born in 1990 and celebrated his 30th birthday in 2020.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User painted the portrait using a photo as a reference.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User sketches freehand when painting from a photo.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User practices quick thumbnail sketches for composition.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User practices single-color value studies to control water and pigment.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User uses a limited palette of warm red, cool blue, sunflower yellow, and a neutral.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to create a color swatch chart.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User learned a wash technique from an online friend who has mild anxiety and uses mindfulness.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User practices a finish ritual to complete pieces.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is shy about posting work online but is considering joining a subreddit or local art group.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for affordable materials and has decided to purchase a 300gsm cold-press paper.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is setting a goal to make a color swatch chart and do two 20-minute value studies this week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to photograph their artwork for online sharing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for inspiration and plans to use photos taken while walking their dog.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is a US citizen living in Madrid, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is on a work contract with a Spanish employer.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is in a short-term rental in Malasaña.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs local registration (empadronamiento), NIE/TIE application, bank account, healthcare, phone/internet setup, and public transport information.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has passport, employment contract, and rental agreement but no NIE/TIE yet.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a moderate budget for private health insurance.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs help with utilities reconnection and costs.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs Spanish phone and internet setup.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs a checklist of tasks for the next two weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a top-10 checklist prioritized for the next two weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a Spanish email template to send to the landlord.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants Spanish phone scripts for setting up a SIM and scheduling fiber installation.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants an explanation of the padrón and its importance.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a prioritized two-week checklist.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a short list of Spanish phrases for daily interactions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a short list of Spanish phrases for appointments.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is experiencing emotional distress with symptoms of anxiety and sadness.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's emotional distress started a few weeks ago but has been increasing in the last week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User attributes the emotional distress to small stressors piling up, including deadlines, awkward family texts, and poor sleep.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User experiences difficulty concentrating, procrastination on tasks, and increased irritability.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has canceled a meetup, skipped a workout, and has inconsistent appetite and fragmented sleep.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has tried using the phone to fall asleep and deep breathing but finds them ineffective.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has tried the 5-4-3-2-1 grounding exercise and box breathing, finding the former helpful.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in sleep hygiene tips and has agreed to try a consistent wake-up time and reducing screen time before bed.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in small daily anchors to help with momentum, such as a morning ritual, midday walk, and evening tidying task.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about snapping at their roommate and has agreed to try a brief pause before responding and to inform their roommate about their emotional state.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering professional help if symptoms persist beyond a few weeks or significantly impact daily functioning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has agreed to track mood and sleep for a week and has outlined a simple action plan for the next week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has agreed to use a brief script to inform a friend about their emotional state.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has agreed to use a mood tracker with a 1-10 rating for mood, sleep quality, energy, and anxiety, along with a brief note on triggers or helpful moments.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has agreed to use a checklist for the next week, including setting a consistent wake-up time, reducing screen time before bed, using grounding exercises, sending a text to a friend, tracking mood and sleep, and taking a midday walk.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has agreed to bookmark the U.S. crisis hotline (988) and NAMI resources.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User married Charles Miller (born 1998-07-10) on 2025-04-01.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User will take Charles's last name as their new legal name.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update Social Security records with a certified marriage certificate.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update driver's license and passport with new name.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update bank accounts and credit cards with new name.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update health insurance with new name.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update tax filings to reflect new marital status.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update beneficiaries on life insurance and retirement accounts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs to update legal documents like wills and power of attorney.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers boiled chicken for simple meal options during busy weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants Google Calendar events and weekly email summaries for name change process.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants social media and formal announcements for marriage.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants thank-you notes for wedding gifts.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants a single-page checklist for name change process.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to update pet's vet records and microchip info.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to update professional platforms like LinkedIn.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User's mother died in 2015, confirmed by public obituaries and death records.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's father works as an Operations Director at Iberomotores S.A., with a steady income in Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's father cooks Andalusian dishes on weekends, particularly Saturday afternoons.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User watched The Last Light, a six-episode drama with themes of memory and regret.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User found the show's sparse piano and distant synth soundtrack effective in conveying loneliness.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's favorite scene was the mostly silent stretch in Episode 3 where the lead walks through an empty arcade.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned a supporting character named Elena, who is quiet and resilient.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User found the middle episodes of The Last Light to be slow and sometimes padded, but effective when leaning into memory sequences.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User compared The Last Light's tone to Black Mirror and its handling of memory to Dark.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User watched The Last Light while their father cooked, making the evening feel cozy.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User found the letter-reading scene in The Last Light to be effective and earned.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User noted the show's use of jump cuts between past and present and wardrobe details emphasizing age and wear.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering writing a short review of The Last Light.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User mentioned the protagonist's routines reminded them of their mother, who used to take morning walks in the park.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User sometimes goes for walks to process things.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in audience reactions to the ending of The Last Light.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is experiencing social withdrawal due to work burnout and social anxiety.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels relieved on some days but experiences loneliness and guilt on others.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's partner and some friends have noticed the change in behavior.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers text-based reconnection ideas over in-person meetings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is an introvert and needs low-effort, low-commitment social interactions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a two-week plan to reach out to a close friend and attend a short meetup.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about maintaining relationships while being more inward.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has created a short check-in message and an apology message for friends.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is seeking strategies to maintain boundaries without pushing people away.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for ways to build energy for short meetups and manage guilt after socializing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering involving their partner in social activities without making them feel like a therapist.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in low-commitment group activities for socializing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about the impact of social media on their mental state.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a follow-up plan to assess progress after two weeks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is seeking practical tips to reduce stress before in-person meetups.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in breathing exercises to manage anxiety.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has two children: James Martin (born 2023-07-04) and Michelle Jones (born 2025-07-04).",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User works as a Senior in Finance at Meituan with a monthly take-home income of 8,000 CNY.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has savings in the range of 10,000 to 50,000 CNY.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's monthly expenses include rent (2,500 CNY), utilities (500 CNY), groceries (1,000 CNY), childcare (1,500 CNY), transport (300 CNY), and other expenses (200 CNY).",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is prioritizing an emergency fund of 3 months of essential expenses (approximately 18,000 CNY).",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering separate accounts for emergency, daily spending, and education savings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to request flexible work arrangements at Meituan.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is preparing for an HR meeting to clarify benefits and leave policies.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is interested in a monthly budget template and a benefits checklist.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User has a friend who is a freelance graphic designer working with clients across Spain and small international clients.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's friend has modest emergency savings and variable income typically around €18,000–€25,000/year.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom was born on 1965-05-20.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a memory of a late-summer night at their family's cabin when they were a teenager.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's memory includes making tea, an oversized hoodie, rain, a candle, and a lamp.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom had a habit of tapping the rim of her cup with a spoon before taking a sip.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's mom called the tea 'medicine' in a half-joking way.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User felt protected and a little wistful during the memory.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to preserve the memory without spending much money.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to share the memory with their mom without making it awkward.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to reconnect with the cabin area without visiting.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to digitize old letters from the time.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to make a small printed book as a gift.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to involve their online friend in designing the book layout.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to create a tactile memento to capture the scent and feel of the memory.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to create a playlist to bring back the memory.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is joining social activities like hiking groups, art classes, and book clubs.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels nervous about social activities, especially art class, due to self-consciousness.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User had a small success at the hike by exchanging numbers with someone.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is unsure about follow-up messages and feels nervous before attending events.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is concerned about overcommitting and wants to manage social stamina.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels guilty about skipping social events and wants to handle that.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for open-ended conversation questions for different settings.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is trying to contribute to two-way conversations and avoid seeming boring.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is trying to remember names and track details about people.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is setting small next steps for the week including attending a meetup and sending a follow-up.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is measuring progress through process metrics rather than outcomes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is dealing with impostor feelings and needs reframes.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for ways to recover from awkward conversations.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is trying to remember names and is concerned about blanking on names.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for ways to store contact information and follow up without nagging.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is setting boundaries when someone wants to hang more than they can manage.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is an entrepreneur working as a senior at a technology startup called Innovation Tech.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's monthly income is in the 10,000-25,000 range.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has savings between 200,000-500,000.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User maintains a morning ritual of hot oat milk while planning.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has an online friend in Valencia, Spain providing tips on local resources.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's immediate responsibilities at Innovation Tech include product strategy, business development, and operational tasks.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's main goals for Innovation Tech are to launch an MVP in six months, generate steady revenue, and set up company infrastructure for hiring.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User aims to hit roughly 50,000/month in revenue by month 12.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has one cofounder handling engineering work, and the user leads the business side.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is not incorporated yet and has been using a personal bank account for startup expenses.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a rough draft of roles and responsibilities with no signed agreements.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's personal expenses are about 6,000/month.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's startup burn (contractors, cloud, marketing) is around 15,000/month.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is planning to bring on a product manager and two contractors (a designer and a developer) initially.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is considering contractors for the initial hires to maintain flexibility and lower overhead.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for an accountant and a lawyer experienced with startups, ideally comfortable with cross-border issues.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User is divorced.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is meeting new people.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User feels a mix of relief and loneliness.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's days are emptier now.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is getting used to making plans on their own.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User used to coordinate everything around family stuff.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has free evenings and weekends now.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has started going to meetups and saying yes to friend invitations.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is attending a local hiking group, a professional networking event, and a weekly trivia night.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User meets new people two to three times a week.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is trying not to overload themselves but doesn't want to isolate.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is hoping for friendships and casual company.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to avoid oversharing too fast.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to keep evenings flexible.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User doesn't want to feel obligated to attend everything.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs time between events to recharge.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User relocated to Barcelona, Spain.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User arrived in Barcelona about two weeks ago.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is in between moving in and fully settled.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for a longer lease but hasn't found anything yet.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User hasn't registered locally (empadronamiento) or applied for any paperwork yet.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is non-EU and needs help with NIE and empadronamiento paperwork.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User has a passport and a short-term rental contract.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is using travel insurance for healthcare but wants to switch to the public system.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User wants to open a Spanish bank account for rent and direct debits.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers public healthcare but will consider private if wait times are long.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User speaks intermediate Spanish and English, no Catalan.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs a GP who speaks English near Eixample.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User's full name is Alex Morgan as it appears on passport.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prefers a public health centre for GP registration.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is researching sensational coverage for work and reads horror stories for that purpose.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User is looking for mid-range flats in Gràcia and Poblenou.",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ],
+  [
+   {
+    "content": "User wants to map a multi-year roadmap to achieve Technology Idealist goal.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User aims to transition from internship to project-lead or policy role in 2-4 years.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to enroll in a short postgrad in data journalism or media policy.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User intends to produce a multimedia investigative series by year 3 with a national outlet and research support from the University of Barcelona.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User plans to scope a nonprofit/social-enterprise offering survivor resources, evidence-based guidance for journalists, and an AI-assisted toolkit MVP to pilot with 2-3 regional newsrooms aiming for a 15-25% reduction in flagged headlines.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes milestones: 0-12 months - cement short postgrad plan, build core skills, secure university research contact, draft investigative series concept and partner pitch.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes milestones: 12-24 months - complete postgrad, publish early reporting samples, secure pilot newsroom partners, prototype AI-assisted toolkit MVP.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes milestones: 24-36 months - produce and publish multimedia investigative series with national outlet and Barcelona research support; run initial pilots.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes milestones: 36-48 months - analyze pilot results, iterate toolkit, formalize governance and staffing.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User prioritizes milestones: 48-72 months - launch nonprofit/social enterprise, scale to more newsrooms, target 100+ survivors supported, toolkit adoption targets, and documented editorial policy contributions.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs specific next steps for first 12 months: Weeks 1-4 - shortlist 3 postgrad programs and reach out to Barcelona faculty; Weeks 5-12 - draft investigative series concept and sample reporting packet.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User needs specific next steps for 12-24 months: finish short postgrad, publish reporting samples, recruit 2-3 regional newsroom partners for pilot, develop MVP feature set, prepare ethics protocols and consent processes, submit mid-size grants for 2-3 year operational funding.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User should use criteria like curriculum and capstone, faculty and network, timeframe and flexibility, research support and funding opportunities, practical training, and reputation and credentials to select between data journalism and media policy courses.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User should build skills in investigative reporting, multimedia production, data analysis, natural language processing, media policy analysis, project and stakeholder management, grant writing, and privacy/security practices.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User should approach Barcelona faculty with targeted, value-driven outreach: identify 2-4 faculty, read their recent papers, prepare a one-page research concept, propose collaboration types, request a video call, offer clear benefits, follow up with resources and timeline.",
+    "action": "WRITE",
+    "target_id": null
+   },
+   {
+    "content": "User should prepare multimedia investigative series by framing it as rigorous, ethical, and impact-focused: craft investigative question, assemble research plan, build reporting packet, map legal/privacy risks, outline public interest and policy implications, include research methodology appendix,附件",
+    "action": "WRITE",
+    "target_id": null
+   }
+  ]
+ ]
+}

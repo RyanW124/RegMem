@@ -1,0 +1,2301 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-07T21:35:37.175203+00:00",
+  "max_repairs": 2,
+  "evidence": "[Session date: 2025-10-27]\nuser: Hey — I've been tinkering with my hobby again and thought I'd chat about it. Lately I've been building small indie games in my spare time and it's been a nice way to unwind.\nassistant: That sounds great — indie game making is such a creative outlet. What part of building games do you enjoy most right now?\nuser: I really like designing mechanics and the problem-solving side of it. Right now I'm prototyping a puzzle-platformer with some gravity-flip mechanics and simple pixel art.\nassistant: A gravity-flip puzzle-platformer sounds fun and distinctive. How did you get into game development in the first place?\nuser: I actually picked it up mostly on my own. I was raised in foster care after both birth parents were absent from my life and no record of a biological mother exists, so I learned to occupy myself with projects early on. Coding and making small games stuck with me.\nassistant: Thanks for sharing that — it makes sense that self-driven projects would become such a meaningful outlet. Do you think that background shaped the kinds of projects you choose or the way you work?\nuser: Definitely. I'm pretty self-taught and tend to pick projects that let me iterate quickly. I use Godot for prototypes and a bit of C# in other projects, and I do my pixel work in Aseprite.\nassistant: Those are solid, approachable tools for solo devs — Godot and Aseprite are great for fast iteration. What parts of the workflow do you find most satisfying: the coding, the art, or seeing players react?\nuser: It's a mix. I like the mental puzzle of coding, but I also enjoy tweaking visuals and feedback. I tend to do late-night debugging sessions and a mug of hot cocoa is my go-to comfort drink while I work through weird bugs.\nassistant: I can picture that — quiet late-night sessions with a warm mug are perfect for focused work. When you hit those weird bugs during debugging, what kinds of problems usually trip you up?\nuser: Edge cases in physics interactions, scope creep when I keep adding features, and sometimes losing momentum because I get stuck for hours. Also organizing assets and keeping versions straight can be annoying.\nassistant: Those are very common pain points. A couple of small, practical moves can help: set tiny micro-goals for each session so you have a win, use an issue tracker for scope control, and commit early and often so asset/version problems are easier to undo.\nuser: Got it. Do you have quick suggestions for where to learn better pixel art and cheap ways to get sound effects?\nassistant: For pixel art, concise tutorials and following makers who post process breakdowns helps a lot; Aseprite tutorials and step-by-step YouTube channels are great. For sound, tools like Bfxr and free libraries on OpenGameArt can produce decent SFX without a budget.\nuser: I could use better habits for debugging — I sometimes get frustrated and burn out mid-session. Any tactics to get through that without losing momentum?\nassistant: Try timeboxing: work for 25–50 minutes and then take a short break. When stuck, switch to a different concrete task (write tests, polish art, or document behavior) to keep momentum. Rubber duck debugging — explaining the issue aloud or in a notebook — often surfaces the issue fast.\nuser: I actually shipped a small boss fight last week as part of the prototype, which felt like a real milestone.\nassistant: That's awesome — shipping a boss fight is a meaningful step. What part of making the boss felt most challenging?\nuser: Tuning the enemy behavior and timing attacks was the worst; pathing and state transitions kept getting tangled so the boss would act oddly.\nassistant: For behavior issues, logging state transitions and drawing a simple state diagram can help pinpoint where things diverge. You can also temporarily simplify the boss to isolate the problem, then reintroduce complexity gradually.\nuser: That makes sense. For a solo project, what do you recommend for version control and asset handling so I don't lose work?\nassistant: Git with frequent commits is the baseline; use branches for features and Git LFS if you have larger assets. Name assets with clear conventions and keep a simple changelog or short commit messages so you can trace changes later.\nuser: I'm thinking about maybe doing a few paid commissions or even selling a small demo one day. Curious whether I should aim for that or keep this purely a hobby.\nassistant: Either path can be rewarding. If you want paid work, start by polishing a tiny vertical slice and offering it as a short paid demo or commission sample. If you prefer hobby pace, focus on small releases and community feedback. Both approaches benefit from a clear portfolio.\nuser: If I were to make a small demo to sell, where's a good place to host it and how do I price something tiny?\nassistant: itch.io is a friendly platform for small paid demos and experimental projects. Price modestly if it's short — even a pay-what-you-want model with a minimum can work. Focus on clear marketing: a nice screenshot, short description, and a demo video or GIF.\nuser: Marketing always feels scary. Any quick tips for reaching players without burning hours on promotion?\nassistant: Share small, regular devlog updates with short GIFs, post to genre-specific Reddit threads, and try a few targeted tweets or posts in relevant Discord servers. Consistency and a few eye-catching clips are often more effective than long campaign pushes.\nuser: Balancing this with my day job is tricky — I end up doing the late-night sessions and then feeling wiped out the next day.\nassistant: Short, focused sessions work better than marathon nights. Try two or three 45-minute sessions per week with clearly defined goals, and reserve one longer session for creative flow. That helps maintain steady progress without total exhaustion.\nuser: I also feel a bit isolated when I'm working on stuff alone. Growing up in foster care made me kind of used to being independent, but community would help.\nassistant: Feeling isolated is understandable. Online communities, local meetups, or collaborative game jams can be great places to connect with others who understand the workflow — low-pressure ways to get feedback and camaraderie.\nuser: I've thought about joining a game jam but I'm nervous about deadlines and not being able to finish.\nassistant: Try a small jam with a short time commitment or set a personal goal to only make a tiny, complete MVP — a core loop that works. Jams are about learning and shipping something small; finishing a minimal version is a real win.\nuser: Any particular jams you think are good for first-timers?\nassistant: Itch.io host many beginner-friendly jams, and Ludum Dare offers short ones too. Look for theme prompts that inspire a simple mechanic and don't require a full team, or search for jams labeled 'newcomer' or 'tiny.'\nuser: How do I handle music and sound if I don't have the budget to hire someone?\nassistant: There are free and low-cost options: OpenGameArt for community-contributed tracks, simple chiptune tools, and lightweight SFX generators like Bfxr. You can also reach out to student composers who might trade assets for credit.\nuser: During jams I always worry about doing too much and running out of time — any tips on keeping scope tiny?\nassistant: Prioritize the core loop — what the player does repeatedly — and make that fun first. Use placeholder art and simple sound, omit extras like menus or complex save systems until the core is solid, and cut anything that isn't essential to the experience.\nuser: I'd like to learn state machines and pathfinding more properly — any straightforward ways to practice those concepts?\nassistant: Build tiny focused projects: implement an enemy with a simple finite state machine that only has idle, chase, and attack states, then expand. For pathfinding, follow a basic A* tutorial and apply it to a small grid world so you can see each step.\nuser: If I want to polish a small demo before showing it, what's a quick checklist I could run through?\nassistant: Check the core loop for clarity, add immediate feedback for actions, make controls responsive, fix obvious bugs, tidy up a main menu and basic build, create a clear short description and one or two GIFs, and playtest for a couple of quick sessions.\nuser: Perfectionism kills me sometimes — I rewrite the same mechanic forever. Any mindset tricks to stop that?\nassistant: Aim for 'good enough' first: get a working version, then iterate. Set a hard cutoff for the first pass and document planned improvements for future sprints. Sharing early with others can help you accept iterative progress.\nuser: When I collaborate, how do I make sure artists and audio people aren't frustrated by my changing scope?\nassistant: Give clear briefs with reference images, define deadlines, and agree on placeholders and final assets early. Use version control for assets and communicate changes; small asset naming conventions and a shared folder help everyone stay aligned.\nuser: What about legal stuff if I start selling — should I worry about IP or licensing right away?\nassistant: For a small demo, keep it simple: use original or properly licensed assets, document license sources for any third-party content, and include simple terms in your page. For more complex releases, consider basic research or legal advice, but early on good records and original assets go a long way.\nuser: Can you throw out a few mini-project ideas I could finish in a weekend to keep skills sharp?\nassistant: Sure — make a single-screen puzzle where gravity toggles, build a compact upgrade system prototype (one player stat and three upgrades), or create a short enemy AI demo with pathfinding and a visible debug overlay.\nuser: Which of those would fit best with my gravity-flip puzzle-platformer idea?\nassistant: The single-screen gravity-toggle puzzle fits neatly: make one room where flipping gravity is the core mechanic, and build a few levels that teach and then combine the mechanic — that helps refine the puzzle pacing for your main project.\nuser: When a bug drags on for days, what keeps you from spiraling into frustration?\nassistant: I try to celebrate tiny technical wins: commit a fix, add a logging statement, or write a test. Also, visualizing progress — like a checklist where you cross things off — makes forward motion visible even if the main issue persists.\nuser: I actually fixed a nasty pathing bug recently by drawing out the state transitions on paper and adding a couple of log statements. It was satisfying.\nassistant: Nice — that kind of hands-on debugging is so effective. How did laying it out on paper change your approach?\nuser: Seeing the states visually made the missing cooldown and an accidental transition obvious. Then I wrote a small unit test for that transition and the bug stopped happening.\nassistant: That's an excellent workflow: visualize, isolate, then codify as a test. You might keep a short troubleshooting log for future bugs so you can reuse patterns that worked.\nuser: Any quick ergonomic tips for those late-night coding periods so I don't feel wrecked the next day?\nassistant: Adjust your monitor height so your eyes are slightly down, use a comfortable chair and stretch every hour, and reduce blue light at night with a warmer color temperature. Short stretching breaks and staying hydrated help too.\nuser: Would adding simple CI for a hobby project be overkill? I want to avoid regressions.\nassistant: Basic CI can be lightweight and worthwhile: a GitHub Action that runs unit tests and builds a development build on each push helps catch regressions early. Even one automated test and a build step pays off.\nuser: Should I bother cleaning up code on a hobby project or just let it be messy?\nassistant: Balance is key. Keep core systems readable and add comments where tricky logic lives. Periodically refactor with small commits, and use linters to catch obvious issues. Clean enough to maintain, but don't let refactor become procrastination.\nuser: How do I share work-in-progress screenshots without spoiling surprises for players?\nassistant: Share cropped GIFs or short clips focusing on the mechanic rather than the full level, or post teasers that highlight polish (like particle effects) instead of story elements. A little context in the caption helps too.\nuser: Someday I'd like to teach small dev tips or stream sessions. Do you think that's worthwhile?\nassistant: Absolutely — teaching is a great way to solidify your own skills and give back. Twitch or YouTube can work for streaming; short tutorial videos or written devlogs are great for reach and they're flexible to produce.\nuser: I want to teach but worry about sharing personal stuff. Growing up in foster care is private and I don't want to have to talk about it on stream.\nassistant: You can absolutely set boundaries. Share only what you're comfortable with — focus on technical tips and the creative process, and skip personal history. You control how much you reveal and it's perfectly fine to keep private matters private.\nuser: Okay — could you sketch a simple two-week plan to get a small demo ready for itch.io? Something I could actually follow.\nassistant: Week 1: Day 1–2 lock the core mechanic and make a playable prototype; Day 3–5 build 3–5 short levels and rough art; Day 6–7 playtest and fix blocking bugs. Week 2: Day 8–10 add polish (SFX, UI, feedback), Day 11–12 final bug fixes and builds, Day 13 write store page and make promo GIFs, Day 14 upload and do a soft launch to friends for final feedback.\nuser: Thanks — that's actionable. Last quick tip for staying consistent over months?\nassistant: Keep short, regular habits: one 30–45 minute focused session several times a week, a visible progress log (devlog or checklist), and celebrate every small milestone so momentum compounds over time.\nuser: I think I'll share a bit more: the boss fight I shipped included that pathing fix I mentioned. Want to hear the specifics so I can get suggestions?\nassistant: I'd love to hear the specifics — tell me what you changed in the boss logic and how it behaved before and after, and I can suggest ways to prevent regressions or further improvements.\nuser: I ended up adding a cooldown and rewriting some state transitions so the boss couldn't stack attack states; then I added a regression test and a debug overlay. Can you give me a short checklist to avoid similar regressions in future updates?\nassistant: Nice fix — here's a short checklist: 1) Add focused unit or integration tests for the changed behavior, 2) Keep a debug overlay or logging toggle for quick repro, 3) Create a small regression test case scene you can run manually, 4) Use feature branches and code reviews before merging, 5) Tag releases and keep backups so you can roll back quickly. Those steps should make regressions much easier to catch and fix — and congrats again on shipping that boss fight.",
+  "initial_memory": {
+    "items": [
+      {
+        "id": "89",
+        "content": "User shoots with a Sony mirrorless camera and an iPhone for editing, but is frustrated with low-light editing and inconsistent workflow, aiming to improve low-light photography and build a portfolio.",
+        "source_ids": []
+      },
+      {
+        "id": "272",
+        "content": "User seeks practical steps to manage energy, including sleep hygiene, naps, task prioritization, and exercise.",
+        "source_ids": []
+      },
+      {
+        "id": "273",
+        "content": "User prefers a simple tracking plan with morning, afternoon, and evening check-ins for energy and mood.",
+        "source_ids": []
+      },
+      {
+        "id": "547",
+        "content": "User calls mom more often, who is in San Diego.",
+        "source_ids": []
+      },
+      {
+        "id": "548",
+        "content": "User sets consistent sleep window (11pm-7am).",
+        "source_ids": []
+      },
+      {
+        "id": "549",
+        "content": "User takes 20-30 minute morning walks.",
+        "source_ids": []
+      },
+      {
+        "id": "550",
+        "content": "User cuts down on late caffeine.",
+        "source_ids": []
+      },
+      {
+        "id": "551",
+        "content": "User writes short journal entries nightly.",
+        "source_ids": []
+      },
+      {
+        "id": "552",
+        "content": "User avoids overdoing exercise by increasing duration by 10% max when easy.",
+        "source_ids": []
+      },
+      {
+        "id": "553",
+        "content": "User includes at least one full rest day weekly.",
+        "source_ids": []
+      },
+      {
+        "id": "554",
+        "content": "User tracks perceived exertion to adjust activities.",
+        "source_ids": []
+      },
+      {
+        "id": "555",
+        "content": "User practices short daily check-ins: gratitude note, breathing, predictable wind-down.",
+        "source_ids": []
+      },
+      {
+        "id": "557",
+        "content": "User engages in painting and reading as restorative hobbies.",
+        "source_ids": []
+      },
+      {
+        "id": "558",
+        "content": "User is considering re-engaging with work gradually.",
+        "source_ids": []
+      },
+      {
+        "id": "559",
+        "content": "User plans to start with reading industry updates, refresher courses, or small gigs.",
+        "source_ids": []
+      },
+      {
+        "id": "560",
+        "content": "User is reconnecting with people they care about, including their mum, friends from college, and an old coworker.",
+        "source_ids": []
+      },
+      {
+        "id": "561",
+        "content": "User's mum works rotating shifts, making their communication schedule unpredictable.",
+        "source_ids": []
+      },
+      {
+        "id": "562",
+        "content": "User feels isolated and realized small, consistent check-ins help them feel more connected.",
+        "source_ids": []
+      },
+      {
+        "id": "563",
+        "content": "User is seeking practical help with reminders, message templates, conversation starters, and a tracking plan.",
+        "source_ids": []
+      },
+      {
+        "id": "564",
+        "content": "User prefers reminders that feel natural and templates they can tweak quickly.",
+        "source_ids": []
+      },
+      {
+        "id": "565",
+        "content": "User likes the friend message template and wants conversation starters to avoid awkwardness.",
+        "source_ids": []
+      },
+      {
+        "id": "567",
+        "content": "User is looking for a low-effort weekly plan to follow even on busy weeks.",
+        "source_ids": []
+      },
+      {
+        "id": "568",
+        "content": "User is concerned about connecting with their mum when her availability is unpredictable.",
+        "source_ids": []
+      },
+      {
+        "id": "569",
+        "content": "User wants short voice-message scripts for different situations.",
+        "source_ids": []
+      },
+      {
+        "id": "583",
+        "content": "User's postal code is 20359, located in Sternschanze/Eimsbüttel.",
+        "source_ids": []
+      },
+      {
+        "id": "584",
+        "content": "User wants a short list of local resources in Hamburg for design professionals.",
+        "source_ids": []
+      },
+      {
+        "id": "585",
+        "content": "User wants step-by-step instructions to set up Todoist projects and Google Calendar blocks.",
+        "source_ids": []
+      },
+      {
+        "id": "586",
+        "content": "User wants a daily review checklist to keep on track.",
+        "source_ids": []
+      },
+      {
+        "id": "587",
+        "content": "User wants a one-line recurring task for daily review in Todoist.",
+        "source_ids": []
+      },
+      {
+        "id": "588",
+        "content": "User wants a short checklist of questions to ask providers when contacting them.",
+        "source_ids": []
+      },
+      {
+        "id": "589",
+        "content": "User wants a one-week trial schedule to test workflow adjustments.",
+        "source_ids": []
+      },
+      {
+        "id": "590",
+        "content": "User wants to update address on professional profiles after Anmeldung is complete.",
+        "source_ids": []
+      },
+      {
+        "id": "591",
+        "content": "User wants a short list of local resources in Sternschanze for design professionals.",
+        "source_ids": []
+      },
+      {
+        "id": "592",
+        "content": "User eats meals that affect mood.",
+        "source_ids": []
+      },
+      {
+        "id": "593",
+        "content": "User skips breakfast when running late.",
+        "source_ids": []
+      },
+      {
+        "id": "594",
+        "content": "User eats lunch around 1 pm.",
+        "source_ids": []
+      },
+      {
+        "id": "595",
+        "content": "User eats dinner between 7 and 8 pm.",
+        "source_ids": []
+      },
+      {
+        "id": "596",
+        "content": "User snacks in the afternoon.",
+        "source_ids": []
+      },
+      {
+        "id": "597",
+        "content": "User experiences mood dips mid-afternoon or after heavy lunch.",
+        "source_ids": []
+      },
+      {
+        "id": "598",
+        "content": "User eats heavy meals with large portions of pasta or rice.",
+        "source_ids": []
+      },
+      {
+        "id": "599",
+        "content": "User drinks coffee during work or study sessions.",
+        "source_ids": []
+      },
+      {
+        "id": "600",
+        "content": "User has an online friend who drinks coffee during focused work.",
+        "source_ids": []
+      },
+      {
+        "id": "601",
+        "content": "User feels better with protein or salad at lunch.",
+        "source_ids": []
+      },
+      {
+        "id": "602",
+        "content": "User does not always have time to prepare protein or salad.",
+        "source_ids": []
+      },
+      {
+        "id": "603",
+        "content": "User is around classmates who often grab quick meals.",
+        "source_ids": []
+      },
+      {
+        "id": "604",
+        "content": "User drinks insufficient water.",
+        "source_ids": []
+      },
+      {
+        "id": "605",
+        "content": "User prefers quick and budget-friendly meal ideas.",
+        "source_ids": []
+      },
+      {
+        "id": "606",
+        "content": "User wants to avoid mid-afternoon slump.",
+        "source_ids": []
+      },
+      {
+        "id": "607",
+        "content": "User likes protein + whole grain breakfast ideas.",
+        "source_ids": []
+      },
+      {
+        "id": "608",
+        "content": "User married James Rodriguez (born 2003-01-12).",
+        "source_ids": []
+      },
+      {
+        "id": "609",
+        "content": "User prefers wearing a Neutral Linen Set for client-facing meetings and formal internal presentations.",
+        "source_ids": []
+      },
+      {
+        "id": "611",
+        "content": "User wants a prioritized checklist for updating IDs and legal paperwork.",
+        "source_ids": []
+      },
+      {
+        "id": "612",
+        "content": "User wants a timeline for updating IDs and legal paperwork divided into 0–2 weeks, 2–6 weeks, and 1–3 months.",
+        "source_ids": []
+      },
+      {
+        "id": "613",
+        "content": "User is torn between keeping their professional name and legally changing their name to James's last name.",
+        "source_ids": []
+      },
+      {
+        "id": "614",
+        "content": "User wants to know how HR will handle the legal name change and benefits.",
+        "source_ids": []
+      },
+      {
+        "id": "615",
+        "content": "User wants a concise HR packet list and two templates for payroll/benefits and colleagues about professional name usage.",
+        "source_ids": []
+      },
+      {
+        "id": "616",
+        "content": "User wants a checklist for taxes, including filing status and withholding.",
+        "source_ids": []
+      },
+      {
+        "id": "617",
+        "content": "User wants to know the main options for combining or coordinating finances after marriage.",
+        "source_ids": []
+      },
+      {
+        "id": "618",
+        "content": "User wants a script for a calm, constructive first finance conversation and include agenda points.",
+        "source_ids": []
+      },
+      {
+        "id": "619",
+        "content": "User wants a follow-up template for the finance conversation.",
+        "source_ids": []
+      },
+      {
+        "id": "620",
+        "content": "User wants to know how to add James to their accounts.",
+        "source_ids": []
+      },
+      {
+        "id": "621",
+        "content": "User wants a short version of the colleague note for a Slack message.",
+        "source_ids": []
+      },
+      {
+        "id": "622",
+        "content": "User works at Baidu in the education industry with a senior title.",
+        "source_ids": []
+      },
+      {
+        "id": "623",
+        "content": "User has three children: Jennifer Garcia (born 2025-04-17), Aiden Morgan (born 2021-06-16), and Sharon Davis (born 2022-06-18).",
+        "source_ids": []
+      },
+      {
+        "id": "627",
+        "content": "User is looking for a script to request flexible hours from their manager.",
+        "source_ids": []
+      },
+      {
+        "id": "640",
+        "content": "User found family records indicating a name change, which unsettled them and made them question their stories about their mother.",
+        "source_ids": []
+      },
+      {
+        "id": "641",
+        "content": "User mentions an online friend who provided support and helped them recall more details about the afternoon.",
+        "source_ids": []
+      },
+      {
+        "id": "642",
+        "content": "User regrets not capturing more moments intentionally and values the lesson of being present.",
+        "source_ids": []
+      },
+      {
+        "id": "643",
+        "content": "User wants to journal, sort photos, and share the memory with someone intentionally.",
+        "source_ids": []
+      },
+      {
+        "id": "644",
+        "content": "User received a polished paragraph and caption capturing the memory, which they copied into their notes.",
+        "source_ids": []
+      },
+      {
+        "id": "645",
+        "content": "User recorded a 30-second script based on the paragraph for personal use.",
+        "source_ids": []
+      },
+      {
+        "id": "646",
+        "content": "User plans to start a 2-minute nightly journaling routine with specific prompts.",
+        "source_ids": []
+      },
+      {
+        "id": "647",
+        "content": "User is cautious about sharing the memory with family due to the name change discovery.",
+        "source_ids": []
+      },
+      {
+        "id": "648",
+        "content": "User is comfortable with the emotional memories and values them even if facts shift.",
+        "source_ids": []
+      },
+      {
+        "id": "649",
+        "content": "User is divorced and has a final divorce decree.",
+        "source_ids": []
+      },
+      {
+        "id": "650",
+        "content": "User has a child and is handling custody and child support arrangements.",
+        "source_ids": []
+      },
+      {
+        "id": "651",
+        "content": "User is managing joint bank accounts and mortgage issues post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "652",
+        "content": "User is prioritizing financial security and has created a checklist for next steps.",
+        "source_ids": []
+      },
+      {
+        "id": "653",
+        "content": "User is seeking emotional support and has considered counseling resources.",
+        "source_ids": []
+      },
+      {
+        "id": "654",
+        "content": "User is updating personal and financial documents post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "655",
+        "content": "User is handling communication with banks, mortgage lenders, and HR.",
+        "source_ids": []
+      },
+      {
+        "id": "656",
+        "content": "User is managing self-care and has a plan for emotional well-being.",
+        "source_ids": []
+      },
+      {
+        "id": "657",
+        "content": "User is preparing to notify family, friends, and the child's school about the divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "658",
+        "content": "User is documenting all actions and communications for legal and practical purposes.",
+        "source_ids": []
+      },
+      {
+        "id": "659",
+        "content": "User is planning to contact the mortgage lender and update financial accounts.",
+        "source_ids": []
+      },
+      {
+        "id": "660",
+        "content": "User is focusing on small, manageable tasks to avoid overwhelm.",
+        "source_ids": []
+      },
+      {
+        "id": "661",
+        "content": "User is considering legal help for enforcing the divorce decree.",
+        "source_ids": []
+      },
+      {
+        "id": "662",
+        "content": "User is managing shared accounts and subscriptions post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "663",
+        "content": "User is preparing to update beneficiaries and insurance information.",
+        "source_ids": []
+      },
+      {
+        "id": "664",
+        "content": "User is handling tax-related matters post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "665",
+        "content": "User is a nurse with clinical training and certifications in nursing.",
+        "source_ids": []
+      },
+      {
+        "id": "666",
+        "content": "User prefers low-key but not boring weekend activities.",
+        "source_ids": []
+      },
+      {
+        "id": "667",
+        "content": "User enjoys slow mornings with coffee and a book, short walks, thrift-shop hunting, and casual meetups with friends.",
+        "source_ids": []
+      },
+      {
+        "id": "668",
+        "content": "User's free windows are Saturday morning and Sunday afternoon.",
+        "source_ids": []
+      },
+      {
+        "id": "669",
+        "content": "User plans to meet a classmate for a farmers market meetup around 11:30-1:30 on Sunday.",
+        "source_ids": []
+      },
+      {
+        "id": "670",
+        "content": "User plans a picnic with a cheese and baguette spread if the classmate is available.",
+        "source_ids": []
+      },
+      {
+        "id": "671",
+        "content": "User has a compact reusable picnic blanket and compostable plates for the picnic.",
+        "source_ids": []
+      },
+      {
+        "id": "672",
+        "content": "User plans a 45-minute binder organizing session on Saturday morning.",
+        "source_ids": []
+      },
+      {
+        "id": "673",
+        "content": "User plans a short walk or podcast after the binder session.",
+        "source_ids": []
+      },
+      {
+        "id": "674",
+        "content": "User plans a 20-minute tidy and a 25-minute laundry slot on Saturday and Sunday respectively.",
+        "source_ids": []
+      },
+      {
+        "id": "675",
+        "content": "User plans a warm bath and simple pasta dinner on Sunday evening.",
+        "source_ids": []
+      },
+      {
+        "id": "676",
+        "content": "User plans to set calendar reminders for the binder session and meetup window.",
+        "source_ids": []
+      },
+      {
+        "id": "677",
+        "content": "User plans to check the weather the morning of the picnic.",
+        "source_ids": []
+      },
+      {
+        "id": "678",
+        "content": "User plans to set a one-line to-do for each morning.",
+        "source_ids": []
+      },
+      {
+        "id": "679",
+        "content": "User plans to prioritize sleep and hydration after the weekend.",
+        "source_ids": []
+      },
+      {
+        "id": "680",
+        "content": "User plans to do a 10-15 minute gentle stretch before bed to release tension.",
+        "source_ids": []
+      },
+      {
+        "id": "681",
+        "content": "User is currently unemployed but still busy with family responsibilities and short consulting gigs.",
+        "source_ids": []
+      },
+      {
+        "id": "682",
+        "content": "User's career field is finance with a monthly income bracket of 10,000–25,000.",
+        "source_ids": []
+      },
+      {
+        "id": "683",
+        "content": "User's savings range is between 50,000 and 200,000.",
+        "source_ids": []
+      },
+      {
+        "id": "684",
+        "content": "User's monthly expenses are approximately 6,000.",
+        "source_ids": []
+      },
+      {
+        "id": "685",
+        "content": "User's savings runway is between 8 and 33 months based on expenses.",
+        "source_ids": []
+      },
+      {
+        "id": "686",
+        "content": "User should trim discretionary spending, set a monthly target burn, and build an emergency buffer.",
+        "source_ids": []
+      },
+      {
+        "id": "687",
+        "content": "User should prioritize job search tasks like resume refresh, LinkedIn optimization, and networking.",
+        "source_ids": []
+      },
+      {
+        "id": "688",
+        "content": "User should target finance roles like financial analyst, FP&A, risk management, and corporate finance.",
+        "source_ids": []
+      },
+      {
+        "id": "689",
+        "content": "User should schedule short, intentional networking actions like LinkedIn outreach and informational calls.",
+        "source_ids": []
+      },
+      {
+        "id": "690",
+        "content": "User should break interview prep into small blocks focusing on technical refresh, behavioral stories, and mock interviews.",
+        "source_ids": []
+      },
+      {
+        "id": "691",
+        "content": "User should use time-blocking and micro-sessions for time management.",
+        "source_ids": []
+      },
+      {
+        "id": "692",
+        "content": "User should try a weekly schedule with dedicated job search blocks and a rest day.",
+        "source_ids": []
+      },
+      {
+        "id": "693",
+        "content": "User should use short windows for outreach or quick applications when time is limited.",
+        "source_ids": []
+      },
+      {
+        "id": "694",
+        "content": "User should highlight measurable outcomes and finance-specific metrics on the resume.",
+        "source_ids": []
+      },
+      {
+        "id": "695",
+        "content": "User should make LinkedIn headline and summary role- and value-focused.",
+        "source_ids": []
+      },
+      {
+        "id": "696",
+        "content": "User should use a template for LinkedIn outreach messages.",
+        "source_ids": []
+      },
+      {
+        "id": "697",
+        "content": "User mentioned finishing a report at work on Tuesday.",
+        "source_ids": []
+      },
+      {
+        "id": "698",
+        "content": "User described their commute as messy and tiring.",
+        "source_ids": []
+      },
+      {
+        "id": "699",
+        "content": "User feels mostly tired but not overwhelmed.",
+        "source_ids": []
+      },
+      {
+        "id": "700",
+        "content": "User keeps up with hobbies like painting.",
+        "source_ids": []
+      },
+      {
+        "id": "701",
+        "content": "User mentioned family responsibilities fall to them.",
+        "source_ids": []
+      },
+      {
+        "id": "702",
+        "content": "User reconnects with an old classmate.",
+        "source_ids": []
+      },
+      {
+        "id": "703",
+        "content": "User plans to try a tomato, basil, and mozzarella bruschetta.",
+        "source_ids": []
+      },
+      {
+        "id": "704",
+        "content": "User asked for a cooking playlist recommendation.",
+        "source_ids": []
+      },
+      {
+        "id": "705",
+        "content": "User asked for a quick relaxation tip.",
+        "source_ids": []
+      },
+      {
+        "id": "706",
+        "content": "User mentioned painting in small bursts.",
+        "source_ids": []
+      },
+      {
+        "id": "707",
+        "content": "User asked for a quick exercise during painting sessions.",
+        "source_ids": []
+      },
+      {
+        "id": "708",
+        "content": "User mentioned feeling restless in the evenings.",
+        "source_ids": []
+      },
+      {
+        "id": "709",
+        "content": "User asked for a tiny breathing exercise for cravings.",
+        "source_ids": []
+      },
+      {
+        "id": "710",
+        "content": "User mentioned work-life balance is tricky.",
+        "source_ids": []
+      },
+      {
+        "id": "711",
+        "content": "User asked if a playlist would help for focused hobby slots.",
+        "source_ids": []
+      },
+      {
+        "id": "712",
+        "content": "User asked for artists or tracks for a playlist.",
+        "source_ids": []
+      }
+    ],
+    "version": 48,
+    "next_id": 713
+  },
+  "initial_suite": {
+    "tests": [],
+    "version": 0,
+    "next_id": 0
+  },
+  "events": [
+    {
+      "event": "regression_proposal",
+      "operations": []
+    },
+    {
+      "event": "expanded_suite",
+      "suite": {
+        "tests": [],
+        "version": 0,
+        "next_id": 0
+      },
+      "protected": []
+    },
+    {
+      "event": "memory_proposal",
+      "operations": [
+        {
+          "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User designs game mechanics and enjoys problem-solving in game development.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is self-taught and has a background in foster care.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is interested in learning better pixel art and cheap sound effects.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User struggles with debugging and burnout mid-session.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User shipped a small boss fight as a milestone in their project.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User balances game development with a day job and feels isolated.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is considering joining a game jam but is nervous about deadlines.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is interested in handling music and sound without a budget.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User wants to learn state machines and pathfinding concepts.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User is looking for a quick checklist to polish a small demo.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": "User struggles with perfectionism and rewriting mechanics.",
+          "action": "WRITE",
+          "target_id": null
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "548"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "549"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "550"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "551"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "552"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "553"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "554"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "555"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "557"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "558"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "559"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "560"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "562"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "563"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "564"
+        },
+        {
+          "content": null,
+          "action": "PRUNE",
+          "target_id": "565"
+        }
+      ]
+    },
+    {
+      "event": "candidate",
+      "attempt": 1,
+      "memory": {
+        "items": [
+          {
+            "id": "89",
+            "content": "User shoots with a Sony mirrorless camera and an iPhone for editing, but is frustrated with low-light editing and inconsistent workflow, aiming to improve low-light photography and build a portfolio.",
+            "source_ids": []
+          },
+          {
+            "id": "272",
+            "content": "User seeks practical steps to manage energy, including sleep hygiene, naps, task prioritization, and exercise.",
+            "source_ids": []
+          },
+          {
+            "id": "273",
+            "content": "User prefers a simple tracking plan with morning, afternoon, and evening check-ins for energy and mood.",
+            "source_ids": []
+          },
+          {
+            "id": "547",
+            "content": "User calls mom more often, who is in San Diego.",
+            "source_ids": []
+          },
+          {
+            "id": "561",
+            "content": "User's mum works rotating shifts, making their communication schedule unpredictable.",
+            "source_ids": []
+          },
+          {
+            "id": "567",
+            "content": "User is looking for a low-effort weekly plan to follow even on busy weeks.",
+            "source_ids": []
+          },
+          {
+            "id": "568",
+            "content": "User is concerned about connecting with their mum when her availability is unpredictable.",
+            "source_ids": []
+          },
+          {
+            "id": "569",
+            "content": "User wants short voice-message scripts for different situations.",
+            "source_ids": []
+          },
+          {
+            "id": "583",
+            "content": "User's postal code is 20359, located in Sternschanze/Eimsbüttel.",
+            "source_ids": []
+          },
+          {
+            "id": "584",
+            "content": "User wants a short list of local resources in Hamburg for design professionals.",
+            "source_ids": []
+          },
+          {
+            "id": "585",
+            "content": "User wants step-by-step instructions to set up Todoist projects and Google Calendar blocks.",
+            "source_ids": []
+          },
+          {
+            "id": "586",
+            "content": "User wants a daily review checklist to keep on track.",
+            "source_ids": []
+          },
+          {
+            "id": "587",
+            "content": "User wants a one-line recurring task for daily review in Todoist.",
+            "source_ids": []
+          },
+          {
+            "id": "588",
+            "content": "User wants a short checklist of questions to ask providers when contacting them.",
+            "source_ids": []
+          },
+          {
+            "id": "589",
+            "content": "User wants a one-week trial schedule to test workflow adjustments.",
+            "source_ids": []
+          },
+          {
+            "id": "590",
+            "content": "User wants to update address on professional profiles after Anmeldung is complete.",
+            "source_ids": []
+          },
+          {
+            "id": "591",
+            "content": "User wants a short list of local resources in Sternschanze for design professionals.",
+            "source_ids": []
+          },
+          {
+            "id": "592",
+            "content": "User eats meals that affect mood.",
+            "source_ids": []
+          },
+          {
+            "id": "593",
+            "content": "User skips breakfast when running late.",
+            "source_ids": []
+          },
+          {
+            "id": "594",
+            "content": "User eats lunch around 1 pm.",
+            "source_ids": []
+          },
+          {
+            "id": "595",
+            "content": "User eats dinner between 7 and 8 pm.",
+            "source_ids": []
+          },
+          {
+            "id": "596",
+            "content": "User snacks in the afternoon.",
+            "source_ids": []
+          },
+          {
+            "id": "597",
+            "content": "User experiences mood dips mid-afternoon or after heavy lunch.",
+            "source_ids": []
+          },
+          {
+            "id": "598",
+            "content": "User eats heavy meals with large portions of pasta or rice.",
+            "source_ids": []
+          },
+          {
+            "id": "599",
+            "content": "User drinks coffee during work or study sessions.",
+            "source_ids": []
+          },
+          {
+            "id": "600",
+            "content": "User has an online friend who drinks coffee during focused work.",
+            "source_ids": []
+          },
+          {
+            "id": "601",
+            "content": "User feels better with protein or salad at lunch.",
+            "source_ids": []
+          },
+          {
+            "id": "602",
+            "content": "User does not always have time to prepare protein or salad.",
+            "source_ids": []
+          },
+          {
+            "id": "603",
+            "content": "User is around classmates who often grab quick meals.",
+            "source_ids": []
+          },
+          {
+            "id": "604",
+            "content": "User drinks insufficient water.",
+            "source_ids": []
+          },
+          {
+            "id": "605",
+            "content": "User prefers quick and budget-friendly meal ideas.",
+            "source_ids": []
+          },
+          {
+            "id": "606",
+            "content": "User wants to avoid mid-afternoon slump.",
+            "source_ids": []
+          },
+          {
+            "id": "607",
+            "content": "User likes protein + whole grain breakfast ideas.",
+            "source_ids": []
+          },
+          {
+            "id": "608",
+            "content": "User married James Rodriguez (born 2003-01-12).",
+            "source_ids": []
+          },
+          {
+            "id": "609",
+            "content": "User prefers wearing a Neutral Linen Set for client-facing meetings and formal internal presentations.",
+            "source_ids": []
+          },
+          {
+            "id": "611",
+            "content": "User wants a prioritized checklist for updating IDs and legal paperwork.",
+            "source_ids": []
+          },
+          {
+            "id": "612",
+            "content": "User wants a timeline for updating IDs and legal paperwork divided into 0–2 weeks, 2–6 weeks, and 1–3 months.",
+            "source_ids": []
+          },
+          {
+            "id": "613",
+            "content": "User is torn between keeping their professional name and legally changing their name to James's last name.",
+            "source_ids": []
+          },
+          {
+            "id": "614",
+            "content": "User wants to know how HR will handle the legal name change and benefits.",
+            "source_ids": []
+          },
+          {
+            "id": "615",
+            "content": "User wants a concise HR packet list and two templates for payroll/benefits and colleagues about professional name usage.",
+            "source_ids": []
+          },
+          {
+            "id": "616",
+            "content": "User wants a checklist for taxes, including filing status and withholding.",
+            "source_ids": []
+          },
+          {
+            "id": "617",
+            "content": "User wants to know the main options for combining or coordinating finances after marriage.",
+            "source_ids": []
+          },
+          {
+            "id": "618",
+            "content": "User wants a script for a calm, constructive first finance conversation and include agenda points.",
+            "source_ids": []
+          },
+          {
+            "id": "619",
+            "content": "User wants a follow-up template for the finance conversation.",
+            "source_ids": []
+          },
+          {
+            "id": "620",
+            "content": "User wants to know how to add James to their accounts.",
+            "source_ids": []
+          },
+          {
+            "id": "621",
+            "content": "User wants a short version of the colleague note for a Slack message.",
+            "source_ids": []
+          },
+          {
+            "id": "622",
+            "content": "User works at Baidu in the education industry with a senior title.",
+            "source_ids": []
+          },
+          {
+            "id": "623",
+            "content": "User has three children: Jennifer Garcia (born 2025-04-17), Aiden Morgan (born 2021-06-16), and Sharon Davis (born 2022-06-18).",
+            "source_ids": []
+          },
+          {
+            "id": "627",
+            "content": "User is looking for a script to request flexible hours from their manager.",
+            "source_ids": []
+          },
+          {
+            "id": "640",
+            "content": "User found family records indicating a name change, which unsettled them and made them question their stories about their mother.",
+            "source_ids": []
+          },
+          {
+            "id": "641",
+            "content": "User mentions an online friend who provided support and helped them recall more details about the afternoon.",
+            "source_ids": []
+          },
+          {
+            "id": "642",
+            "content": "User regrets not capturing more moments intentionally and values the lesson of being present.",
+            "source_ids": []
+          },
+          {
+            "id": "643",
+            "content": "User wants to journal, sort photos, and share the memory with someone intentionally.",
+            "source_ids": []
+          },
+          {
+            "id": "644",
+            "content": "User received a polished paragraph and caption capturing the memory, which they copied into their notes.",
+            "source_ids": []
+          },
+          {
+            "id": "645",
+            "content": "User recorded a 30-second script based on the paragraph for personal use.",
+            "source_ids": []
+          },
+          {
+            "id": "646",
+            "content": "User plans to start a 2-minute nightly journaling routine with specific prompts.",
+            "source_ids": []
+          },
+          {
+            "id": "647",
+            "content": "User is cautious about sharing the memory with family due to the name change discovery.",
+            "source_ids": []
+          },
+          {
+            "id": "648",
+            "content": "User is comfortable with the emotional memories and values them even if facts shift.",
+            "source_ids": []
+          },
+          {
+            "id": "649",
+            "content": "User is divorced and has a final divorce decree.",
+            "source_ids": []
+          },
+          {
+            "id": "650",
+            "content": "User has a child and is handling custody and child support arrangements.",
+            "source_ids": []
+          },
+          {
+            "id": "651",
+            "content": "User is managing joint bank accounts and mortgage issues post-divorce.",
+            "source_ids": []
+          },
+          {
+            "id": "652",
+            "content": "User is prioritizing financial security and has created a checklist for next steps.",
+            "source_ids": []
+          },
+          {
+            "id": "653",
+            "content": "User is seeking emotional support and has considered counseling resources.",
+            "source_ids": []
+          },
+          {
+            "id": "654",
+            "content": "User is updating personal and financial documents post-divorce.",
+            "source_ids": []
+          },
+          {
+            "id": "655",
+            "content": "User is handling communication with banks, mortgage lenders, and HR.",
+            "source_ids": []
+          },
+          {
+            "id": "656",
+            "content": "User is managing self-care and has a plan for emotional well-being.",
+            "source_ids": []
+          },
+          {
+            "id": "657",
+            "content": "User is preparing to notify family, friends, and the child's school about the divorce.",
+            "source_ids": []
+          },
+          {
+            "id": "658",
+            "content": "User is documenting all actions and communications for legal and practical purposes.",
+            "source_ids": []
+          },
+          {
+            "id": "659",
+            "content": "User is planning to contact the mortgage lender and update financial accounts.",
+            "source_ids": []
+          },
+          {
+            "id": "660",
+            "content": "User is focusing on small, manageable tasks to avoid overwhelm.",
+            "source_ids": []
+          },
+          {
+            "id": "661",
+            "content": "User is considering legal help for enforcing the divorce decree.",
+            "source_ids": []
+          },
+          {
+            "id": "662",
+            "content": "User is managing shared accounts and subscriptions post-divorce.",
+            "source_ids": []
+          },
+          {
+            "id": "663",
+            "content": "User is preparing to update beneficiaries and insurance information.",
+            "source_ids": []
+          },
+          {
+            "id": "664",
+            "content": "User is handling tax-related matters post-divorce.",
+            "source_ids": []
+          },
+          {
+            "id": "665",
+            "content": "User is a nurse with clinical training and certifications in nursing.",
+            "source_ids": []
+          },
+          {
+            "id": "666",
+            "content": "User prefers low-key but not boring weekend activities.",
+            "source_ids": []
+          },
+          {
+            "id": "667",
+            "content": "User enjoys slow mornings with coffee and a book, short walks, thrift-shop hunting, and casual meetups with friends.",
+            "source_ids": []
+          },
+          {
+            "id": "668",
+            "content": "User's free windows are Saturday morning and Sunday afternoon.",
+            "source_ids": []
+          },
+          {
+            "id": "669",
+            "content": "User plans to meet a classmate for a farmers market meetup around 11:30-1:30 on Sunday.",
+            "source_ids": []
+          },
+          {
+            "id": "670",
+            "content": "User plans a picnic with a cheese and baguette spread if the classmate is available.",
+            "source_ids": []
+          },
+          {
+            "id": "671",
+            "content": "User has a compact reusable picnic blanket and compostable plates for the picnic.",
+            "source_ids": []
+          },
+          {
+            "id": "672",
+            "content": "User plans a 45-minute binder organizing session on Saturday morning.",
+            "source_ids": []
+          },
+          {
+            "id": "673",
+            "content": "User plans a short walk or podcast after the binder session.",
+            "source_ids": []
+          },
+          {
+            "id": "674",
+            "content": "User plans a 20-minute tidy and a 25-minute laundry slot on Saturday and Sunday respectively.",
+            "source_ids": []
+          },
+          {
+            "id": "675",
+            "content": "User plans a warm bath and simple pasta dinner on Sunday evening.",
+            "source_ids": []
+          },
+          {
+            "id": "676",
+            "content": "User plans to set calendar reminders for the binder session and meetup window.",
+            "source_ids": []
+          },
+          {
+            "id": "677",
+            "content": "User plans to check the weather the morning of the picnic.",
+            "source_ids": []
+          },
+          {
+            "id": "678",
+            "content": "User plans to set a one-line to-do for each morning.",
+            "source_ids": []
+          },
+          {
+            "id": "679",
+            "content": "User plans to prioritize sleep and hydration after the weekend.",
+            "source_ids": []
+          },
+          {
+            "id": "680",
+            "content": "User plans to do a 10-15 minute gentle stretch before bed to release tension.",
+            "source_ids": []
+          },
+          {
+            "id": "681",
+            "content": "User is currently unemployed but still busy with family responsibilities and short consulting gigs.",
+            "source_ids": []
+          },
+          {
+            "id": "682",
+            "content": "User's career field is finance with a monthly income bracket of 10,000–25,000.",
+            "source_ids": []
+          },
+          {
+            "id": "683",
+            "content": "User's savings range is between 50,000 and 200,000.",
+            "source_ids": []
+          },
+          {
+            "id": "684",
+            "content": "User's monthly expenses are approximately 6,000.",
+            "source_ids": []
+          },
+          {
+            "id": "685",
+            "content": "User's savings runway is between 8 and 33 months based on expenses.",
+            "source_ids": []
+          },
+          {
+            "id": "686",
+            "content": "User should trim discretionary spending, set a monthly target burn, and build an emergency buffer.",
+            "source_ids": []
+          },
+          {
+            "id": "687",
+            "content": "User should prioritize job search tasks like resume refresh, LinkedIn optimization, and networking.",
+            "source_ids": []
+          },
+          {
+            "id": "688",
+            "content": "User should target finance roles like financial analyst, FP&A, risk management, and corporate finance.",
+            "source_ids": []
+          },
+          {
+            "id": "689",
+            "content": "User should schedule short, intentional networking actions like LinkedIn outreach and informational calls.",
+            "source_ids": []
+          },
+          {
+            "id": "690",
+            "content": "User should break interview prep into small blocks focusing on technical refresh, behavioral stories, and mock interviews.",
+            "source_ids": []
+          },
+          {
+            "id": "691",
+            "content": "User should use time-blocking and micro-sessions for time management.",
+            "source_ids": []
+          },
+          {
+            "id": "692",
+            "content": "User should try a weekly schedule with dedicated job search blocks and a rest day.",
+            "source_ids": []
+          },
+          {
+            "id": "693",
+            "content": "User should use short windows for outreach or quick applications when time is limited.",
+            "source_ids": []
+          },
+          {
+            "id": "694",
+            "content": "User should highlight measurable outcomes and finance-specific metrics on the resume.",
+            "source_ids": []
+          },
+          {
+            "id": "695",
+            "content": "User should make LinkedIn headline and summary role- and value-focused.",
+            "source_ids": []
+          },
+          {
+            "id": "696",
+            "content": "User should use a template for LinkedIn outreach messages.",
+            "source_ids": []
+          },
+          {
+            "id": "697",
+            "content": "User mentioned finishing a report at work on Tuesday.",
+            "source_ids": []
+          },
+          {
+            "id": "698",
+            "content": "User described their commute as messy and tiring.",
+            "source_ids": []
+          },
+          {
+            "id": "699",
+            "content": "User feels mostly tired but not overwhelmed.",
+            "source_ids": []
+          },
+          {
+            "id": "700",
+            "content": "User keeps up with hobbies like painting.",
+            "source_ids": []
+          },
+          {
+            "id": "701",
+            "content": "User mentioned family responsibilities fall to them.",
+            "source_ids": []
+          },
+          {
+            "id": "702",
+            "content": "User reconnects with an old classmate.",
+            "source_ids": []
+          },
+          {
+            "id": "703",
+            "content": "User plans to try a tomato, basil, and mozzarella bruschetta.",
+            "source_ids": []
+          },
+          {
+            "id": "704",
+            "content": "User asked for a cooking playlist recommendation.",
+            "source_ids": []
+          },
+          {
+            "id": "705",
+            "content": "User asked for a quick relaxation tip.",
+            "source_ids": []
+          },
+          {
+            "id": "706",
+            "content": "User mentioned painting in small bursts.",
+            "source_ids": []
+          },
+          {
+            "id": "707",
+            "content": "User asked for a quick exercise during painting sessions.",
+            "source_ids": []
+          },
+          {
+            "id": "708",
+            "content": "User mentioned feeling restless in the evenings.",
+            "source_ids": []
+          },
+          {
+            "id": "709",
+            "content": "User asked for a tiny breathing exercise for cravings.",
+            "source_ids": []
+          },
+          {
+            "id": "710",
+            "content": "User mentioned work-life balance is tricky.",
+            "source_ids": []
+          },
+          {
+            "id": "711",
+            "content": "User asked if a playlist would help for focused hobby slots.",
+            "source_ids": []
+          },
+          {
+            "id": "712",
+            "content": "User asked for artists or tracks for a playlist.",
+            "source_ids": []
+          },
+          {
+            "id": "713",
+            "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+            "source_ids": []
+          },
+          {
+            "id": "714",
+            "content": "User designs game mechanics and enjoys problem-solving in game development.",
+            "source_ids": []
+          },
+          {
+            "id": "715",
+            "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+            "source_ids": []
+          },
+          {
+            "id": "716",
+            "content": "User is self-taught and has a background in foster care.",
+            "source_ids": []
+          },
+          {
+            "id": "717",
+            "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+            "source_ids": []
+          },
+          {
+            "id": "718",
+            "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+            "source_ids": []
+          },
+          {
+            "id": "719",
+            "content": "User is interested in learning better pixel art and cheap sound effects.",
+            "source_ids": []
+          },
+          {
+            "id": "720",
+            "content": "User struggles with debugging and burnout mid-session.",
+            "source_ids": []
+          },
+          {
+            "id": "721",
+            "content": "User shipped a small boss fight as a milestone in their project.",
+            "source_ids": []
+          },
+          {
+            "id": "722",
+            "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+            "source_ids": []
+          },
+          {
+            "id": "723",
+            "content": "User balances game development with a day job and feels isolated.",
+            "source_ids": []
+          },
+          {
+            "id": "724",
+            "content": "User is considering joining a game jam but is nervous about deadlines.",
+            "source_ids": []
+          },
+          {
+            "id": "725",
+            "content": "User is interested in handling music and sound without a budget.",
+            "source_ids": []
+          },
+          {
+            "id": "726",
+            "content": "User wants to learn state machines and pathfinding concepts.",
+            "source_ids": []
+          },
+          {
+            "id": "727",
+            "content": "User is looking for a quick checklist to polish a small demo.",
+            "source_ids": []
+          },
+          {
+            "id": "728",
+            "content": "User struggles with perfectionism and rewriting mechanics.",
+            "source_ids": []
+          }
+        ],
+        "version": 49,
+        "next_id": 729
+      }
+    },
+    {
+      "event": "verification",
+      "attempt": 1,
+      "passed": true,
+      "failed_test_ids": [],
+      "broken_test_ids": [],
+      "problems": [],
+      "over_budget_by": 0,
+      "results": []
+    }
+  ],
+  "status": "accepted",
+  "final_memory": {
+    "items": [
+      {
+        "id": "89",
+        "content": "User shoots with a Sony mirrorless camera and an iPhone for editing, but is frustrated with low-light editing and inconsistent workflow, aiming to improve low-light photography and build a portfolio.",
+        "source_ids": []
+      },
+      {
+        "id": "272",
+        "content": "User seeks practical steps to manage energy, including sleep hygiene, naps, task prioritization, and exercise.",
+        "source_ids": []
+      },
+      {
+        "id": "273",
+        "content": "User prefers a simple tracking plan with morning, afternoon, and evening check-ins for energy and mood.",
+        "source_ids": []
+      },
+      {
+        "id": "547",
+        "content": "User calls mom more often, who is in San Diego.",
+        "source_ids": []
+      },
+      {
+        "id": "561",
+        "content": "User's mum works rotating shifts, making their communication schedule unpredictable.",
+        "source_ids": []
+      },
+      {
+        "id": "567",
+        "content": "User is looking for a low-effort weekly plan to follow even on busy weeks.",
+        "source_ids": []
+      },
+      {
+        "id": "568",
+        "content": "User is concerned about connecting with their mum when her availability is unpredictable.",
+        "source_ids": []
+      },
+      {
+        "id": "569",
+        "content": "User wants short voice-message scripts for different situations.",
+        "source_ids": []
+      },
+      {
+        "id": "583",
+        "content": "User's postal code is 20359, located in Sternschanze/Eimsbüttel.",
+        "source_ids": []
+      },
+      {
+        "id": "584",
+        "content": "User wants a short list of local resources in Hamburg for design professionals.",
+        "source_ids": []
+      },
+      {
+        "id": "585",
+        "content": "User wants step-by-step instructions to set up Todoist projects and Google Calendar blocks.",
+        "source_ids": []
+      },
+      {
+        "id": "586",
+        "content": "User wants a daily review checklist to keep on track.",
+        "source_ids": []
+      },
+      {
+        "id": "587",
+        "content": "User wants a one-line recurring task for daily review in Todoist.",
+        "source_ids": []
+      },
+      {
+        "id": "588",
+        "content": "User wants a short checklist of questions to ask providers when contacting them.",
+        "source_ids": []
+      },
+      {
+        "id": "589",
+        "content": "User wants a one-week trial schedule to test workflow adjustments.",
+        "source_ids": []
+      },
+      {
+        "id": "590",
+        "content": "User wants to update address on professional profiles after Anmeldung is complete.",
+        "source_ids": []
+      },
+      {
+        "id": "591",
+        "content": "User wants a short list of local resources in Sternschanze for design professionals.",
+        "source_ids": []
+      },
+      {
+        "id": "592",
+        "content": "User eats meals that affect mood.",
+        "source_ids": []
+      },
+      {
+        "id": "593",
+        "content": "User skips breakfast when running late.",
+        "source_ids": []
+      },
+      {
+        "id": "594",
+        "content": "User eats lunch around 1 pm.",
+        "source_ids": []
+      },
+      {
+        "id": "595",
+        "content": "User eats dinner between 7 and 8 pm.",
+        "source_ids": []
+      },
+      {
+        "id": "596",
+        "content": "User snacks in the afternoon.",
+        "source_ids": []
+      },
+      {
+        "id": "597",
+        "content": "User experiences mood dips mid-afternoon or after heavy lunch.",
+        "source_ids": []
+      },
+      {
+        "id": "598",
+        "content": "User eats heavy meals with large portions of pasta or rice.",
+        "source_ids": []
+      },
+      {
+        "id": "599",
+        "content": "User drinks coffee during work or study sessions.",
+        "source_ids": []
+      },
+      {
+        "id": "600",
+        "content": "User has an online friend who drinks coffee during focused work.",
+        "source_ids": []
+      },
+      {
+        "id": "601",
+        "content": "User feels better with protein or salad at lunch.",
+        "source_ids": []
+      },
+      {
+        "id": "602",
+        "content": "User does not always have time to prepare protein or salad.",
+        "source_ids": []
+      },
+      {
+        "id": "603",
+        "content": "User is around classmates who often grab quick meals.",
+        "source_ids": []
+      },
+      {
+        "id": "604",
+        "content": "User drinks insufficient water.",
+        "source_ids": []
+      },
+      {
+        "id": "605",
+        "content": "User prefers quick and budget-friendly meal ideas.",
+        "source_ids": []
+      },
+      {
+        "id": "606",
+        "content": "User wants to avoid mid-afternoon slump.",
+        "source_ids": []
+      },
+      {
+        "id": "607",
+        "content": "User likes protein + whole grain breakfast ideas.",
+        "source_ids": []
+      },
+      {
+        "id": "608",
+        "content": "User married James Rodriguez (born 2003-01-12).",
+        "source_ids": []
+      },
+      {
+        "id": "609",
+        "content": "User prefers wearing a Neutral Linen Set for client-facing meetings and formal internal presentations.",
+        "source_ids": []
+      },
+      {
+        "id": "611",
+        "content": "User wants a prioritized checklist for updating IDs and legal paperwork.",
+        "source_ids": []
+      },
+      {
+        "id": "612",
+        "content": "User wants a timeline for updating IDs and legal paperwork divided into 0–2 weeks, 2–6 weeks, and 1–3 months.",
+        "source_ids": []
+      },
+      {
+        "id": "613",
+        "content": "User is torn between keeping their professional name and legally changing their name to James's last name.",
+        "source_ids": []
+      },
+      {
+        "id": "614",
+        "content": "User wants to know how HR will handle the legal name change and benefits.",
+        "source_ids": []
+      },
+      {
+        "id": "615",
+        "content": "User wants a concise HR packet list and two templates for payroll/benefits and colleagues about professional name usage.",
+        "source_ids": []
+      },
+      {
+        "id": "616",
+        "content": "User wants a checklist for taxes, including filing status and withholding.",
+        "source_ids": []
+      },
+      {
+        "id": "617",
+        "content": "User wants to know the main options for combining or coordinating finances after marriage.",
+        "source_ids": []
+      },
+      {
+        "id": "618",
+        "content": "User wants a script for a calm, constructive first finance conversation and include agenda points.",
+        "source_ids": []
+      },
+      {
+        "id": "619",
+        "content": "User wants a follow-up template for the finance conversation.",
+        "source_ids": []
+      },
+      {
+        "id": "620",
+        "content": "User wants to know how to add James to their accounts.",
+        "source_ids": []
+      },
+      {
+        "id": "621",
+        "content": "User wants a short version of the colleague note for a Slack message.",
+        "source_ids": []
+      },
+      {
+        "id": "622",
+        "content": "User works at Baidu in the education industry with a senior title.",
+        "source_ids": []
+      },
+      {
+        "id": "623",
+        "content": "User has three children: Jennifer Garcia (born 2025-04-17), Aiden Morgan (born 2021-06-16), and Sharon Davis (born 2022-06-18).",
+        "source_ids": []
+      },
+      {
+        "id": "627",
+        "content": "User is looking for a script to request flexible hours from their manager.",
+        "source_ids": []
+      },
+      {
+        "id": "640",
+        "content": "User found family records indicating a name change, which unsettled them and made them question their stories about their mother.",
+        "source_ids": []
+      },
+      {
+        "id": "641",
+        "content": "User mentions an online friend who provided support and helped them recall more details about the afternoon.",
+        "source_ids": []
+      },
+      {
+        "id": "642",
+        "content": "User regrets not capturing more moments intentionally and values the lesson of being present.",
+        "source_ids": []
+      },
+      {
+        "id": "643",
+        "content": "User wants to journal, sort photos, and share the memory with someone intentionally.",
+        "source_ids": []
+      },
+      {
+        "id": "644",
+        "content": "User received a polished paragraph and caption capturing the memory, which they copied into their notes.",
+        "source_ids": []
+      },
+      {
+        "id": "645",
+        "content": "User recorded a 30-second script based on the paragraph for personal use.",
+        "source_ids": []
+      },
+      {
+        "id": "646",
+        "content": "User plans to start a 2-minute nightly journaling routine with specific prompts.",
+        "source_ids": []
+      },
+      {
+        "id": "647",
+        "content": "User is cautious about sharing the memory with family due to the name change discovery.",
+        "source_ids": []
+      },
+      {
+        "id": "648",
+        "content": "User is comfortable with the emotional memories and values them even if facts shift.",
+        "source_ids": []
+      },
+      {
+        "id": "649",
+        "content": "User is divorced and has a final divorce decree.",
+        "source_ids": []
+      },
+      {
+        "id": "650",
+        "content": "User has a child and is handling custody and child support arrangements.",
+        "source_ids": []
+      },
+      {
+        "id": "651",
+        "content": "User is managing joint bank accounts and mortgage issues post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "652",
+        "content": "User is prioritizing financial security and has created a checklist for next steps.",
+        "source_ids": []
+      },
+      {
+        "id": "653",
+        "content": "User is seeking emotional support and has considered counseling resources.",
+        "source_ids": []
+      },
+      {
+        "id": "654",
+        "content": "User is updating personal and financial documents post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "655",
+        "content": "User is handling communication with banks, mortgage lenders, and HR.",
+        "source_ids": []
+      },
+      {
+        "id": "656",
+        "content": "User is managing self-care and has a plan for emotional well-being.",
+        "source_ids": []
+      },
+      {
+        "id": "657",
+        "content": "User is preparing to notify family, friends, and the child's school about the divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "658",
+        "content": "User is documenting all actions and communications for legal and practical purposes.",
+        "source_ids": []
+      },
+      {
+        "id": "659",
+        "content": "User is planning to contact the mortgage lender and update financial accounts.",
+        "source_ids": []
+      },
+      {
+        "id": "660",
+        "content": "User is focusing on small, manageable tasks to avoid overwhelm.",
+        "source_ids": []
+      },
+      {
+        "id": "661",
+        "content": "User is considering legal help for enforcing the divorce decree.",
+        "source_ids": []
+      },
+      {
+        "id": "662",
+        "content": "User is managing shared accounts and subscriptions post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "663",
+        "content": "User is preparing to update beneficiaries and insurance information.",
+        "source_ids": []
+      },
+      {
+        "id": "664",
+        "content": "User is handling tax-related matters post-divorce.",
+        "source_ids": []
+      },
+      {
+        "id": "665",
+        "content": "User is a nurse with clinical training and certifications in nursing.",
+        "source_ids": []
+      },
+      {
+        "id": "666",
+        "content": "User prefers low-key but not boring weekend activities.",
+        "source_ids": []
+      },
+      {
+        "id": "667",
+        "content": "User enjoys slow mornings with coffee and a book, short walks, thrift-shop hunting, and casual meetups with friends.",
+        "source_ids": []
+      },
+      {
+        "id": "668",
+        "content": "User's free windows are Saturday morning and Sunday afternoon.",
+        "source_ids": []
+      },
+      {
+        "id": "669",
+        "content": "User plans to meet a classmate for a farmers market meetup around 11:30-1:30 on Sunday.",
+        "source_ids": []
+      },
+      {
+        "id": "670",
+        "content": "User plans a picnic with a cheese and baguette spread if the classmate is available.",
+        "source_ids": []
+      },
+      {
+        "id": "671",
+        "content": "User has a compact reusable picnic blanket and compostable plates for the picnic.",
+        "source_ids": []
+      },
+      {
+        "id": "672",
+        "content": "User plans a 45-minute binder organizing session on Saturday morning.",
+        "source_ids": []
+      },
+      {
+        "id": "673",
+        "content": "User plans a short walk or podcast after the binder session.",
+        "source_ids": []
+      },
+      {
+        "id": "674",
+        "content": "User plans a 20-minute tidy and a 25-minute laundry slot on Saturday and Sunday respectively.",
+        "source_ids": []
+      },
+      {
+        "id": "675",
+        "content": "User plans a warm bath and simple pasta dinner on Sunday evening.",
+        "source_ids": []
+      },
+      {
+        "id": "676",
+        "content": "User plans to set calendar reminders for the binder session and meetup window.",
+        "source_ids": []
+      },
+      {
+        "id": "677",
+        "content": "User plans to check the weather the morning of the picnic.",
+        "source_ids": []
+      },
+      {
+        "id": "678",
+        "content": "User plans to set a one-line to-do for each morning.",
+        "source_ids": []
+      },
+      {
+        "id": "679",
+        "content": "User plans to prioritize sleep and hydration after the weekend.",
+        "source_ids": []
+      },
+      {
+        "id": "680",
+        "content": "User plans to do a 10-15 minute gentle stretch before bed to release tension.",
+        "source_ids": []
+      },
+      {
+        "id": "681",
+        "content": "User is currently unemployed but still busy with family responsibilities and short consulting gigs.",
+        "source_ids": []
+      },
+      {
+        "id": "682",
+        "content": "User's career field is finance with a monthly income bracket of 10,000–25,000.",
+        "source_ids": []
+      },
+      {
+        "id": "683",
+        "content": "User's savings range is between 50,000 and 200,000.",
+        "source_ids": []
+      },
+      {
+        "id": "684",
+        "content": "User's monthly expenses are approximately 6,000.",
+        "source_ids": []
+      },
+      {
+        "id": "685",
+        "content": "User's savings runway is between 8 and 33 months based on expenses.",
+        "source_ids": []
+      },
+      {
+        "id": "686",
+        "content": "User should trim discretionary spending, set a monthly target burn, and build an emergency buffer.",
+        "source_ids": []
+      },
+      {
+        "id": "687",
+        "content": "User should prioritize job search tasks like resume refresh, LinkedIn optimization, and networking.",
+        "source_ids": []
+      },
+      {
+        "id": "688",
+        "content": "User should target finance roles like financial analyst, FP&A, risk management, and corporate finance.",
+        "source_ids": []
+      },
+      {
+        "id": "689",
+        "content": "User should schedule short, intentional networking actions like LinkedIn outreach and informational calls.",
+        "source_ids": []
+      },
+      {
+        "id": "690",
+        "content": "User should break interview prep into small blocks focusing on technical refresh, behavioral stories, and mock interviews.",
+        "source_ids": []
+      },
+      {
+        "id": "691",
+        "content": "User should use time-blocking and micro-sessions for time management.",
+        "source_ids": []
+      },
+      {
+        "id": "692",
+        "content": "User should try a weekly schedule with dedicated job search blocks and a rest day.",
+        "source_ids": []
+      },
+      {
+        "id": "693",
+        "content": "User should use short windows for outreach or quick applications when time is limited.",
+        "source_ids": []
+      },
+      {
+        "id": "694",
+        "content": "User should highlight measurable outcomes and finance-specific metrics on the resume.",
+        "source_ids": []
+      },
+      {
+        "id": "695",
+        "content": "User should make LinkedIn headline and summary role- and value-focused.",
+        "source_ids": []
+      },
+      {
+        "id": "696",
+        "content": "User should use a template for LinkedIn outreach messages.",
+        "source_ids": []
+      },
+      {
+        "id": "697",
+        "content": "User mentioned finishing a report at work on Tuesday.",
+        "source_ids": []
+      },
+      {
+        "id": "698",
+        "content": "User described their commute as messy and tiring.",
+        "source_ids": []
+      },
+      {
+        "id": "699",
+        "content": "User feels mostly tired but not overwhelmed.",
+        "source_ids": []
+      },
+      {
+        "id": "700",
+        "content": "User keeps up with hobbies like painting.",
+        "source_ids": []
+      },
+      {
+        "id": "701",
+        "content": "User mentioned family responsibilities fall to them.",
+        "source_ids": []
+      },
+      {
+        "id": "702",
+        "content": "User reconnects with an old classmate.",
+        "source_ids": []
+      },
+      {
+        "id": "703",
+        "content": "User plans to try a tomato, basil, and mozzarella bruschetta.",
+        "source_ids": []
+      },
+      {
+        "id": "704",
+        "content": "User asked for a cooking playlist recommendation.",
+        "source_ids": []
+      },
+      {
+        "id": "705",
+        "content": "User asked for a quick relaxation tip.",
+        "source_ids": []
+      },
+      {
+        "id": "706",
+        "content": "User mentioned painting in small bursts.",
+        "source_ids": []
+      },
+      {
+        "id": "707",
+        "content": "User asked for a quick exercise during painting sessions.",
+        "source_ids": []
+      },
+      {
+        "id": "708",
+        "content": "User mentioned feeling restless in the evenings.",
+        "source_ids": []
+      },
+      {
+        "id": "709",
+        "content": "User asked for a tiny breathing exercise for cravings.",
+        "source_ids": []
+      },
+      {
+        "id": "710",
+        "content": "User mentioned work-life balance is tricky.",
+        "source_ids": []
+      },
+      {
+        "id": "711",
+        "content": "User asked if a playlist would help for focused hobby slots.",
+        "source_ids": []
+      },
+      {
+        "id": "712",
+        "content": "User asked for artists or tracks for a playlist.",
+        "source_ids": []
+      },
+      {
+        "id": "713",
+        "content": "User is an indie game developer with a focus on puzzle-platformer games.",
+        "source_ids": []
+      },
+      {
+        "id": "714",
+        "content": "User designs game mechanics and enjoys problem-solving in game development.",
+        "source_ids": []
+      },
+      {
+        "id": "715",
+        "content": "User uses Godot for prototyping and Aseprite for pixel art.",
+        "source_ids": []
+      },
+      {
+        "id": "716",
+        "content": "User is self-taught and has a background in foster care.",
+        "source_ids": []
+      },
+      {
+        "id": "717",
+        "content": "User enjoys late-night debugging sessions with a mug of hot cocoa.",
+        "source_ids": []
+      },
+      {
+        "id": "718",
+        "content": "User faces challenges with edge cases in physics interactions and scope creep.",
+        "source_ids": []
+      },
+      {
+        "id": "719",
+        "content": "User is interested in learning better pixel art and cheap sound effects.",
+        "source_ids": []
+      },
+      {
+        "id": "720",
+        "content": "User struggles with debugging and burnout mid-session.",
+        "source_ids": []
+      },
+      {
+        "id": "721",
+        "content": "User shipped a small boss fight as a milestone in their project.",
+        "source_ids": []
+      },
+      {
+        "id": "722",
+        "content": "User finds marketing and reaching players without burning hours on promotion challenging.",
+        "source_ids": []
+      },
+      {
+        "id": "723",
+        "content": "User balances game development with a day job and feels isolated.",
+        "source_ids": []
+      },
+      {
+        "id": "724",
+        "content": "User is considering joining a game jam but is nervous about deadlines.",
+        "source_ids": []
+      },
+      {
+        "id": "725",
+        "content": "User is interested in handling music and sound without a budget.",
+        "source_ids": []
+      },
+      {
+        "id": "726",
+        "content": "User wants to learn state machines and pathfinding concepts.",
+        "source_ids": []
+      },
+      {
+        "id": "727",
+        "content": "User is looking for a quick checklist to polish a small demo.",
+        "source_ids": []
+      },
+      {
+        "id": "728",
+        "content": "User struggles with perfectionism and rewriting mechanics.",
+        "source_ids": []
+      }
+    ],
+    "version": 49,
+    "next_id": 729
+  },
+  "final_suite": {
+    "tests": [],
+    "version": 0,
+    "next_id": 0
+  },
+  "attempts": 1,
+  "finished_at": "2026-12-07T21:35:53.928295+00:00"
+}
