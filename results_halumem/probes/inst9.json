@@ -1,0 +1,5334 @@
+{
+  "config": {
+    "uuid": "2e36c193-a605-8cc7-70ff-80b2336d4980",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "probes_per_session": 3,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "6e105721d5203ec68f73318b73b9e7253bd5d672b8295054dbf8db8078731499",
+    "fb667295152cbd8a6f1da673ed880d82ddeac6173076f523efb9ca40acb404cf",
+    "9a98ec82b1760ba3b50b915b465b015acf4abf437b9b646bd37a339120bbbac0",
+    "b338b154738b87368259bff89196da1bca3843e6f5e9cb82b74f2817ee296b50",
+    "6b07ad5ac427ecf4c17d89d8a2bffe119a29a1ec08cce07b2788de41abc591c2",
+    "be53f33465e0322967b144f099f4dffd9e1e1421e1a50433dc28a80ed9b26f8b",
+    "f1c16032da7fe47a28c798bee64e8816fb340e1fc63d4f636370f88d4cf4343f",
+    "edf71da4f03bed6e5512b2430d898b9d4e858b03b03c1d76e3e0f159d6f9de17",
+    "fef39810446811b3f0acb33f52c2f73fbf138b431533d2f03fa1a0e0fee3ade5",
+    "6d89e9302cbee005a4036f5e7b96de0d7545d31d78cc0b61be2dd4ce25c71840",
+    "9b76f7c2cd041bd109842b124d40677e07fe14e6606fc2ed28a949dec3923ae8",
+    "134389189f2d21cd6f2452c9084024aabe03c9870b5faf269d970a8e8686a71d",
+    "80570b45f91feb4cc27cab66eaa508d7603e9f081ff3c4bcb30cd347c9f605ab",
+    "37c809cb80918964d54b3565d3e4cf5077e17686128f7641c1d9e1f4f97713ce",
+    "7433516beda66e121d0c97a833a65aaf66342cddc6d1f64a514a9b58608acdd0",
+    "80503344b2039432a62e00fb200e5884d116eeb171b4c2bce38d716287f6d563",
+    "76ea6be61cfae90909fc81eac24b74c16605161f696116fbda7e20bfacbac297",
+    "ff753e1ac283200bfe58fafe98cd4878ed14dd41138412224b25aa34b2f1b026",
+    "0f8c1aeb21046836f8ea4a9fecb85a2e4bd9d8c3c4a419600b7d4764bf1f08d9",
+    "0fd4388ce0be9e91917ed35ce7cd5999ad30192c99654a4f22132ef083feac2c",
+    "8e142f9261f077dc1bf4fc569d55a36125923f67e764629b6a1405bf39a5df64",
+    "22a6f67b09ea53afe936b366d0482628b03b6df18c9538c655bf908a2b8c3468",
+    "ade5039bab03c6029c751c2af3c8cc8e25531fa4392a2d712e07aecd334bd22e",
+    "24273a8365a9f75ed7a1194f98312c3d470da1d2fab3f78f8775862e09a64d50",
+    "3f9ffef0101cd935281ba1b1896e57d01a51cde04c9675ece83fbb70844b0645",
+    "4ef02a946f3209b7f6081e622c3cf1aafc5a60c2c0e0e9f478842d81215784e0",
+    "0ba712ba40bb260a4f375bad544b8e05163fa91e5660ba71919b5ab1b778ee16",
+    "b8b1540b6bb8a61c89abd04cc7f1b095a3727cdf5efeaa2bbadc4387ce5ecc6b",
+    "7ac470565a821c2255bb1a4499657a7660daf88eeae783dc14f267bc0a8061c5",
+    "9588859d9171706c6e7f74fccd442ed6a51c76e9d18765652d077d6cfa9d7bc7",
+    "6da0c0a10d7ef34ba1ae71dc4d701cc00f239bb8341a56acacea8fa97daae04c",
+    "304a11267ca4e0091cc7d0b59a39af97054054d536e4ac7533a48c8e41a898de",
+    "147db86a2ac48e0820f4a0cb7d0904724c57703eb190ad525230e49e1a2559ef",
+    "a25b67b312016bfbb749f6a4aa585c72f05445d28ee7e643674098271528dda5",
+    "4c9f74b4b300f211f636c0d3dccd6806863f6e0f8fee7f9073bbc30aeb221a48",
+    "f11a773978d32f67c8752be069f208eb747e065776363178ae35109a179a7efd",
+    "71820f1d754ed2c8473fadf1da235bc100378d1a0761d976eaf11fdad9653021",
+    "9d974848b81621d46df9b522d90bfe1ccd1903b870d8cd999a62ea124f33dca3",
+    "088ced9a687c0d8e112433184bc462515377247af8339e68fd7ad1e0b6a84eb9",
+    "db48148c217049f15885afa06afef461b7cb529f4368ccb95d2e6a09e18b2226",
+    "0838f9fd5012ae94004cbd839e3f3456c90622ef1439d0983f336ae7ad15776c",
+    "2890bf2bb58fbdf887699f21630daacd9dbc42b65a791d86f066e6c8add37b0a",
+    "1a467e74c52d822a3345166314d5009e0dcdf652301dcf5150d65ccafc5b3c37",
+    "8cd462ba11197bd9d649b5ae58d442784d8cf64a3c5e1bbfe40e934576f51e67",
+    "0447220ca6af30894b7ad51a9771f616f4b73a2b6b11bb1f65ad57635a0de332",
+    "7db1acf39a0aa3bd97b1b27fd6a8b812a69c7e52c18e3f9bfacfdd98323dec0f",
+    "b60426d4421dac88d7f5694d1b7927ba9ed3722110308810458ee0d72e46c12d",
+    "71e1186e91c6ed8d1f5b119a567d3d0ef1707ca6b54f4c1cdd3da451bce626eb",
+    "9052ea5ec726ee3f1b8601e62cab27a8d1623b3200e8b73838b280d19966e005",
+    "6508c8e799f9fa85501aafb0fe53356104ef05bdbbdc73d3e353d0f2d5988c31",
+    "e8896ecc935303c552458f55a34df300de941f77cdcb0cdc2df1ba370f140b5f",
+    "3df55eda174a6d2e15a8729fb0158779b665bc391a47557802cc10f96d704ace",
+    "11c5a09154ef9cdbb753d7e1fb57d94655133b55a11508ae0dc62ded2258aefd",
+    "0ca550d56c5cef4f57ac386d15c86e131b3b1a8dec46eda8e78041b26234ce2c",
+    "41d9801b7b5d42cd73bfdcd7f5c79f6ef472b75cab8c3e5c302226ac6aaf9a6a",
+    "aece5ae0cb796acd7dbcc629bedcc22a27565c7d37c312e7c5fbe0d6cb18b094",
+    "8ebdd48141419fe7d44b5efd27d654d909000ac80f3896d8ee09833da94975ec",
+    "834b4f1e4f9a4e60955f8517df8a93f5d52c8e793b6d052e21773ca5564cbda6",
+    "2e142ed59304b4d7d1855b168f5e4043a184f359cae2788c07206c4498cdb545",
+    "dc0d49ed7ef2a97c8c92693cfeb7c80413f15367e4d77f3c7f8b4b6a4e5efe2d",
+    "b85f40f940a5d82cce75b5bdb470c81048010c1e3c1309f37868582d2d17ca98",
+    "a47f23d35cdfb1557e5bb76f04c475cd32edbdc879278d41d31ac6ba0fe41f40",
+    "8870c07b3884e0137d764678a07aacbc225c624cf8b868ce369edfefa5fcd087",
+    "5a5dadbef1452448f6837f851413bbed91a4d1dfd6c8198981cdb2ce5c7dc669",
+    "1f101696a209a802a4e7e7d31d1c3739d7402a41e288bd5637a382d1a51a5727",
+    "3522eeb030a4f9a8e6f1c05fc8382e65562f0970fb4e2f49901e6cc39961a9a0",
+    "0049a4485bafcc0d99dfb38c291743fba59179bb3e11bb30a946b26508d67dba",
+    "6e21e7acc8407c7e22f5ac63e2750a622a7a5d1f6685ededd6fecad2e1c42a84",
+    "85f8cc1bf18b153c371002c3c90f21caae64c361e2d2ba32889ca75f2e2950de",
+    "72d00ddd56f1ac75ea268eed291238bccfaf47a1c8d8db1b3a60999101472b8f",
+    "59108ec0ff046492daf428af89451dca7ece17c419134a4738354854661088e3",
+    "75335e02899271c79185842361b843b7d57bf0a154f40865b39b65e028aab30c"
+  ],
+  "session_hashes": [
+    "0f48e5dbcb0c934dbd53ca7fbddb271a9119bcea0d391cc4650b82f15a985fc7",
+    "d7484af92a9d9badc2b5e841a6081aa0e700fc973b388f7409f083397665c783",
+    "a3548af0b0cb144c0e4098c69b4a060050f35e8140ee274a453d8d1a13994f02",
+    "ae1329c0b206383090e9a554d3020a0f8cbb140c7fdc10c5f172e2f277afdf13",
+    "3679ebf4b4f50f8aa1659a0cddeaeb0345cda4bfe6761ad5ef65a552a991ddcb",
+    "7f1dc69bc64adf494aaa820364808960039d16370bb3e4fa2f2dddc17e8a2f43",
+    "6d85f63918184ef3f2a7973c8946f9e38d9292ea2fa813025b100b354f3fb953",
+    "bc979144f00557590d4c40654b1fcf6169f09b13f73bddcac1b60a1fc9ee07e8",
+    "f9418d3b146ce573d94d955230bd503fc754d3f66f11679d7675c0e04e8576fc",
+    "befa351176aa27ecc008f4b0c08094a4dc7786889ab4863bfb9aafb77a4fc57e",
+    "dd33f8fe2e2a0427ce257129984f6ac682a67ed391518e90d373fd4a727b0dc7",
+    "08585bf7bde058098b1eb6e5d09b5f86f8f44fa6d439873582aef25915eb3734",
+    "d3a243c0370a0c4a9e067affc74b7b25ec8d67c7e750ebe4b4cd2b8883d6d55a",
+    "eff79eb3ac6632ea243ca95839ad0ca9f18db214e7ee5a3867962730ac09786d",
+    "f01df709a7719e84bf4b70918d62d1c70422fe89011ad8c34dbaabcdda422199",
+    "000ec858b8b0891043fde809fb1c6bae735295457b09435f5784ba171e92ba90",
+    "5b9136984e97172f9f88cc29620534bed4e240d46009c0cedb2f3777142747cb",
+    "309abc1572b8b1fd3f2c90bb94e2164650439ceaaa54bff428b9e9d44669a8f3",
+    "adadbeb5f44d201099631ad71872235293c25d9d787c9d530bd42a599f55aa68",
+    "75742dcca3918eac26f78a47e7ad5e9b00fb382022e7fad8d3c8147069bb3c23",
+    "022c7ad139e93fd1ae655904c06d88444507a7b5f490db5c5a305ea699210b27",
+    "6c13551eda631add11c17952634b2bbb7bc72833e73bf61ec760083f336b5eac",
+    "81458d13765c2c70ff69582aecfb306569f0fd2fbbdb928bf900b0a46d2976c0",
+    "7ed1551300ada4cd41f2a3f6a503af2cf96e391673d4e3fbd2a95e429f312b4d",
+    "c90dc2f16d1a3921199c48a5f71ac5cf92815f5c5ed414a9606900a422670632",
+    "b022bb71c6fe87377c811c5fcd56eec6367dd87a9e03523e64b74eada8761bd7",
+    "c0215d789b79b8f2840165246cfd61c7caddbd6445f19b25f87817af6a01ece7",
+    "45dbcce74f0ec23845364674e2d3998f8ed8763f518d081399897598dceb99af",
+    "d1d312227f4228baf101dfbb45314572175be2ae9c610151f92f558745408fbc",
+    "d5a07e6328cdd9f79f3b8f704c243c2669374d98e767110feb14d52e08f8a654",
+    "a019a404af590d4e80139b56d8fffe8f68d79b8b1f9c8df8ae0e185826621566",
+    "f72a205c1b80a022833d94ad99190aa1cb6dd31b909a70cfc1cb4d5616d5b080",
+    "89057ecc1e04a67390dcd57d4cfed73be8cc0cab5aa8bf816f489b01e8d16de8",
+    "9c5608804e00aed317a49994375186e67ba06a29ddbd54c447fe5e8dbb00be0c",
+    "12ba8ad8df78ce41a7706e38cb99b57f78a93c71ec4ac475f0bd399401126e0f",
+    "f09ef357d74be513bbec743eaf3f6f244325b9e75d51191730eaad97ba74d604",
+    "100eb5a4d8754b229d7cde2479ee432f7806b2e40caa1dd8f8aa4069f1d67202",
+    "08e54e70f466d931a89c734ca21a73819626cd725e4336a47e55604f4410c31b",
+    "deec5f3dcf2e7436b9862a7c05f5603241ffe9a7e11c96e342e0b45e7d321581",
+    "924a885e06aa4a80c198e155bee82e628c2438d109f5c63684d1afddd73bc266",
+    "45f90e48c38da688db18550f55762b9a6c08ba77709185635a6ae2baaceecd44",
+    "2056381bbcc1937f38844d57d8c351854f3740ea17d12d347acd2c8e3731bdc9",
+    "1b3b8ac3b0f65eb7c071dfab13ac06a7331d63e4fcca79603e30699c48b1c912",
+    "4ec61ca93cfd73d3ab465b6a10bacedc93c50184c13102639cecac3d0da3b4b8",
+    "0d9badd629b28b709a39c31297be7f178f889a66c30c5509bbc9095e85d7c336",
+    "f1fe5a82d5cfd96898c0d8039395c99bfb455e7f23d79ed189aab1d34c0320dc",
+    "a91ab3c9862a81808cf842d62b9516218f5d9e47f4659f492c6bcfa0823cdae9",
+    "6001372dbe4a2a023511aed06ee39f99b689b8a281ba07d247a9a33af96c86dc",
+    "b841186030d54108195fe8c222ffc0713eb12cfca8480f19be3cd5feb3054c81",
+    "07c73ba3fc032ec13918d8beaf0a4729f993379f50ea0dc46cc563ccb24b0dcf",
+    "fa7ca8904891806649de998b341380dc63bdb8ac078a023316701f3f46ec3555",
+    "ddeaa112864de165c1ba5da9f2cd1ad2e3fe6d245b4351face58e01e288d4416",
+    "a19d810497f75aeca1f6dfda3e2ae3c0eba80142675cd9a0fdd95156279205f7",
+    "802ce31d8a8ab7687aa34015ec243d8f72ddbe1fb3876c479f217a7c30b9f6f9",
+    "b9615c129396ed53fd3ee1e3cb47364bcdb64b39010e9c5c947107f62257f90f",
+    "59b1f0e5fe20522503063e82600545d397d4dedba035b3b8628d37a4f12a1496",
+    "20dd184000d478fc813d0a002536a7b2b19ba9a9776954dde48e7478a56beaef",
+    "2bc24cd18a15062cecfceda77cae0ddddc15c7657ee980fb38191b9136820728",
+    "6a897270b413a83009c6cb39d650d3120d6e6ab4b5c3cb44bb5747ed1907d214",
+    "fa93b37d8ca1364a7f35c326a239de1a055286800714c1bcfe6704ade62a0840",
+    "b9f38c50be535acfad30bd431be8efdfcb5665c152ffe1c8ec7f0428769cd84d",
+    "fe9bdac2a48508ec808d666791f56738d09750b350baed091ffd78fa159a66ba",
+    "bbcabdaba46f1fd1b2dfdaf0cde82a6b281fbfedf74994c1d931ca4bdd365a72",
+    "eb54dfbc6a24fc1ce6589f9f1e21b4de14550cdf52447f3c50b4ebfc4a6cbcaa",
+    "558ded59dd03e2b010a61ac071b9a93e0c89865f466c9c5b9313f932090992cb",
+    "cbf39a40a00573b84dc156f06bbfc655f0e5555db2c5f850fcb478604bc64d18",
+    "371d4afffa369b32eb941ca276b64e291fe2ecfca1d5bb6a1f7c72160607989c",
+    "f19549c5c2dada1ad13de7a66141b9b3a75e0d085cbbf57eb06f7cd72815229d",
+    "679ca6b7f9ea3e43ad8e6723b3aeb157ce42082cf16d6f11ba51c7fb25c5fc26",
+    "7ec6ca4d35e9813a06ba5c18194fb3479dd3f15799655fa685562621728df7e1",
+    "4c97afea3015f2970c8707e7bd8fdef0759d3bfb94e9593eb385a7461c6a013a",
+    "1ba9af40bd1a01661b64b8737d3afd408587fbbd9010d0e671dd2653cd66731a"
+  ],
+  "sessions": [
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's name?",
+        "expected_answer": "Susan Thompson"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's gender?",
+        "expected_answer": "Female"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When was the user born?",
+        "expected_answer": "1965-06-15"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's wellness score goal?",
+        "expected_answer": "95/100"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's financial savings amount?",
+        "expected_answer": "$95,700"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus during the layoff period?",
+        "expected_answer": "Personal wellness and exploring new opportunities"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current mental health status?",
+        "expected_answer": "Stable"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary goal regarding their wellness score?",
+        "expected_answer": "Reach 95/100"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current reading preference?",
+        "expected_answer": "Science fiction novels"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific improvements has the user noticed from lifestyle changes?",
+        "expected_answer": "The bloating has reduced significantly, and my mental health feels more stable"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What dietary changes has the user incorporated into their routine?",
+        "expected_answer": "More steamed vegetables"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific exercises has the user incorporated into their routine?",
+        "expected_answer": "Gentle exercises like yoga"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific pet has the user found beneficial for stress reduction?",
+        "expected_answer": "Cats"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan regarding pet adoption for emotional well-being?",
+        "expected_answer": "Adopt another cat"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's intention with the insights on pet ownership?",
+        "expected_answer": "Incorporate into health workshops"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific natural remedies has the user adopted?",
+        "expected_answer": "Natural remedies that have been quite effective"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Who has been pivotal in the user's health journey?",
+        "expected_answer": "Linda and Joseph"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies is the user considering for the workshops?",
+        "expected_answer": "Emphasize natural remedies and create a supportive community for women facing similar challenges"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What travel activities does the user prefer now?",
+        "expected_answer": "Gentle travel experiences that support wellness"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan regarding sharing retreat insights?",
+        "expected_answer": "Share gentle activities from the retreat in workshops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current travel preference alignment?",
+        "expected_answer": "Aligned with health and wellness objectives"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific music genres has the user found calming?",
+        "expected_answer": "Heavy metal ballads"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific aspects of music therapy is the user focusing on in workshops?",
+        "expected_answer": "Stress reduction techniques and how music can improve overall wellness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus during retirement?",
+        "expected_answer": "Health workshops and inspiring other women"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health issue is the user focusing on in workshops?",
+        "expected_answer": "Postmenopausal symptoms"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific music genre has the user found calming during retirement?",
+        "expected_answer": "Heavy metal ballads"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Improved"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current mental health status?",
+        "expected_answer": "Positive"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's preferred format for health workshops?",
+        "expected_answer": "In-person health workshops"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate mindfulness techniques into health workshops?",
+        "expected_answer": "Include guided mindfulness sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan regarding the evolution of their workshops?",
+        "expected_answer": "Grow to include more interactive sessions and guest speakers"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific themes in drama films does the user find meaningful for their health journey?",
+        "expected_answer": "Resilience and personal growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate drama films into health workshops?",
+        "expected_answer": "Use films as examples to inspire others with themes of resilience and personal growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What emotional responses does the user associate with drama films?",
+        "expected_answer": "Connection and catharsis"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Improved"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness goals has the user set for maintaining health improvements?",
+        "expected_answer": "Maintaining health improvements and expanding social networks"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific dietary change is the user planning to incorporate into their lifestyle?",
+        "expected_answer": "Transitioning to a plant-based diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use in their workshops to inspire others?",
+        "expected_answer": "Share journey and insights on managing symptoms without medication"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverage has the user found to be a healthier alternative to sugary carbonated drinks?",
+        "expected_answer": "Sparkling water"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverage does the user plan to incorporate into their routine for health goals?",
+        "expected_answer": "Sparkling water"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific spices has the user found effective for digestion and reducing bloating?",
+        "expected_answer": "Ginger and turmeric"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current dietary plan regarding spices?",
+        "expected_answer": "Incorporate mild spices into meals to help with digestion and reduce bloating"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating self-help book insights into health workshops?",
+        "expected_answer": "Incorporate practical strategies for stress management into health workshops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What emotional shift has the user experienced regarding self-help books?",
+        "expected_answer": "Shift from skepticism to optimism"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific elements does the user believe are vital for building a supportive wellness community?",
+        "expected_answer": "Empathy, open communication, and a focus on individual needs"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health issue is the user focusing on in their coaching practice?",
+        "expected_answer": "Postmenopausal symptoms"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for measuring the success of their workshops?",
+        "expected_answer": "Client testimonials and observing positive changes in their lives and health"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for maintaining quality in their expanded practice?",
+        "expected_answer": "Maintaining personalized attention and adapting to client feedback"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific pet has the user found beneficial for stress reduction?",
+        "expected_answer": "Fish"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan regarding incorporating fish into health workshops?",
+        "expected_answer": "Share the calming effects of fish in workshops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific calming elements does the user plan to integrate with mindfulness practices in future workshops?",
+        "expected_answer": "Observing fish"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Deteriorated"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness practice does the user plan to integrate into their travel routine for mental clarity?",
+        "expected_answer": "Meditation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practice does the user plan to use for reflecting on travel experiences and health journey?",
+        "expected_answer": "Journaling"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific community involvement does the user plan to undertake during travels for personal growth?",
+        "expected_answer": "Volunteering in local wellness initiatives"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific music genres has the user found to be soothing for stress management?",
+        "expected_answer": "Slower techno and jazz tracks"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user plan to incorporate soothing music into their routine?",
+        "expected_answer": "During evening relaxation time"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practices does the user plan to integrate with music for wellness?",
+        "expected_answer": "Mindfulness practices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific type of content does the user find most helpful for managing postmenopausal symptoms?",
+        "expected_answer": "Documentaries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating documentary insights into their workshops?",
+        "expected_answer": "Share documentary insights to inspire others"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific content format does the user prefer for learning about holistic health practices?",
+        "expected_answer": "Documentaries"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to emphasize in their workshops regarding social drinks?",
+        "expected_answer": "The importance of moderation and listening to one's body"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to encourage others to do regarding their preferences?",
+        "expected_answer": "Explore their own boundaries and find their balance"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific herbs is the user considering introducing to their clients?",
+        "expected_answer": "Mild herbs like basil and thyme"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What emotional state has the user experienced during the process of dietary modifications?",
+        "expected_answer": "From hesitant to optimistic"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific dietary modification does the user primarily aim to achieve?",
+        "expected_answer": "Lose weight"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's monthly income as a Senior Wellness Coach?",
+        "expected_answer": "$5000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific techniques does the user plan to integrate into coaching practice?",
+        "expected_answer": "Mindfulness meditation and relaxation techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's goal for inspiring women through workshops?",
+        "expected_answer": "Inspire 10,000 women"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current stress level?",
+        "expected_answer": "Highly stressed"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies is the user planning to manage stress?",
+        "expected_answer": "Mindfulness exercises, structured time management, and physical activity"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific physical activities is the user planning to incorporate into their routine?",
+        "expected_answer": "Yoga and walking"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What emotional state has the user experienced during dietary changes?",
+        "expected_answer": "Cautious optimism and excitement"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific support system has the user relied on during dietary changes?",
+        "expected_answer": "Expanded social network"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific culinary exploration has the user become interested in?",
+        "expected_answer": "Rich recipes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific stress management techniques is the user planning to incorporate into their workshops?",
+        "expected_answer": "Mindfulness and time management techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use for encouraging active participation in workshops?",
+        "expected_answer": "Group exercises and discussions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current stress level?",
+        "expected_answer": "Highly stressed"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role?",
+        "expected_answer": "Lead Wellness Coach"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practices does the user plan to introduce to their team?",
+        "expected_answer": "Mindfulness exercises and structured time management techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use for measuring workshop success?",
+        "expected_answer": "Feedback and participation levels"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary concern when considering a pet dog?",
+        "expected_answer": "Balancing energy levels and health needs with companionship desires"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with having a calm dog?",
+        "expected_answer": "Emotional support and companionship without exacerbating symptoms"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to share evolving pet preferences?",
+        "expected_answer": "With friends, community, and online forums"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to implement to ensure the success of their workshops?",
+        "expected_answer": "Detailed planning and regular feedback loops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of their workshops?",
+        "expected_answer": "Participant feedback and tangible improvements in their health journeys"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new initiatives does the user plan to explore to further enhance their workshops?",
+        "expected_answer": "Integrating more technology to enhance learning and engagement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Recovered"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's mental health status?",
+        "expected_answer": "Stable"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies has the user found effective for managing stress and anxiety?",
+        "expected_answer": "Mindfulness exercises and dietary adjustments"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of travel does the user plan to incorporate into their wellness journey?",
+        "expected_answer": "Health-focused cruises"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with health-focused cruises?",
+        "expected_answer": "Balancing relaxation with health maintenance"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use for measuring the success of their workshops?",
+        "expected_answer": "Participant feedback and observing positive changes in their lives and health"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use for measuring workshop success?",
+        "expected_answer": "Feedback and participation levels"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific themes does the user associate with the music they plan to use in workshops?",
+        "expected_answer": "Resilience and personal growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific feedback mechanisms does the user plan to use to refine their workshops?",
+        "expected_answer": "Surveys and open discussions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific goal does the user have regarding the impact of their workshops on participants?",
+        "expected_answer": "Build a sense of community where participants feel supported in their personal growth journeys"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role?",
+        "expected_answer": "Lead Wellness Coach"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific genres of films does the user prefer for emotional resonance and connection?",
+        "expected_answer": "Drama films and documentaries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practices does the user plan to integrate into their daily routine for stress management?",
+        "expected_answer": "Mindfulness practices and choosing music that supports relaxation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific beverage has the user found to be beneficial for relaxation?",
+        "expected_answer": "Herbal infusions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user plan to incorporate herbal infusions into their routine?",
+        "expected_answer": "Evening routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific cooking appliance has the user incorporated into their diet for healthier options?",
+        "expected_answer": "Air fryer"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific dietary change has the user made to balance flavor and health?",
+        "expected_answer": "Using an air fryer for cooking"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific cooking appliance does the user plan to use for showcasing healthier dishes?",
+        "expected_answer": "Air fryer"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific feedback mechanisms does the user plan to use for refining workshops?",
+        "expected_answer": "Surveys and open discussions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific outcome does the user hope participants will achieve through birdwatching sessions?",
+        "expected_answer": "Feel a sense of peace and contentment"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific nature-based activities does the user plan to introduce gradually in workshops?",
+        "expected_answer": "Birdwatching and other nature-based activities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific platforms does the user plan to use for sharing the benefits of nature-based activities?",
+        "expected_answer": "Social media and community events"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What travel style does the user plan to incorporate more of in future travel plans?",
+        "expected_answer": "Small group tours"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What emotional benefit does the user find in small group tours?",
+        "expected_answer": "Sense of emotional resonance and companionship"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific aspect of small group tours does the user believe will resonate most with their audience in workshops?",
+        "expected_answer": "Personalized care and empathetic interactions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use music in their workshops for emotional exploration?",
+        "expected_answer": "By incorporating rap music with slower rhythms and meaningful lyrics"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role?",
+        "expected_answer": "Health Advocate"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus as a Health Advocate?",
+        "expected_answer": "Public health"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific documentary themes does the user plan to incorporate into their workshops?",
+        "expected_answer": "Resilience and adaptability"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific type of content does the user plan to integrate from documentaries into their workshops?",
+        "expected_answer": "Insights on holistic health practices"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with incorporating documentary insights into their workshops?",
+        "expected_answer": "Encouraging participants to explore diverse approaches to wellness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific symptoms has the user mentioned worsening due to new responsibilities?",
+        "expected_answer": "Severe bloating and fatigue"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific friends has the user mentioned for emotional support during challenges?",
+        "expected_answer": "Linda and Joseph"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies has the user found most effective in balancing professional goals with health?",
+        "expected_answer": "Leveraging instrumental motivation to adapt advocacy strategies for efficiency and health management"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's support network play in refining seminar content?",
+        "expected_answer": "Provide emotional support and fresh perspectives"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific themes does the user aim to explore in seminars?",
+        "expected_answer": "Resilience, adaptability, and holistic wellness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific beverage has the user found to be effective for boosting energy without causing bloating?",
+        "expected_answer": "Low-sugar energy drinks"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific beverage did the user previously avoid due to negative side effects?",
+        "expected_answer": "Energy drinks"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with low-sugar energy drinks?",
+        "expected_answer": "Boost energy without triggering bloating symptoms"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use for managing stress and maintaining productivity?",
+        "expected_answer": "Mindfulness practices and stress management techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific new skills does the user plan to acquire to enhance advocacy efforts?",
+        "expected_answer": "Skills in digital communication and public relations"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific dietary change has the user incorporated into their routine for digestive health?",
+        "expected_answer": "Lactose-free dairy products"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific lactose-free product has the user started incorporating into their daily routine?",
+        "expected_answer": "Lactose-free yogurt and lactose-free milk in coffee"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific dietary trend is the user interested in exploring further for health goals?",
+        "expected_answer": "Plant-based options"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific themes in psychological thrillers does the user find most engaging?",
+        "expected_answer": "Suspense and character exploration"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use psychological thrillers in their wellness journey?",
+        "expected_answer": "Manage stress and discomfort through cognitive stimulation and emotional relief"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with reading psychological thrillers?",
+        "expected_answer": "Cognitive stimulation and emotional relief"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with having a cat?",
+        "expected_answer": "Stress reduction and emotional support"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific role do the user's pets play in their social interactions?",
+        "expected_answer": "Contribute to identity expression and social signaling"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role?",
+        "expected_answer": "Strategic Wellness Planner"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use for measuring the success of their initiatives?",
+        "expected_answer": "Participant feedback and engagement levels"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific tools does the user plan to use for gathering feedback on initiatives?",
+        "expected_answer": "Surveys and analytics tools"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health challenges is the user currently facing?",
+        "expected_answer": "Chronic fatigue and pain"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies has the user found helpful for managing stress and anxiety?",
+        "expected_answer": "Mindfulness practices and seeking emotional support from friends"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific mindfulness techniques has the user found most helpful?",
+        "expected_answer": "Meditation and breathing exercises"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific musical genre has the user found to be soothing for stress management?",
+        "expected_answer": "Modern classical music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific musical preference does the user plan to integrate into meditation sessions?",
+        "expected_answer": "Modern classical pieces"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user associate with incorporating modern classical music into workshops?",
+        "expected_answer": "Help participants connect emotionally and enhance their wellness journey"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific support system has the user relied on during this transition?",
+        "expected_answer": "Friends Linda and Joseph"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness practices has the user integrated into their routine for stress management?",
+        "expected_answer": "Mindfulness exercises"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific environment has the user found supportive for their health needs?",
+        "expected_answer": "Supportive work environment"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness initiatives is the user most excited about pursuing in the near future?",
+        "expected_answer": "Initiatives that focus on holistic wellness strategies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific motivation has driven the user to organize thoughts and gain perspective?",
+        "expected_answer": "Clarificatory motivation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific support system has the user relied on during challenging times?",
+        "expected_answer": "Friends Linda and Joseph"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific future outlook does the user have regarding their journey?",
+        "expected_answer": "Optimistic"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific genres has the user decided to focus on for relaxation and emotional connection?",
+        "expected_answer": "Dramas and documentaries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific documentary has the user found resonant with their health journey?",
+        "expected_answer": "A documentary about holistic health practices"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practices does the user plan to incorporate into their daily routine for stress management?",
+        "expected_answer": "Mindfulness practices and meditation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health benefits has the user associated with herbal teas?",
+        "expected_answer": "Stress relief and digestive comfort"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific beverage category has the user decided to focus on for practical health benefits?",
+        "expected_answer": "Herbal teas"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific self-help book insights is the user planning to incorporate into their workshops?",
+        "expected_answer": "Strategies for managing emotional well-being"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practices is the user planning to use for enhancing emotional resilience and adaptability?",
+        "expected_answer": "Practicing empathy and mindfulness regularly"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific resources is the user interested in exploring next for personal growth?",
+        "expected_answer": "Books on emotional intelligence and mindfulness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new salary amount?",
+        "expected_answer": "$8000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies is the user planning to integrate into their wellness workshops?",
+        "expected_answer": "Mindfulness practices and dietary changes for managing postmenopausal symptoms"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific feedback mechanisms is the user planning to use for assessing workshop effectiveness?",
+        "expected_answer": "Surveys and follow-up sessions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific calming activity has the user found beneficial for stress management?",
+        "expected_answer": "Observing fish"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific emotional state does the user associate with observing fish?",
+        "expected_answer": "Calm and optimistic"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific practice does the user plan to integrate with observing fish for enhanced relaxation?",
+        "expected_answer": "Mindfulness meditation and breathing exercises"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health strategies has the user implemented for improved well-being?",
+        "expected_answer": "Refined health strategies and a new vegan diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific role does the user's strategic planning role play in the wellness industry?",
+        "expected_answer": "Make a broader impact through wellness initiatives"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health improvements has the user experienced from refined strategies?",
+        "expected_answer": "Noticable improvements in physical and mental health"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific beverage has the user found to be refreshing and gentle on the stomach without causing bloating?",
+        "expected_answer": "Low-sugar fruit juice"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific beverage does the user plan to share in their health workshops to encourage healthier choices?",
+        "expected_answer": "Low-sugar fruit juices"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health benefit does the user associate with low-sugar fruit juices?",
+        "expected_answer": "Hydration without bloating"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific feedback have past participants appreciated about the user's workshops?",
+        "expected_answer": "Practical exercises and the supportive community atmosphere"
+      }
+    ]
+  ],
+  "extractions": [
+    [
+      {
+        "content": "User's name is Susan Thompson.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is Female.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was born on 1965-06-15.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is 60 years old.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User currently lives in Fort Worth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's highest education level is Bachelor's.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's major is Health Sciences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's personality type is INFJ.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is described as Introspective, Health-Conscious, and Empathetic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents are deceased.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents were Married.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has Two children.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Husband was born on 1962-09-01.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Husband is a Supportive partner in health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Child1 was born on 1990-05-10.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Child1 is Eldest child, living independently.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is currently unemployed, working in the industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a monthly income of 0 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has 95700 USD in savings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is currently experiencing sub-healthy physical condition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing severe bloating, which affects daily comfort and activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has mild mental health issues, including anxiety due to health concerns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is in the postmenopausal phase and is actively seeking solutions for health changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has several important friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "MartinezLinda is a friend who supports the user during health struggles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "LopezJoseph is a friend who encourages the user and lifts their spirits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "AndersonCarol is a former colleague who shares insights on postmenopausal health changes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User dislikes science fiction novels due to difficulty connecting with futuristic settings and feeling overwhelmed by complex plots.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes self-help books because they oversimplify complex emotional issues, and the user prefers seeking professional advice for discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes cookbooks with rich recipes due to bloating issues, as rich foods are avoided.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes health and wellness guides because they provide practical advice for managing discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes mystery novels due to enjoyment of suspense and solving puzzles, which distracts from discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes cats for their calm demeanor and independent nature, providing comfort and companionship without demanding much energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes fish for their soothing presence, especially when feeling bloated.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes dogs due to their overwhelming energy and the discomfort of walks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes birds for their gentle songs and vibrant colors, bringing joy and tranquility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes adventure travel due to bloating issues, preferring to avoid strenuous activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes backpacking due to the need for comfortable accommodations to manage dietary needs and rest.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes cruises due to constant movement and rich buffets worsening bloating symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes group tours due to preference for flexibility in managing schedule and dietary needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes heavy metal due to loud and aggressive sound exacerbating stress and bloating discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes techno due to fast-paced beats making it difficult to relax and unwind.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes pop music due to repetitive tunes and lyrics being uninspiring.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has financial savings of $95,700.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new health routines to improve wellness score and overall well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering learning new skills in health sciences to support career shift and wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new career paths that align with health interests, including health consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to host health workshops to inspire others and share experiences with managing postmenopausal symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a renewed sense of purpose towards health goals after layoff.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on personal wellness and using time effectively to achieve wellness score goal of 95/100.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated by personal health challenges and desire to inspire others through workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is relieved to have time to focus on wellness and explore new opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is managing postmenopausal symptoms with natural remedies and lifestyle changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's bloating has reduced from severe to moderate.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health has improved from Mildly Abnormal to Stable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering hosting workshops to share experiences and inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring probiotics and other supplements for digestive health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on wellness score improvement, aiming for 95/100.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking to learn new skills in health sciences for career shift and wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's layoff has allowed time to focus on personal wellness and improve wellness score.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is supported by friends Linda and Joseph in health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to create a community where women can support and learn from each other.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in science fiction novels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds science fiction novels inspiring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to incorporate science fiction ideas into health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances complexity of science fiction plots with intrigue in futuristic technology.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels empowered by change in reading preferences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others through science fiction imaginative worlds.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is planning to host workshops focused on natural remedies and lifestyle changes for managing health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has noticed reduced bloating and improved mental health from lifestyle changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate guided meditation and mindfulness discussions into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to invite Linda and Joseph to share their perspectives on symptom management and motivational support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has incorporated more steamed vegetables and gentle exercises like yoga into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to emphasize emotional support and community in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a space for women to share experiences and support each other.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will encourage open discussions and provide resources for continued learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include books, articles, and online forums as resources for participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to organize group activities and discussions to strengthen bonds among participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will focus on interactive exercises and open-ended discussions to facilitate engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include role-playing scenarios and group brainstorming sessions in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the emphasis on emotional support and practical advice will be impactful.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will share personal stories and invite participants to discuss their experiences openly.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks providing follow-up resources and encouraging ongoing communication will be beneficial.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User reads article about benefits of pet ownership for stress management and overall wellness on July 15, 2026.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds stress-reducing qualities of cats particularly beneficial for health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering adopting another cat to further enhance emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's commitment to health and wellness is reinforced by positive impact of cats on stress reduction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated to incorporate insights on stress management through pet ownership into health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated to inspire other women facing similar health challenges through workshops.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was laid off and this event prompted reflection on health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User adopted natural remedies to manage health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends Linda and Joseph provided significant emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create health workshops focusing on resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to emphasize natural remedies and build a supportive community in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire optimism and provide practical tools for managing health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use personal stories as a foundation for workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops will focus on stress management, natural remedies, and building a supportive network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage participants through interactive discussions and group activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops evolving into a community where women feel empowered to manage health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on building strong relationships and offering continuous support through follow-up sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure impact through feedback and personal wellness scores.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will adapt content based on participant needs and provide tailored support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay informed on health trends and incorporate new strategies into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to maintain participant engagement through regular updates and new activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goal is to inspire 10,000 women through these workshops.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a wellness retreat focusing on yoga and meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes gentle activities that align with health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids high-energy travel experiences due to health concerns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share insights from the retreat in workshops to inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to align travel preferences with health and wellness objectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels a renewed sense of clarity about travel preferences after the retreat.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers incorporating gentle travel experiences into lifestyle for health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to focus on activities that truly support wellness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User found heavy metal ballads calming when played at lower volume.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore heavy metal ballads further for stress management and bloating discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in incorporating music therapy into workshops to help participants manage stress and improve wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions guided listening sessions in workshops where participants can experience different genres and discuss their effects on emotional health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with music therapists to enhance workshop effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on stress reduction techniques and music's role in improving wellness in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to structure sessions with interactive elements to encourage participant engagement and sharing experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create a welcoming environment where participants can express themselves freely and respect each other's experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures workshop success through participant feedback and observing changes in emotional well-being over time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to see participants feeling more relaxed and empowered to manage stress effectively through workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions expanding workshops to include diverse music genres and other wellness techniques for a holistic approach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on creating content that resonates with various backgrounds and experiences to ensure accessibility and inclusivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use participant feedback to continuously adapt workshops to ensure they remain relevant and inclusive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance tradition and innovation in workshop development by preserving core values while introducing new elements gradually.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in participant engagement and adapting content to diverse preferences and plans to address them through open communication and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions creating a collaborative environment that encourages active participation and feedback through strategies like active listening and personalized feedback.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is retired and focuses on health workshops to inspire other women facing postmenopausal symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values creating a supportive community for women in their health journeys.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys wellness retreats and incorporates insights from them into health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds heavy metal ballads calming at lower volumes and considers incorporating music therapy into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain close relationships with friends Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is enthusiastic about retirement and its possibilities for personal growth and making a positive impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's physical health status improved from 'Slightly Improved' to 'Improved'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's chronic bloating reduced to 'Mild bloating'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health shifted from 'Stable' to 'Positive', with minimal anxiety.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is passionate about sharing her journey in health workshops to help other women facing similar challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to focus on in-person health workshops as they allow for more personal interaction and support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends Linda and Joseph have been instrumental in her journey, offering advice and encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to create a similar supportive atmosphere in her workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness practices into her wellness plan to reduce anxiety and enhance well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on face-to-face workshops for now as they offer a personal touch that's hard to replicate online.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is constantly seeking new insights and strategies to enhance her wellness plan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User views her wellness journey as a lifelong commitment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's wellness plan includes dietary changes, regular exercise, and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to dive deeper into mindfulness techniques and explore new dietary options.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success by her ability to manage symptoms effectively and feel empowered in her health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges including staying adaptable to change and finding new ways to engage participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's motivation comes from seeing progress in her health and knowing that she can make a difference in others' lives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys expanding social circle since retiring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness practice into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include guided mindfulness sessions in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on activities that align with wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate diverse ideas from friends into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops growing to include interactive sessions and guest speakers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to ensure new elements align with core wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees workshops as a way to give back and stay engaged with community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes workshops will motivate and equip participants with practical strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continuously seek new ideas and feedback for workshops.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User recently watched a drama film during a weekend retreat focused on emotional wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found a deep connection with drama films, especially the complex characters and emotional depth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey through postmenopausal health struggles parallels the film's narrative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore more drama films to gain insights into personal experiences and challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes drama films help balance emotional intensity with personal reflection, offering connection and catharsis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds themes of resilience and personal growth in drama films meaningful, reflecting their health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates themes of resilience and personal growth into health workshops using films as examples.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures the impact of these themes through feedback and discussions, focusing on personal growth and resilience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions discussions deepening as participants reflect on their journeys, inspired by the films.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User supports participants by providing a safe space for sharing and encouraging open dialogue.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the environment will encourage participants to share openly, finding comfort in shared experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes shared experiences will foster personal growth and resilience, much like their own journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User continues supporting participants through follow-up sessions and ongoing encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions interactions evolving into a supportive community where participants share their growth and challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User facilitates the community by encouraging open dialogue and providing resources for continued growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes the community will offer ongoing support and inspiration, contributing to participants' long-term wellness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has made progress in managing postmenopausal symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends, especially Linda and Joseph, have provided emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has experienced improvements in both physical and mental health due to retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels empowered by achievements in health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage experiences to inspire other women through workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User recognizes the role of social relationships in emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a commitment to a health-focused lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has specific wellness goals including maintaining health improvements and expanding social networks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire 10,000 women through health workshops by sharing journey and insights on managing symptoms without medication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health journey includes transitioning to a plant-based diet as part of a health-focused lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to participate in a marathon and build a new community center as part of wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of community and support in achieving health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional state during dialogue has ranged from reflective to optimistic, aiding in gaining perspective.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages experiences to inspire others through workshops focused on resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expressed gratitude for positive changes and support from social network.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a wellness retreat that helped rethink beverage choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found relief in discovering sparkling water can be enjoyed without exacerbating symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include sparkling water in routine as it fits health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User articulated desire to balance enjoyment and health in beverage choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User learned sparkling water can be consumed in moderation without worsening bloating symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels empowered to make thoughtful adjustments to beverage choices for overall wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's perspective on carbonated drinks shifted after tasting sparkling water at the wellness retreat.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for insights gained at the wellness retreat regarding beverage preferences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a wellness retreat and learned about digestive benefits of spices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mild spices into meals for digestion and reducing bloating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found ginger and turmeric effective for digestion and reducing bloating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share insights on mild spices in health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering mindfulness practices and expanding social network for wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops becoming more interactive with participant experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goal is to inspire 10,000 women to prioritize health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage social media and collaborate with health organizations for outreach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions incorporating technology and virtual elements into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to create a supportive community where women feel empowered to take charge of their health.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in self-help books that offer practical strategies for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has shifted from skepticism to optimism about self-help books.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate stress management strategies into health workshops to inspire other women.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes relaxation and mindfulness as key components of their wellness plan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create a supportive atmosphere in workshops where participants can explore strategies and find what works best for them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes empathy, open communication, and a focus on individual needs are crucial for building a nurturing community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use participant feedback to refine workshop content and ensure it addresses participants' needs effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges such as varying participant needs and finding the right balance between different strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the long-term impact of workshops as inspiring lasting changes in participants' wellness practices and encouraging continued exploration of self-help strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is self-employed in health and wellness coaching under 'Inspired Health Coaching'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on practical strategies for managing postmenopausal symptoms naturally.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's success is defined by positive changes in clients' health and personal fulfillment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand workshops to reach more women and collaborate with wellness professionals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains quality by tailoring sessions to individual needs with empathy and support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures impact through client testimonials and observing positive changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances personal wellness journey with professional responsibilities by setting boundaries and prioritizing self-care.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates personal values into coaching practice by focusing on holistic health and community empowerment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to ensure quality of expanded practice by maintaining personalized attention and adapting to client feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances innovation with tradition by embracing new wellness trends while respecting tried-and-true methods.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates fish for their calming effect on stress and bloating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate fish into workshops to highlight their calming effects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User combines relaxation techniques with observing fish in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses personal stories in workshops to make techniques relatable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions interactive elements like guided relaxation sessions in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances observing fish with relaxation techniques to maintain serenity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expects workshops to evolve with new strategies and participant feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures workshop impact through feedback and changes in stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate mindfulness with observing fish in future workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to keep workshops engaging by introducing new elements and strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to balance innovation with maintaining a serene atmosphere in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates personalizing workshops to cater to individual needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User gathers insights through direct feedback and observation to adapt workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions creating a supportive community through regular workshops and discussions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is struggling with severe bloating and fatigue.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is a wellness coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling overwhelmed.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing anxiety that affects mental clarity and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to incorporate relaxation techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to adjust workload to accommodate health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking support from Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health has deteriorated.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career challenges are impacting health deterioration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to manage stress and anxiety.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reflecting on priorities and focusing on health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hopeful about managing setbacks with clarity and support.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers travel that balances comfort and freedom.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses a lightweight, eco-friendly backpack for travel.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes managing dietary needs during travel.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks tranquility and nature in travel destinations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness practices like meditation during travel.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include yoga in their travel routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to journal about travel experiences and health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores local wellness activities such as spa treatments and nature walks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User connects with local communities to learn about wellness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks out local workshops or events focused on health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers volunteering in local wellness initiatives during travel.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a wellness coach experiencing health setbacks impacting their career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to adjust workload to balance health and career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has friends Linda and Joseph who provide encouragement during health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring relaxation techniques like mindfulness meditation to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's exploratory motivation drives them to test new approaches in career and health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to rely on friends for emotional support and fresh perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions career evolving to incorporate more holistic health practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering expanding workshops to include mindfulness and stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance new elements with existing commitments through careful planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops becoming more interactive with a focus on community building.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to encourage participants to share stories and support each other in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes personal and professional growth will come from learning from others and refining strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate learnings by adapting wellness plan and incorporating new strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions adaptations enhancing coaching practice by offering personalized guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to communicate changes through open discussions and sharing experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes clients will respond positively to changes, feeling empowered in wellness journeys.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in exploring slower techno and jazz music for relaxation and stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate these music genres into specific times of the day for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on mindfulness practices and dietary adjustments to support their health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more in control of their health and well-being through these adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music preferences reflect their artistic goals, emphasizing creativity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in documentaries about health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds documentaries helpful for managing postmenopausal symptoms naturally.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate documentary insights into health workshops to inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on documentaries that provide structured and practical insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels fulfilled by content that aligns with life goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about inspiring others through documentary knowledge.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to incorporating insights into workshops and inspiring others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User experienced no bloating symptoms after drinking wine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to trying new things and engaging with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate insights into workshops, encouraging others to explore their preferences and find balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes moderation is key and emphasizes listening to one's body.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in incorporating herbs into their diet for digestive health and overall wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share the benefits of herbs with their clients in wellness coaching.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering mild herbs like basil and thyme for their gentle effect on digestion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional state during dietary changes has ranged from hesitant to optimistic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's dietary modification primarily aims to lose weight.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about integrating herbs into meals and sharing this with clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's broader goal is achieving optimal health and inspiring others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain momentum by experimenting with herbs and sharing experiences in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's commitment to health and wellness drives their journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to convey the importance of dietary experimentation and health benefits of herbs to participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the gentle nature of mild herbs like basil and thyme for digestive comfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore holistic health practices and the role of diet in wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to highlight strategies such as mindfulness, balanced nutrition, and herb integration in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops evolving to include interactive elements and personalized guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to introduce topics on stress management and nutrition's role in emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes participants will gain practical strategies for stress management and understanding nutrition's impact on emotional health.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to inspire 10,000 women through workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is $5000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has friends named Linda and Joseph who support them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on topics like stress management, dietary modifications, and mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate mindfulness meditation and relaxation techniques into coaching practice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to personalize techniques based on each client's needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops becoming more interactive with a focus on community building.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay updated with the latest wellness trends and research.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to pursue additional training and certifications to strengthen skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's role is expected to evolve to include leadership responsibilities like mentoring other coaches.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing highly stressed mental state.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing severe anxiety.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing bloating and fatigue.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking into mindfulness exercises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to reach out to Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering using a planner app.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to incorporate physical activity into routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to schedule yoga sessions in the morning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to schedule walks in the evening.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is combining practices with mindfulness and time management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling confident moving forward with strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has shifted views on cookbooks with rich recipes after consulting a nutritionist.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's dietary changes are supported by an expanded social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is now more curious and open to trying rich recipes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional journey includes cautious optimism and excitement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire others through their journey of balancing dietary restrictions with culinary exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support and insights gained from their social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends, Linda and Joseph, provide encouragement and support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey reflects adaptability and openness to new experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is planning to host health workshops focused on stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in mindfulness practices for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has mentioned the importance of supportive relationships in managing stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating yoga practices into their stress management routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to structure workshop content around personal stories and practical strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on guiding discussions with empathy and understanding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to encourage active participation through group exercises and discussions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is aiming to create a safe space for participants to share their experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling overwhelmed due to increased workload and responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to implement mindfulness practices to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is keen on incorporating stress management insights into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to balancing health with career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a support network including friends Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to expanding workshops to reach more women.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Lead Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire more women through workshops on resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved health has been crucial in taking on greater responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends Linda and Joseph have provided emotional support during career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce mindfulness exercises and structured time management techniques for team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's role as Chief Wellness Officer allows for expanding impact and guiding a team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures workshop success through feedback and participation levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate interactive elements and discussions on mindfulness in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to write a book to share experiences and insights on health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains well-being through mindfulness, regular exercise, and support network.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User reevaluated pet preferences after interacting with a friend's calm and gentle dog.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering certain breeds as potential companions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is contemplating the benefits of a calm dog for companionship.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to explore having a dog that matches their lifestyle and health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is thinking about the emotional and social benefits of having a pet dog that doesn't exacerbate their symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social motivation is influencing their desire to share evolving pet preferences with friends and community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is balancing energy levels and health needs with companionship desires when considering a pet dog.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how their new interest in dogs aligns with their broader health and wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels a mix of surprise and optimism about the possibility of having a pet dog that aligns with their health and lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Lead Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on resilience and adaptability in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness practices and stress management strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks support from friends like Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand workshops to reach more women.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to leverage social media and online platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers partnerships with local health organizations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement detailed planning and regular feedback loops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success through participant feedback and health improvements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate technology for interactive learning.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's physical health status changed from 'Deteriorated' to 'Recovered'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's chronic disease status is 'Mild bloating'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status changed from 'Highly Stressed' to 'Stable'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status is also described as 'Highly Motivated'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status transitioned from 'Highly Stressed' to 'Stable', or 'Highly Motivated'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental illness status updated to 'Mild anxiety'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career is Lead Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops focus on resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops aim to inspire other women.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops incorporate mindfulness exercises and dietary adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops include emotional support from Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops plan to incorporate interactive elements and personal stories.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops plan to include group discussions and mindfulness exercises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops plan to create a safe and open environment for sharing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops aim to inspire others to prioritize health and find strength in challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's workshops measure success through positive feedback and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in health-focused cruises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds travel options that support health needs appealing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring new experiences that support health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balancing enjoyment with health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the potential of health-focused cruises to align with health and wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how health-focused cruises might inspire new content for workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the possibilities these cruises offer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes these cruises will transform their perception of cruising.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Lead Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on empathy and shared experiences in seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates personal health recovery into seminar content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes stress management and mindfulness techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances shared experiences with personal achievements in seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures seminar success through participant feedback and wellness improvements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User collaborates with wellness professionals to expand seminar scope.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates diverse wellness practices into seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create a supportive network celebrating shared experiences and achievements.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a live concert on October 7th, 2032, discovering a pop artist with profound lyrics and unique melodies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate pop music into wellness workshops, using it as a backdrop for guided discussions and reflective exercises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on artists whose lyrics reflect themes of resilience and personal growth for workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music can create a safe space for participants to reflect on emotions and experiences through resonance and connection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to include a variety of musical genres and themes in workshops to cater to diverse preferences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User encourages open dialogue and active listening in workshops to foster an empathetic space for participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use surveys and open discussions to gather feedback for refining workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to facilitate discussions around diverse musical elements to enhance participants' emotional exploration and empathy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to build a sense of community through shared experiences and mutual understanding in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Lead Wellness Coach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels a profound sense of achievement in career and personal health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's promotion to Lead Wellness Coach expanded influence in health and wellness community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to helping others achieve health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares anecdotes of encouragement in seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by emotional resonance in connecting with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates support from friends and colleagues, particularly Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to develop innovative content for seminars drawing from personal experiences and ongoing learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for progress in career and health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to continue helping others achieve health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares stories from journey in seminars to help others relate.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to remain adaptable and open to new insights.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User avoids action movies due to increased stress levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers entertainment that supports tranquility and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in drama films and documentaries for personal connection and reflection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from films into wellness workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has gained insights into the calming effects of music and mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices mindfulness daily and chooses music for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares positive changes through workshops and personal interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User conveys the importance of aligning lifestyle choices with wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating more holistic health practices and mindfulness techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey has broadened their perspective on wellness, emphasizing balance and emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue refining wellness practices and sharing their journey with others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User switched to decaffeinated coffee to reduce bloating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys herbal tea without bloating effects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate decaffeinated coffee experience into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring different types of teas and herbal infusions for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to integrate teas and herbal infusions into evening routine for unwinding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to discuss changes during meetups and workshops to inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to encourage open conversations about health and wellness in relationships and community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to keep exploring new flavors and combinations for lifestyle integration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will share experiences through workshops and social media to connect with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to share mindfulness practices and stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mindfulness practices into interactive workshop sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering adding group discussions and personal reflection time to workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these elements will create a supportive environment for sharing experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will focus on empathy and active listening to maintain a supportive atmosphere.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks these strategies will enhance the connection between participants, making workshops more impactful.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep integrating new ideas and feedback from participants to stay adaptable.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User uses air fryer for healthier cooking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to host dinners showcasing air-fried dishes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to share air-frying experiences with friends and in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated to cook with healthier options.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about friends' reactions to air-fried dishes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes friends will be enthusiastic about air-fried dishes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore new air-fried recipes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels air-frying is a step towards a healthier lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to ensure meals are enjoyable and health-conscious.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning another dinner to showcase more air-fried dishes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in holistic health guides for managing postmenopausal symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mindfulness, dietary changes, and stress management techniques into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to gather feedback through surveys and open discussions to refine workshop content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about integrating holistic wellness strategies despite initial skepticism.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in birdwatching as a tool for mental well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate birdwatching into their wellness workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions incorporating guided birdwatching sessions into their workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes participants will feel a sense of peace and contentment through birdwatching.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to gather feedback from participants to measure the impact of their workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring other nature-based activities for wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with local nature centers and wellness experts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use social media and community events to promote their workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to convey the message that nature-based activities enhance mental and physical wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create online groups and forums for participants to share experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to track engagement levels and gather feedback on wellness progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to highlight participant achievements through social media and community events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce new activities and discussions regularly to keep participants engaged.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to gather participant feedback to evaluate the effectiveness of new activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use testimonials and success stories to showcase the benefits of their workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continuously adapt workshops based on participant feedback and wellness trends.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values small group tours for their personalized care and emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate small group tours into future travel plans.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes small group tours provide a balance of social interaction and personal health management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional resonance and companionship in small group tours.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use experiences from small group tours in health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on storytelling in workshops to highlight benefits of small group tours.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes participants will seek travel experiences that offer emotional support and align with health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares how travel has helped manage stress and find emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates real-life examples and interactive discussions in seminars.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has evolved music preferences, initially disliking rap due to fast-paced lyrics but now appreciating slower, reflective rap tracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate rap music with slower rhythms into wellness workshops to inspire emotional exploration and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds music, particularly rap with meaningful lyrics, powerful for expressing emotions and ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a strong preference for electronic music due to its energetic and uplifting beats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's openness to new musical experiences contrasts with a cautious approach to trying new wellness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music provides a sense of connection and relaxation, essential for well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore more artists within the rap genre who offer depth and meaningful lyrics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social motivation is evident in engaging with the community through music.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning from being a Lead Wellness Coach to a Health Advocate.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is passionate about public health and holistic health practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to influence public health policies to support comprehensive wellness programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to making a significant impact on community wellness through advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to ensure their advocacy strategies are effective and sustainable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the potential impact of their advocacy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to embrace the new chapter in their career as a Health Advocate.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in health and wellness documentaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates documentary insights into health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds documentaries valuable for personal growth and sharing knowledge.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is particularly interested in holistic health practices and postmenopausal symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand documentary repertoire to include health-related topics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's participants appreciate the depth and variety of documentary insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees documentaries as tools to enrich workshop content and provide broader perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering themes like resilience and adaptability for future workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from a series on holistic health practices into workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire participants to adopt holistic approaches to wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's participants are more engaged and curious due to the variety and depth of content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue integrating diverse documentary insights and adapt content for relevance.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is feeling overwhelmed due to increased responsibilities in their advocacy role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User experiences severe bloating and fatigue, which have worsened recently.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentions mild headaches and dizziness as additional symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to reconnect with friends Linda and Joseph for support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring mindfulness practices and stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about finding a balance between career goals and personal wellness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning into health advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses digital platforms and virtual seminars to accommodate health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends Linda and Joseph provide emotional support and guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances health with professional goals by leveraging instrumental motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire others through virtual seminars by sharing personal experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mindfulness practices and stress management techniques into seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's support network helps refine seminar content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on themes of resilience, adaptability, and holistic wellness in seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use interactive elements like Q&A sessions and group discussions for engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures seminar success through positive feedback and tangible impact on participants' wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers introducing topics like nutrition, mental health, and community support in seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates feedback from previous seminars to refine content and approach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User manages stress through mindfulness practices and regular exercise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions expanding advocacy work through digital platforms to influence public health policies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's support network provides encouragement and fresh perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain influence by delivering impactful content and fostering community connections.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User avoids energy drinks due to high caffeine content and sugars causing jitteriness and bloating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User tried low-sugar energy drink and it did not cause bloating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep low-sugar energy drinks as part of their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the recommendation and the positive impact it's had on their daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on past beverage choices and how their preferences have evolved over time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is glad they've found a solution that works for them and it's all about finding the right balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks they'll continue exploring different options to ensure they maintain this balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates insights and finds it helpful to have a broader perspective on these choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will keep these considerations in mind as they continue to refine their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds it reassuring to have found a beverage that enhances their energy without negative effects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about continuing their journey and finding more solutions that fit their needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the progress they've made and the options they've discovered.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User keeps these insights in mind as they move forward.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds it reassuring to know there are options that align with their goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is thankful for support and insights that have been helpful in guiding their decisions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is involved in advocacy work focusing on health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has faced health setbacks but remains optimistic about their advocacy impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness practices into their daily routine for emotional resilience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User utilizes digital platforms to expand their advocacy reach and accommodate health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions creating interactive seminars and workshops for health and wellness discussions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures advocacy impact through feedback and engagement levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to acquire skills in digital communication and public relations to enhance advocacy efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions establishing a network of advocates for health and wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in lactose-free dairy products and their benefits for digestive health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include experiences with lactose-free dairy in health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds lactose-free products taste great and provide nutritional benefits without discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates lactose-free yogurt and milk into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey with lactose-free products reinforces commitment to optimal health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring plant-based options for health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce plant-based recipes in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering topics like stress management and mindfulness for workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include guided meditation and mindfulness discussions in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Participants appreciate practical tips and feel empowered by workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to share experiences with lactose-free products and plant-based recipes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to provide actionable steps for participants in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is setting a goal to reach more people through online platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering interactive webinars and online forums for engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hoping to gain insights into participants' adaptations and challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering themes like sustainable living and its impact on health.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is drawn to psychological thrillers for their complex characters and suspenseful plots.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds psychological thrillers provide cognitive stimulation and emotional relief.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore more psychological thrillers to balance suspense with character exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to gain new insights that challenge their thinking and help manage stress effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's interest in psychological thrillers was sparked by watching a psychological thriller film.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has cats that help manage stress and contribute to overall wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares experiences about pets in health workshops to inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds companionship and emotional support from pets, contributing to mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers the social signaling benefits of pet ownership in relation to identity and social interactions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works as Strategic Wellness Planner at Inspired Wellness Strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on integrating advocacy experiences into strategic planning to ensure initiatives are impactful and sustainable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages marketing experience to enhance public health awareness through digital platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use partnerships with local health organizations to expand the reach of wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions using digital platforms to create interactive content that encourages community participation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success through participant feedback and engagement levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use surveys and analytics tools to gather feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates community feedback through regular check-ins and focus groups.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains balance through regular reviews and strategic adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures long-term success by the lasting positive impact on community health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates measurements by setting clear benchmarks and regularly assessing progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers using project management tools and data analytics to support the process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages personal health journey and support from friends Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has chronic fatigue and pain.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is a Strategic Wellness Planner.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been diagnosed with chronic fatigue and pain recently.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends Linda and Joseph have been supportive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User manages stress through mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates personal experiences into wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses meditation and breathing exercises for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share journey and strategies in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User tailors workshop content to address chronic health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions integrating digital platforms and virtual seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sets boundaries and prioritizes self-care.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User allocates time for relaxation and mindfulness activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mindfulness practices have improved mental clarity and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue learning and evolving strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to share insights through workshops and seminars.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to empower individuals to prioritize health and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a concert featuring modern classical music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds modern classical music soothing and plans to use it for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to create a playlist of modern classical music for meditation sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate music into workshops to enhance emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on themes of resilience and adaptability in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes participants will feel inspired to incorporate music and mindfulness into their daily lives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use interactive activities and discussions to engage participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates some participants may be hesitant to explore new music genres.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes personal growth and provides a supportive space for exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes workshops will help participants feel more connected to their emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to convey that embracing change and exploring new experiences leads to personal growth and emotional resilience.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User focuses on implementing flexible working hours to manage chronic health condition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates mindfulness exercises into daily routine for wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has friends Linda and Joseph who provide emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains career contributions while managing health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates supportive work environment acknowledging health needs.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has chronic health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User contributes to wellness initiatives through professional skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes resilience and adaptability in overcoming health obstacles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a positive emotional state ranging from reflective to optimistic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages skills for community health improvement despite personal challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions evolving role to focus on strategic wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about holistic wellness strategies incorporating mindfulness and stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's past experiences highlight the importance of resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances professional responsibilities with health needs through careful planning and social support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative motivation drives inspiration and content generation to overcome creative blocks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore community health education and digital platforms for broader audience reach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates personal health journey by sharing experiences and strategies for managing chronic health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others to prioritize health and adopt holistic wellness strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in reaching diverse audiences and ensuring sustainability, addressing them through digital platforms and strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions role as a catalyst for change in the wellness industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to develop workshops and seminars on resilience, adaptability, and holistic wellness strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has chronic health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has navigated multiple career transitions while focusing on health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has shaped impactful wellness initiatives through strategic insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has balanced family responsibilities during career transitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for support from friends Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about future outlook.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has clarificatory motivation to organize thoughts and gain perspective.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to continue leveraging skills for community health improvement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on personal and professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has focused on sharing strategic insights to shape wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has reflected on specific examples of initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User avoids action movies due to increased stress levels from fast-paced scenes and loud noises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about exploring genres that offer relaxation and emotional connection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers dramas and documentaries as genres that offer depth and emotional connection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User watched a documentary about holistic health practices and found it resonated with them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mindfulness practices and meditation into their daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds mindfulness and meditation effective in reducing stress and feeling more centered.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering adjusting their diet to include more calming foods like herbal teas and nutrient-rich meals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds dietary changes helpful in feeling more balanced and less stressed.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering yoga and gentle exercise to complement meditation and dietary changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start with short yoga sessions in the morning to set a positive tone for the day.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes yoga and gentle exercise will help maintain a balanced and peaceful mindset.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering joining a mindfulness group to share experiences and gain new perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks joining a mindfulness group will help them feel more connected and supported in their wellness journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage with friends and family to share experiences and learn from theirs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the importance of community and support in achieving wellness goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will keep reaching out to friends and family for support and guidance on their wellness journey.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a health seminar where they were introduced to herbal teas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found herbal teas helpful in reducing bloating and promoting relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated to share insights on herbal teas in their health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balancing new beverage flavors with health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's instrumental motivation drives them to explore practical health solutions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has changed their view on self-help books from dismissal to appreciation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate self-help strategies into health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes openness to new ideas can strengthen relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to explore books on emotional intelligence and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance emotional resilience and adaptability through empathy and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User received a salary increase from 6500 to 8000 yuan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's salary increase is helping them focus more on health advocacy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to allocate a portion of their increased income toward developing new wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's focus is primarily on health advocacy, using the increased resources to inspire and support other women facing similar challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore innovative health strategies that can be integrated into their wellness workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is particularly interested in mindfulness practices and dietary changes that have shown promise in managing postmenopausal symptoms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create interactive sessions where women can share their experiences and learn from each other, fostering a supportive community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these sessions will create a safe space for women to discuss their health challenges, share solutions, and feel empowered.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to see women leaving the sessions with practical tools and a renewed sense of confidence in managing their health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's success is measured by seeing women actively implementing the strategies discussed and experiencing positive changes in their health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use surveys and follow-up sessions to gather feedback and adjust the content of the workshops accordingly.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to refine the strategies based on feedback and focus on areas that participants find most beneficial.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the workshops evolving into a comprehensive program that addresses various aspects of women's health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's key components for the program include mindfulness practices, dietary changes, and community support, all aimed at empowering women.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to involve local health experts and create partnerships with community organizations to enhance the program's reach and impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's success will be measured by the level of community engagement and the positive health outcomes experienced by participants.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User finds solace in observing fish to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share insights on observing fish in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to make observing fish a regular part of wellness routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes observing fish shifts emotional state from stressed to calm and optimistic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers mindfulness meditation and breathing exercises as complementary practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create a supportive community in workshops for sharing relaxation methods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes participants gain a deeper understanding of their wellness needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores the philosophical aspect of finding peace in simplicity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to facilitate open dialogue in workshops for reflection and insight sharing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates resistance from participants unfamiliar with relaxation methods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User offers gentle guidance and personal stories to support hesitant participants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates interactive activities to enhance engagement in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees interactive activities as a catalyst for deeper discussions on wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes participants find clarity in wellness goals and feel empowered.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User encourages ongoing communication and provides resources for continued exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers mindfulness apps and guided meditation resources as helpful tools.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is named Susan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has transitioned into strategic wellness planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds fulfillment in their new role in the wellness industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has experienced noticeable improvements in physical and mental health after implementing refined health strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has adopted a new vegan diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to continue inspiring and empowering others through strategic wellness initiatives despite health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been exploring psychological thrillers for cognitive stimulation and emotional relief.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been hosting workshops to connect with the community and share wellness strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has received support from Linda and Joseph during career transition and health recovery.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has received support from Emily and John during career transition.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a summer picnic where they tried low-sugar fruit juice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found low-sugar fruit juice refreshing and gentle on their stomach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share experiences with low-sugar fruit juices in health workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances enjoyment and health in beverage choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's exploratory motivation drives them to test new beverage options.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the hydration benefits of low-sugar fruit juice without bloating.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is named Susan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has achieved financial stability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on expanding wellness projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use financial resources for wellness initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a social network including friends like Linda and Joseph.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering workshops on mindfulness and stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire others through wellness workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring partnerships with other wellness advocates.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is envisioning holistic health practices in partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate theoretical and practical elements in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User received positive feedback on practical exercises and community atmosphere.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering expanding workshops to include mindfulness meditation and nutritional guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring digital platforms to increase workshop accessibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions using digital tools for live sessions and interactive content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining personal connection in digital format.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to address challenges by encouraging active participation and community interaction.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ]
+  ],
+  "errors": [
+    {
+      "cycle": 1,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    },
+    {
+      "cycle": 2,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    }
+  ]
+}

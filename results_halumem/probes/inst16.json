@@ -1,0 +1,5181 @@
+{
+  "config": {
+    "uuid": "348492a7-cfe4-ee1d-73c3-c276d6ba8277",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "probes_per_session": 3,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "f4ef031d507d984b5214aec13363acf55ee3d9e23be595201d29efe2b143cc2d",
+    "f47efada22f3f7fefaefb447115b5e08125357a595d7dec35a7241dcf7310fe9",
+    "ea4d733eb8f307204419a7d61e71e55d10d14006d04f5fc284af9cf2b6ed06a3",
+    "39cd72c3bb4ae7c6f1954164e58e5d63aaf24297d04a9e16687bee8cc68dab88",
+    "adb3c9fe10238ca6725634956ba31b5dcd81514b7b0d8e9fb58b82fa3dbf5b3d",
+    "815c23c78f21d500a97e33ec8eda6399b139876c1cb3ef4e8b5b39f73031721e",
+    "6ed468789429061fe2218c01abad2c337e7f529653b3b01474b2ec8a45b32c62",
+    "0da19cbd148376b3bd55679f0e0db0f6d54ff235b6c81cc25cde320d196d0f51",
+    "29e79c7cadd31459d9952192b5cd00ad6a7433d5b159a9065e46398e11ccc601",
+    "361d991f0c522be75300c30ab555e9d09c1a37c5dfc49b9eb7a354de55653025",
+    "d9be6c950c5fdec49e974e265ba1ae46386486fbbfb2cfa1e43166f072a69ec5",
+    "003deab1437806ad83be790d6ea42584be830b05576e5a9e08fe2b2bfb02f253",
+    "891bca5c6d7879c4080bea365667bcea5d8aed30abb6e3d676b3dbce30e96990",
+    "45f1a479fb0b6e39d2a838a406605f010ae1a80f3806c2a222effe6b17ae8105",
+    "07beef93ecda428cfee506903453638f7b956c76bf0a9ff1f2d7bff701db5589",
+    "c018594a80c269b318637e5c4bfc814deabfb47a6e8a0fbc1c4954691759f172",
+    "51654880c0f1f95a40da427ed487dd277907b1ed16745e80ab07cd7263fc0905",
+    "5d223e660839f28b72d3f9c90a3df6a64a8bb46dc834b185bbe1b41232a71e97",
+    "a8afa70c9340354a14cd74202747fc63959e466653b57f9dc8d82b067aa36069",
+    "2633b0b8a84ba3172b7f484f6e8e8e292ada25f5235bb95a4bd7054236a7a17d",
+    "4656547ec619f1d81fde35db7dc26001701a2f47d1f83810b10baf6d46d33f0b",
+    "4cce7d26f03f93c458b9203bfcf02d120e485b1584af83b816b04c2ecc442a1a",
+    "ea217b583052f91bd941f70f49f1e982038b07b814ed03f44de61d931052c0e5",
+    "48d301337e3966795f3498149bf55ac804d16b340dc607a599038c5d1391e99d",
+    "b9f4688a0c3ba21dc39aa8390f6ed5c76e3167108819138a17bb0f73f5012c99",
+    "8579af475b49b33978da6afb4672199b6e742f87a3daccd8bc9c50b60526cf99",
+    "87fcf8f1a374f39fd9188ae612e3746fb2b6d960e1cfde639aad3e92b4fb55e1",
+    "ad1d48dfb4aa7e82924b2e0a1beae433995adb83220c6633f1d7640437253f90",
+    "06c8b3ded1a1a4b07f1f368b35919103ed0056c086a6d50bec19f465119ce913",
+    "67524c76cda699e4a099bd4f1c9d084396e260651fb7520e2cb7118b57e6e2b0",
+    "8f3fa5d923fb225f997bc8b5ca9718911fd27b0bb28e30fdf7295fb18a88e5a2",
+    "88b8220c22338b6459fcc331c6a2537328bb91d52ff771816467261810e81880",
+    "3345939ea45d42c6bf550b23bc03a629ecfe78c6d6b267bc938f518d4c15bf42",
+    "38e6e37d38b9566d815ca88985fbffa2f17f7c77bdf384b706f6cbb35d62f56f",
+    "c507abb0d8151cd4148271b2f573bf2c78dab8249f870c4542c379e3a08da3c0",
+    "dda9dfd9bfe803d582d1f8dc43fa3639566bf553328f5616bb6a24f488708e04",
+    "256741d371876988b28c7fb514cbbe04781cce24f19d81ef7c5edf5d93e49f9c",
+    "deba8f41eb612ba970dc6c7e3bef8ece23d80adbe2881f65698b1b39ab0605d7",
+    "1deace05735b13589b08cfaae71edfdf6ec2f6618701c203ca40849c7155fcce",
+    "fb7f0fd4a5f8fabe081cbd9209e31c226dbbee8776fe75ace5ba2a842be014d4",
+    "6c25b8ad82c6900cc31e23764252e4e3059294c1b139bcf35361bc19b3c105e8",
+    "e3f91009feb724b1a63bd0bb8da89a68117fd5df85e05eee8ead56c202004d1b",
+    "689702e0420de37229e891e14cc5ba07daecbdf1a417f18d22521136555d8ee3",
+    "f94429753cb4dc8584ada0bfac5bdedc6068cc5d1ccac3c38080186efdc967d3",
+    "b86262f4907f81cef408e87168101d7db0e86552c7a782bc7decf466ca57254f",
+    "2e46bb4c4a93fcdb3b1b147243daaf9f768c1013015ad0f87d5d9ed39a4e016f",
+    "3d96d744d27d57afec57920aa4df40cfac2ff16519c28fb2ee18d673f3c6883d",
+    "4d5c9a67456e940b439f2b1bd131ded4bada30a75cfd79d0c4c15fa842b039d9",
+    "8ca62371d7e2fc37607989ae330dc64b08baf8f4b796309341e45b6eb850cab6",
+    "98284d222b94d75a9977b8bedc39398f705c48bda78a3f8a2b08e623feb381cc",
+    "47979d6db45ec823c8e69e2909293797bb5c725ac0b63291bbc45ee1d331ac06",
+    "f3cdc3367ccf717b5b96dd1994aba1ef302c3f4c9d156a5a740272365f569b0a",
+    "06aac22ebb6a38a3f8b444c5dcf39aaf76fa5cab90baa9c0a4f79a9e60b77a35",
+    "934c8e050ade632a09891312b1cd7f2ab1ebde13e43eee6b8590d80511fe35c8",
+    "c854c114189c3ed9cf23d421b93dc86883bf64998d3179df628705378814cb74",
+    "cf42de678cc1b43065f686ff866132abe7a53083349598e5ce502d5ac5962c81",
+    "6bc17237e8b9cc42da5aa6e19c2b90895be3703715e8e1e2788506f1471965bd",
+    "9f37f9a79d02747cb314a891db3bed96d35064cc1dc3cbb84e8b64f87c7ede2e",
+    "3eaf3495bc60160f13848445254cb738e9c3203569202a243ac1d376523b6583",
+    "70b8ee678231ed483f07fc9571f1774eda0568998826bb4e7eabf627b6945f54",
+    "91dc97eb218e35a2c1fd90b3d3e815f9a57667e91b22c7c47ff29512a940c641",
+    "91ed80e4a98a2f9f90e13ab4e8e780dfc65b96fb44bb3a8a3cef61737105b47e",
+    "de1f445477508a507acace51186b1d92a7d8d54c87fee168620ac34ba5a24567",
+    "cd64d394fdfdbe951ff717d0ff5ad36bb205e7c8e5232c6ddc37c62b0a937fdf",
+    "1265fa5348e7bda765edbafee6e2ea538c63f2c4138f2f5c720f39a0794610d1",
+    "259c8975e0f0265d092e312b56e35d2d56e8666092d42e38389f282f423603a3",
+    "8e0ee8bc76dc35fee4ce1c1b59d1942cb222810ea831d64ac169d934a142e664",
+    "ff08954045222cc2b389f6bb15aab3787c74905e20c0e3468529f72e66627ff5",
+    "8b78aec57d074e0ccb44ea9a98582d6b934de33d9cf41682bd8928149d7aaad7",
+    "4e1882b44aad1d8e47abc9cb01d143919ca2ceb2aa91ff250fb3ee67508281c9",
+    "e7e945893bc6c7a0a69dd123a65790da75c7b02cb1ed7072a8bb233bea3fa739",
+    "4691dbee60df8be9497c4dcc94de1ce922f8f6a89256e092c7468ed39b14da75",
+    "5581905ce692d9cc45b6c08e181a04cdbe63d00c2d7967e8e86204e038ab0b89",
+    "d65063b94bf3572376219b88dc011cc02ea67016dcd04953ec38397387ea7af2",
+    "29bb779ed0842bf463c18bc4f357beb93d767032d34d4faa7a1e1377753b5e0c",
+    "b6590331865f8e68b4b3db1ab2799f2efa0201cd67e76d584b57398d48902f38",
+    "d14a8e0f051eda280f28dbd4c6569834818b178fdfe2b58d313c2f3e8d51b5d5",
+    "e46a65f6f976b886af5efb5e200ffd5dc2bf699b6a09ac785040aed25de87f03",
+    "bde323dd79b7dac1791f6354ab474fec2828e40c4abfe67a58e9c88df5be0242"
+  ],
+  "session_hashes": [
+    "a590b4d66c40aef7ca63189db6cc902ccaf6b7f2778451e7403dc61c089703e7",
+    "f08ae88e64a4359cc1c1dad86a6bad41ab05a115796652dbcec6ba224502cb6e",
+    "36ab64c1453893ec643061a017f2ad1e55fa28b339373670e06be5b8f0d761d4",
+    "c6d1f6628301ce495edabe51dd70853bcf4d255f042344b26c5e6b274b581f29",
+    "840e3320e2da117f0d8624b7caae8ab287d889f2dc7a1163ec9e89e943d113db",
+    "00da07ad53e1aff7c8555f124e3dcf60138060d61c6e30feb341bce608af13f6",
+    "fb7c792be578d2d1d84410420cdc725d4ec4d54459876fd1cfed8692e9ec3c71",
+    "6fe3789d924cc7583348b0583154b03e358983dfc5311a5b544e35fdc001ef7b",
+    "7bdeec466b1175cc3afcc584b11f8326b8c65c5c9f9f0dce63ea98924fe24ff6",
+    "4606830b8cb3ba7ce1e1cff1502e1273ca2a633805d2a6959dad172d210e9fc8",
+    "b4875c4d2faee39c24ccf7a52d66f59cb9b1937c1cf4c170f8985646cb7350a2",
+    "b013971a8cc87a87688edbf8f4e38208827daf6aad6b2c7526ddc0da774c8ffe",
+    "e0faeaaf89ca13524e29db677c337d92470da6dc7f6068b9ca42b52af9a99130",
+    "970fa9f46f57b486892bb68497cfe0f900809b1eea5c0dac71afb039922a08ff",
+    "959943aeb1a969ecc88d734c612618b7fc05d69c275673baf65f6c097386ef97",
+    "ba89946fc06d60369ed8fba48a39c1db502aa3292dfddb855391df709704890d",
+    "bfc6bc2be17026d196e3904c4197853da8661e358b0788244182cdc45884c9f8",
+    "95b8b60e327bb9da15448152ba87a4a170a8b74bf0f714aacb158a17159e589d",
+    "302b3580c9e89ca6586ecb4aa96e8d14e9232900541193ccf4f2074377944323",
+    "385d4dc8bb102a81ed194534bdd1efa17584943fdf920c5a3d03bce849a2341a",
+    "612633a7a818b1af6a59f97044654cd49d8074abc1974f4569e96ea5a0cda334",
+    "e91bcb01d5159196e509332a493612b4d2c05ad86b22c47dc043e37537985530",
+    "bfc3df12d33440a6cea9e30dc6b0aa873a9deddfe5eba8829a91fd1c7a678950",
+    "fda4bf4a409c0189d61abb433b41ffd799eaef447e587810a89a51bdccd9399a",
+    "2a89251a728d0f13f9378ab3dd44c8d4ec324a5ebd132c501013ace6fe2076d9",
+    "0507e1f0b339513b43d3c1182aa90f5f153aa20ce43d63c17c8553fa550266ea",
+    "6d94d3721a7d44c8f4f026d2eb3ffb569ab8e3688451c187bd704e8166d86daa",
+    "f8e2a97cb631b97e8766cd67507bb3f415f2437d7aec1073a708dd65514fa11b",
+    "d110a6b1000ab0146dbce4a071a73350c21a8f740f4b544f8ee47cf1b2306dfc",
+    "273b66fb01999a4f6e5a9c55862ade7ca229da1a34dcd13f28d45809b03ce7b6",
+    "8a4ba5e02f4bc7e35e781b04f41fa73b597dbc5b6c896a8a4e2b0ac9da3a29e8",
+    "b8f68f8573b7853d3e9c945cb0c278cec51b7da88b62ce6f3847075d26c41a62",
+    "bf5d75e7b03f4d4fc3ae4f212b54348132445876af9bdfd9cb02f66a119c4c6a",
+    "b8dad7c1f10fad09f801a0f7ec44a5aadddd9c614fb3491aeea11c55b79d994e",
+    "dcc5d1adc52488c261fb5be09929e7ae76e8cb8516a5522b142e37f19d0f3f87",
+    "8c1cbe0d167ad4fd2a0fb113621084e52dd1609f42cdf9514d6131011b7779ea",
+    "7369f495dda5801d4ef01bc0203676efe73860ac6aaee3b62fa7b4307628dd91",
+    "b442b19b8c3851c31262ec71d06862fe87855a0fa7ffab8999dea98a5f8fcae0",
+    "8aa77cc103a32a2a34a26032de1ad9bb697899c3a79d84f426b06bd58174d97c",
+    "53145070a468ebba5dfab3e7521c9ae80ba43456d7fed843d61e1868917fa88a",
+    "718538ec1f15fa48c62d21017791dc01888872405577852c67bac750b007c25a",
+    "ba7bcf1fa6560eb6e8914c8a76c0b020c019130588270dd0646b1cd0655890cb",
+    "38887515b2afc33bdd04a4ac0512430e802f8a7ff889d9d27c422d3921ba5e19",
+    "d51f3c50b4890091f276fb3ecf427c307d929a2e3064bb342bcd2618dca6ff2f",
+    "b33aa59cdba44f7415b09740d2c5f544f6eb86c736c5834ab300db690be9f9cc",
+    "c2b9eda84db89c11f64fe8ef9d365231c954c03725627f4bdf40ce336ad16637",
+    "726a8fd2690c27f11ad96d96b52f0524bb12bb9a7bee27f2bea32704aa00da36",
+    "9d40dae1352c876964761ec538d8164b2e36b78526123950d1aa9e05acc70ebe",
+    "f22429379f0cc034666911db0de081d751fb960b143db3d2438387dcf2c1873e",
+    "6ba53f95093dd0cb4ca2d523ea46e1fe18576e630472369ec21efe5c31000a5b",
+    "7974f12f0a571f466d8d8b4912a6b497ae6298d9ce43c232ab78399591719f2f",
+    "28704bd186da2edad6f9793ef554d3eb3b31eb7c8b1dabf43095cdd2836f9d41",
+    "49017fbc77da20ef060afedba1ad1ba68728aa37ecd6a44ae87bd6e881881d12",
+    "0f75951fd418e594a29270947c3c88a2ef84d872108f5573897301a8f11cd21d",
+    "57a50407d7a731fb0349bc188e5b08e29ba4b6835f804082287b46b740524d95",
+    "10b2a0ba473cc5d690d32735116df8b1f9862bef8b2ef43611a356e999ee642c",
+    "0cc8733b48cda238dffd93443385f083c11a5c7d0739d5c833037ce89d55e1bd",
+    "ce889c82d9a53f8705a84401795586bf570709ece85dcabcf3426db1a5962941",
+    "0ae1ed1ad0691ce1cbdb698676ef90175d23465bf13b625d46d907483145a368",
+    "e170afddaeb01e22117d3f5d56f7b32e847ea61fa0e32edd9f026e00b34218cc",
+    "061825f9b79a8fed0ce667ecafadf083a6c538ca43204f6aaa2f8cf5e4253fbc",
+    "4c2efa96d89221480a70931deabf85b3ea73ef2ce5d9ff113a8ec05418bc43b6",
+    "a597b11edf15856a5fd1335c76cd7ccdffdc5a3f3380d2743dab10cb98ebb2a2",
+    "7cc3634d3a108eac67177b6cc5717f601cea306bd6f86074d5ede433856f56f7",
+    "e869c8706176f033947f4394cc6813eac3c1f0699b6abf69a8efa8201965f5e1",
+    "0fcdfdd1a15f24c58a82ba4cc8ea4dfbd837c6e0fc37abebe5b0529cc2a52e59",
+    "d52c231436323b63d6feb557ef38da68bb41c56fc79aede3176988d7a8360e60",
+    "0a7c6747185d8abff25ff47d2649a365d20cd917e52b6c7669a8d616e3ff2e3d",
+    "0c43d8fb1636275992ed41f06cb54dedb4e441cbc8747c8bfa275dd5c054f70c",
+    "5fe0f4e998a4143a0ab201f0b93e7ad8311eeb8e0c1655d7f80a607af2d9fbd9",
+    "8786511d737baacf8af7257b1a2d483bff47377cfadca6aeab1ef2d82fab63f1",
+    "e94f5ac84d60179d0f32570a246b82d4a4fd6b4fd0b4e72e8d9c8b78f707fe0a",
+    "27d9b34a66d60e5027fb4d34932ed82db6e8430b27295a41edc3ac15399d3b8d",
+    "750f5485f45bc6c075dc6d47d21a594b3b4d9599993e1724776ddd76ae2f2a29",
+    "dc4cb60133a80c275aa25e5c8b80df3c59cbf579a8f155b55a871779676e74be",
+    "38f808c0ecf0f762604fd400827e72a3b02e83abefa9f3bdac5319114dd94e83",
+    "8ae09d200a463d9b44ef3df9bc092bd5d7942f7b89d2ad705e6cbdcf49b79d16",
+    "7686ffcf405a60ef1088e907f9a0f69d389da783145ed365ad44fc21f831caee",
+    "5f3859b32a9eeb0912264dc36a3ff763c91ca808d1a33b9c218c328483313520"
+  ],
+  "sessions": [
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's name?",
+        "expected_answer": "Donald Smith"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's gender?",
+        "expected_answer": "Male"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current residence?",
+        "expected_answer": "Chicago"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's preferred type of footwear?",
+        "expected_answer": "Comfortable loafers"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What colors does the user dislike?",
+        "expected_answer": "Bright neon colors"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's preferred type of food?",
+        "expected_answer": "Roast chicken and fresh salads"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What skills does the user plan to develop in their new role?",
+        "expected_answer": "Strategic communication and leadership"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's motivation for the career transition?",
+        "expected_answer": "To support their relative's political ambitions and legacy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of their efforts?",
+        "expected_answer": "By ensuring their relative wins elections and leaves a legislative legacy"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's main motivation for the career transition?",
+        "expected_answer": "To support their relative's political ambitions and legacy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to manage stress during the career transition?",
+        "expected_answer": "By engaging in physical activities and meditation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus during the career transition?",
+        "expected_answer": "Supporting their relative's political career"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's main goal in attending political events?",
+        "expected_answer": "To expand their network in the consulting field and support their relative's campaign"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate advice from MooreSandra and GonzalezMary?",
+        "expected_answer": "By seeking their advice and incorporating their strategic suggestions into their networking efforts"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What kind of experiences does the user plan to leverage for their career transition?",
+        "expected_answer": "Insights gained from diverse experiences, including cultural festivals and political events"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to communicate the value of personalized solutions to clients?",
+        "expected_answer": "Through case studies and examples from past campaigns, highlighting successful outcomes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new services is the user considering adding?",
+        "expected_answer": "Digital campaign strategies and data analysis services"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate new services into their firm's framework?",
+        "expected_answer": "By training my team and collaborating with tech experts to ensure we deliver cutting-edge solutions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new services is the user considering adding?",
+        "expected_answer": "Digital campaign strategies and data analysis services"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific clothing items does the user plan to incorporate to symbolize innovation and support?",
+        "expected_answer": "Modern accessories"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for ensuring their wardrobe aligns with the campaign's goals and values?",
+        "expected_answer": "Regularly assess my wardrobe against the campaign's goals and values"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for ensuring their clothing choices influence interactions with clients and campaign members?",
+        "expected_answer": "Connect with clients and campaign members on a deeper level through clothing choices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering a shift to plant-based meals?",
+        "expected_answer": "Health and environmental reasons"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific traditional meal does the user associate with family gatherings?",
+        "expected_answer": "Roast chicken"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's concern regarding dietary changes and family traditions?",
+        "expected_answer": "Impact on traditional family meals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user prefer energy drinks?",
+        "expected_answer": "During campaign events to stay energized"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for using energy drinks?",
+        "expected_answer": "To maintain focus during critical moments"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to do with the insights from the backpacking experience?",
+        "expected_answer": "Tailor strategies to better address the needs of different communities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for fostering adaptability within their firm?",
+        "expected_answer": "Encouraging a culture of openness and providing opportunities for exploring new ideas"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What metrics does the user plan to use to measure the impact of changes on their firm's success?",
+        "expected_answer": "Client satisfaction scores, campaign success rates, and new client acquisitions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's monthly income?",
+        "expected_answer": "$25,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for utilizing increased revenue?",
+        "expected_answer": "Significantly support their relative's political campaigns"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new areas is the user planning to expand into?",
+        "expected_answer": "Digital campaign strategies and data analysis"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate snake interests into their social activities?",
+        "expected_answer": "By hosting gatherings to share anecdotes and discuss snake behaviors"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for sharing experiences with snakes through content creation?",
+        "expected_answer": "Creating content that highlights fascinating aspects of snakes and sharing it on social media"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What themes does the user plan to explore in their podcast about snakes and other animals?",
+        "expected_answer": "Animal behavior, conservation, and the benefits of unique pets"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for maintaining work-life balance as consulting services expand?",
+        "expected_answer": "Focus on time management and delegating tasks where possible"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to implement to ensure personal pursuits remain a priority?",
+        "expected_answer": "Set aside dedicated time each week for family and hobbies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for utilizing the AI assistant in supporting work-life balance strategies?",
+        "expected_answer": "Leverage its capabilities to streamline tasks and provide insights into efficient practices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new alliance with Emily focused on?",
+        "expected_answer": "Political campaigns and strategic advice"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate new alliances into their firm's framework?",
+        "expected_answer": "Refine campaign strategies and expand influence in political circles"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing consistency and adaptability in consulting?",
+        "expected_answer": "Maintaining a balance between consistency and adaptability"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging emotional fulfillment from campaign success for future campaigns?",
+        "expected_answer": "To continue enhancing influence in political circles and ensure their relative's legacy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What innovative solutions is the user considering for future campaigns?",
+        "expected_answer": "Digital campaign strategies and data analysis"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What steps is the user taking to ensure continued success in their consulting work?",
+        "expected_answer": "Focusing on strengthening alliances and expanding reach"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres does the user prefer during campaign strategy meetings?",
+        "expected_answer": "Classical music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres has the user removed from their disliked list?",
+        "expected_answer": "Heavy metal and jazz"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user now prefer for strategic thinking?",
+        "expected_answer": "Strategic games, including those previously overlooked"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use game insights in their consultancy work?",
+        "expected_answer": "To provide new insights for consultancy work"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What colors does the user plan to avoid in professional settings?",
+        "expected_answer": "Bright neon colors"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What color palette does the user plan to adopt for political engagements?",
+        "expected_answer": "Neutral and professional"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for aligning clothing choices with professional goals?",
+        "expected_answer": "Maintain a neutral and professional color palette to enhance focus during political discussions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific cuisines does the user plan to introduce to their friends?",
+        "expected_answer": "Thai and Indian dishes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What format does the user plan to use for introducing new flavors to guests?",
+        "expected_answer": "A tasting session allowing everyone to try small portions and share their thoughts"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What was the most impactful aspect of the user's culinary tour?",
+        "expected_answer": "The variety of curries tried, each with its own unique blend of spices offering a different experience"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new monthly income?",
+        "expected_answer": "$30,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use the increased income?",
+        "expected_answer": "Invest more in political campaigns and initiatives that align with my goals and values"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for managing stress from their new role?",
+        "expected_answer": "Developing coping mechanisms and adopting new routines"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing work and personal life?",
+        "expected_answer": "Adopting new routines and strategies to sustain work-life balance"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging creative motivation?",
+        "expected_answer": "Inspire innovative approaches to political strategy and stress management"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role?",
+        "expected_answer": "Senior Political Advisor"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to manage pressure in their new role?",
+        "expected_answer": "Taking breaks and seeking support when needed"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for their evolving role?",
+        "expected_answer": "Including more leadership responsibilities and strategic influence"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific reflections have been most impactful in shaping the user's strategies?",
+        "expected_answer": "Reflections on key interactions and the support from my network"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to leverage their network to support their relative's political career?",
+        "expected_answer": "By cultivating strong relationships and seeking diverse perspectives"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies is the user considering to maintain balance between clarificatory motivation and strategic innovation?",
+        "expected_answer": "Regular strategy sessions and feedback loops"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverage does the user prefer for staying composed during stressful situations?",
+        "expected_answer": "Green tea"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring green tea?",
+        "expected_answer": "Its calming and antioxidant properties"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to continue integrating health-conscious choices into their routine?",
+        "expected_answer": "By making green tea a staple in their daily routine for its health benefits"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user plan to schedule team-building activities?",
+        "expected_answer": "During less demanding campaign periods"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for incorporating adventure sports into travel plans?",
+        "expected_answer": "To foster team bonding and morale"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to share insights from the adventure sports retreat?",
+        "expected_answer": "During team meetings, emphasizing the importance of unity and collaboration"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to harness creative motivation to boost their relative's career?",
+        "expected_answer": "Inspiring new ideas and overcoming creative blocks to adapt and evolve strategies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What elements does the user identify as integral to their future plans?",
+        "expected_answer": "Strategic planning, creative motivation, and fostering connections"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to continue fostering connections for campaign success?",
+        "expected_answer": "Maintaining strong network ties and inspiring innovative strategies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of animals does the user now appreciate for their calming presence?",
+        "expected_answer": "Exotic birds"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific feature of exotic birds appeals to the user?",
+        "expected_answer": "Soothing sounds and vibrant colors"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for integrating exotic birds into their home environment?",
+        "expected_answer": "Emotional and mental relief"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring techno music in campaign events?",
+        "expected_answer": "Its energizing qualities create an invigorating atmosphere that boosts motivation and engagement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for managing financial stability during the transition period?",
+        "expected_answer": "Diversifying income streams through consulting contracts and speaking engagements"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering starting their own consultancy?",
+        "expected_answer": "To leverage their network and expertise to continue influencing campaigns independently"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Which key contacts does the user plan to reach out to for support and insights?",
+        "expected_answer": "MooreSandra, GonzalezMary, NewContactEmily, and Alex"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to leverage their network for political campaigns?",
+        "expected_answer": "To identify key opportunities and collaborate with influential figures to drive meaningful change"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user see their network playing in their advocacy efforts?",
+        "expected_answer": "To provide insights and open doors to new opportunities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of their advocacy efforts?",
+        "expected_answer": "By the impact on political campaigns and the legacy they help establish for their relative"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user now prefer for strategic thinking?",
+        "expected_answer": "Cooperative puzzle games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating collaborative dynamics from games into consulting strategies?",
+        "expected_answer": "Leverage the collaborative dynamics from these games to enhance my consulting strategies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific activity does the user plan to host to nurture familial bonds?",
+        "expected_answer": "Family game nights"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When did the user start exploring independent advocacy opportunities?",
+        "expected_answer": "March 5, 2032"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering different strategies to enhance their relative's visibility and credibility?",
+        "expected_answer": "To ensure sustained success in their relative's political career"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging their network to overcome challenges in advocacy?",
+        "expected_answer": "Building strong relationships and collaborating with key figures"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific steps is the user taking to strengthen relationships with their network?",
+        "expected_answer": "Regular communication and collaboration"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What platforms is the user considering for outreach in advocacy efforts?",
+        "expected_answer": "Twitter and LinkedIn"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What color scarves does the user now prefer for campaign events?",
+        "expected_answer": "Blue"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring blue scarves in campaign events?",
+        "expected_answer": "Blue symbolizes trust and loyalty, aligning with the campaign's themes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for ensuring clothing choices align with the campaign's objectives?",
+        "expected_answer": "To signal alignment with the campaign's direction and values"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring hearty grain salads?",
+        "expected_answer": "To maintain energy and satisfaction during demanding campaign days"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user prefer soda?",
+        "expected_answer": "During social gatherings for its refreshing taste"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's updated beverage preference?",
+        "expected_answer": "Liking soda for its refreshing taste during social gatherings"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user balance health goals with social enjoyment regarding soda?",
+        "expected_answer": "By practicing moderation and enjoying occasional indulgences"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for using AI in their advocacy work?",
+        "expected_answer": "Creating AI-generated content for social signaling and engagement"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to implement to maximize their firm's influence?",
+        "expected_answer": "Refining campaign strategies and expanding their network"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the specific metrics the user plans to track to evaluate their advocacy success?",
+        "expected_answer": "Social media engagement, campaign outcomes, and audience feedback"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has been the user's focus since founding the firm?",
+        "expected_answer": "Health improvement and stress management"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role has the AI played in the user's entrepreneurial journey?",
+        "expected_answer": "Providing emotional resonance and companionship during challenging times"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has contributed to the user's stability and sense of purpose?",
+        "expected_answer": "Founding the political advocacy firm and achieving health improvement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role do the user's past consulting experiences play in forming new alliances?",
+        "expected_answer": "To highlight the significance of alliances and demonstrate strategic thinking"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use their assistant during the partnership formation process?",
+        "expected_answer": "To inspire ideas and overcome creative blocks"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's main objective in leveraging these new partnerships?",
+        "expected_answer": "To support their relative's political career and achieve shared goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role do strategic partnerships play in the user's firm's success?",
+        "expected_answer": "Instrumental in achieving goals and boosting campaign outcomes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What innovative strategies has the user recently implemented?",
+        "expected_answer": "Digital campaigns and data analysis to enhance strategies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new pet preference?",
+        "expected_answer": "Rabbits"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering rabbits as potential companions?",
+        "expected_answer": "Their engaging behavior and potential for companionship"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate rabbits into their life?",
+        "expected_answer": "By learning more about their care and behavior"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring dynamic music in campaigns?",
+        "expected_answer": "To energize the crowd and enhance campaign effectiveness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user now prefer for strategic thinking?",
+        "expected_answer": "Cooperative puzzle games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific skills does the user hope to develop through cooperative puzzle games?",
+        "expected_answer": "Strategic thinking and decision-making skills"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's main objective in leveraging new partnerships?",
+        "expected_answer": "To support their relative's political career and achieve shared goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role do strategic partnerships play in the user's firm's success?",
+        "expected_answer": "Instrumental in achieving goals and boosting campaign outcomes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for managing chronic fatigue?",
+        "expected_answer": "Setting clearer boundaries between work and personal time and incorporating regular breaks and physical activities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific physical activities does the user find beneficial for managing stress?",
+        "expected_answer": "Jogging and yoga"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating meditation into their daily routine?",
+        "expected_answer": "Dedicating a few minutes each morning and evening to meditation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's focus for attracting clients to their consultancy?",
+        "expected_answer": "High-profile clients"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to do with insights from their network and AI assistant?",
+        "expected_answer": "Leverage them to attract high-profile clients and build the consultancy's framework"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific lessons from past experiences does the user find most applicable to their consultancy framework?",
+        "expected_answer": "Strategic planning and adaptability"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies is the user considering to enhance their consultancy's impact?",
+        "expected_answer": "Leveraging digital platforms and data-driven insights"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to ensure consistency in their approach while adapting to new challenges?",
+        "expected_answer": "Setting clear goals and regularly evaluating progress"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to utilize strategic partnerships to support their relative's political ambitions?",
+        "expected_answer": "Collaborating with key figures to enhance campaign strategies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering formal footwear for political events?",
+        "expected_answer": "To enhance their professional image and reflect the seriousness of the campaign"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for deleting comfortable loafers from their liked list?",
+        "expected_answer": "To better match the casual attire needed at social gatherings"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating healthier routines into their daily schedule?",
+        "expected_answer": "Start the day with a jog and end with a yoga session, including journaling before bed"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific tools does the user find beneficial for consultancy work?",
+        "expected_answer": "Project management software"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging partnerships with key political figures?",
+        "expected_answer": "Expand consultancy's reach and influence in the political arena"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What healthier alternative did the user choose instead of chocolate cake?",
+        "expected_answer": "Fruit platter"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new healthy snack options is the user considering for upcoming events?",
+        "expected_answer": "Fruit-infused waters and vegetable platters"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What types of healthy meal options is the user planning to offer during meetings and workshops?",
+        "expected_answer": "Healthier meal options"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring red wine?",
+        "expected_answer": "To enhance social interactions without compromising responsibilities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing enjoyment and professional obligations regarding alcohol consumption?",
+        "expected_answer": "Prioritize moderation and set clear limits for consumption during events"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering moderate alcohol consumption in social settings?",
+        "expected_answer": "To enhance social interactions while maintaining focus on professional responsibilities"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating insights from solo travel into political strategies?",
+        "expected_answer": "Leverage cultural insights to create more inclusive and impactful campaign strategies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user envision implementing based on the insights from their recent trip?",
+        "expected_answer": "Focus on community engagement and grassroots initiatives to foster stronger connections and support"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of these initiatives?",
+        "expected_answer": "By the level of community involvement and the positive changes we can make together"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current monthly income?",
+        "expected_answer": "28,000 USD"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging consultancy success to support political campaigns?",
+        "expected_answer": "Forming strategic partnerships with key political figures and organizations"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to balance professional commitments with personal growth?",
+        "expected_answer": "Incorporating regular solo travel into their routine for personal reflection and strategic planning"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres does the user plan to use for high-energy campaign events?",
+        "expected_answer": "Techno"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring techno during long campaign days?",
+        "expected_answer": "To stay motivated and energized"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating insights from Chris into consultancy strategies?",
+        "expected_answer": "Enhancing influence in political circles through his seasoned experience"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging community relationships in future campaigns?",
+        "expected_answer": "Adapting strategies to local needs and challenges through trust and collaboration"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering solo travel as part of their strategy?",
+        "expected_answer": "Gaining new perspectives for strategic planning and campaign support"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for showcasing successful campaign strategies and client testimonials?",
+        "expected_answer": "In marketing materials and client presentations to attract new business opportunities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for reflecting on clarificatory motivation?",
+        "expected_answer": "To organize thoughts and gain perspective during career challenges"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for maintaining a balanced perspective during consultancy growth?",
+        "expected_answer": "Leverage emotional support from friends and AI assistant"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user now prefer for strategic thinking?",
+        "expected_answer": "Digital strategy games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring digital strategy games?",
+        "expected_answer": "They offer more dynamic and engaging experiences that align with their consultancy work"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging successful campaign strategies and client testimonials in marketing materials to attract new clients?",
+        "expected_answer": "Showcasing successful campaign strategies and client testimonials in marketing materials to attract new clients"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to balance creative and analytical motivation in daily operations?",
+        "expected_answer": "Focusing on innovative ideas while ensuring practical implementation, aligning with consultancy goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating creative strategies to inspire supporters in future campaigns?",
+        "expected_answer": "Using creative strategies to inspire supporters while using analytical insights for effective execution"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of clothing is the user now opting for to enhance professionalism and align with political style trends?",
+        "expected_answer": "Tailored formal suits"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring tailored formal suits in their political advocacy role?",
+        "expected_answer": "To maintain a refined appearance and enhance their professional image"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to ensure their clothing choices align with current trends and enhance their professional image?",
+        "expected_answer": "By utilizing AI assistance"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific herbal teas does the user plan to incorporate into their daily routine?",
+        "expected_answer": "Chamomile and peppermint"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for incorporating chamomile into their routine?",
+        "expected_answer": "Its calming properties to unwind after a long day"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for incorporating peppermint into their routine?",
+        "expected_answer": "Its energizing effects to start mornings refreshingly"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current monthly income?",
+        "expected_answer": "$25,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role?",
+        "expected_answer": "Freelance political strategist"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for balancing work and health?",
+        "expected_answer": "Integrate regular exercise and mindfulness practices into their routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging insights from Patricia, the political analyst and economic analyst?",
+        "expected_answer": "Incorporate her insights into strategic planning sessions to enhance campaign strategies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific technological tools does the user find most effective for virtual meetings and real-time communication?",
+        "expected_answer": "Zoom and Slack"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for maintaining strong connections with their team and contacts?",
+        "expected_answer": "Regular check-ins and updates to keep everyone informed and engaged"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of pet does the user now own?",
+        "expected_answer": "A kitten"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's kitten play in their life balance?",
+        "expected_answer": "Highlighting the importance of joyful interactions in enhancing life balance"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of music does the user prefer for campaign events?",
+        "expected_answer": "Techno music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate techno music into their campaign strategies?",
+        "expected_answer": "To maintain high energy levels and motivate supporters"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current role?",
+        "expected_answer": "Freelance political strategist"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for valuing strong relationships within their network?",
+        "expected_answer": "Crucial for sustained success and political influence"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific skills does the user plan to develop through real-time strategy games?",
+        "expected_answer": "Quick decision-making and adaptability under pressure"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring real-time strategy games?",
+        "expected_answer": "The dynamic challenges and quick decision-making required align with their consultancy work"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring craft beer?",
+        "expected_answer": "To align with their goals of entertaining others and gaining attention in political circles"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging craft beer in future events?",
+        "expected_answer": "As a strategic tool for social engagement and networking"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What personal goals does the user hope to achieve alongside professional responsibilities?",
+        "expected_answer": "Enhance strategic decision-making skills and deepen understanding of political dynamics"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the impact of strategies on campaigns?",
+        "expected_answer": "Assessing team engagement and tracking campaign outcomes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user now prefer for strategic thinking?",
+        "expected_answer": "3D puzzle games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring 3D puzzle games?",
+        "expected_answer": "Their immersive experience and mental stimulation align with strategic thinking and problem-solving abilities"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user ensure their networking efforts remain beneficial for political campaigns?",
+        "expected_answer": "By focusing on meaningful relationships that align with strategic goals and relative's legacy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user balance immediate demands of leadership with long-term vision?",
+        "expected_answer": "Prioritizing strategic networking efforts that align with political campaign goals and relative's legacy"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for balancing strategies that enhance voter engagement with those that focus on core supporters?",
+        "expected_answer": "By staying flexible and adapting strategies based on data and insights"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate new insights into strategic planning?",
+        "expected_answer": "By analyzing trends and adapting tactics to meet the evolving needs of supporters"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for measuring the success of their campaign strategies?",
+        "expected_answer": "By the level of engagement achieved and positive feedback from supporters"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user plan to implement to navigate changing voter dynamics?",
+        "expected_answer": "Continuous adaptation and leveraging our network's support"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to address challenges in maintaining relevance in political campaigns?",
+        "expected_answer": "By continuously evaluating and adapting our strategies to ensure effectiveness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for continuing to enhance their influence in political campaigns?",
+        "expected_answer": "Focus on innovative strategies and leveraging my network to drive further change"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user have in mind for expanding digital campaign strategies?",
+        "expected_answer": "Utilizing data analysis to refine our approaches"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for engaging with new influencers in their network?",
+        "expected_answer": "Engaging with new influencers is vital to bring fresh perspectives and opportunities for collaboration"
+      }
+    ]
+  ],
+  "extractions": [
+    [
+      {
+        "content": "User's name is Donald Smith.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is male.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was born on 1980-08-12.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is 45 years old.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User currently lives in Chicago.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's highest education level is Master.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's major is Political Science.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's personality type is ENTP.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is described as Innovative Spirit, Active Thinking, Loyal, and Supportive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents are both alive and married.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has two children.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's father was born on 1950-08-12.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's father is a retired professor who instilled strong values of loyalty and support in his children.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mother was born on 1952-08-12.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mother is a homemaker known for her unwavering support of family endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's partner was born on 1978-08-12.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is employed in the technology industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User works at Blockchain Tech as a senior developer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User earns 17000 USD monthly.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has 16800 USD in savings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User contributes financially to political campaigns and causes supporting a politician they believe in.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains normal physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has no chronic diseases.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has stable mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User stays active and engaged with work and political activities to maintain health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has several important friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named MooreSandra who shares political views and supports the same politician.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named GonzalezMary who discusses political strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a colleague named BrownMichelle who influences their career.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers formal suits for feeling confident and prepared to support their relative during important events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes red scarves as they symbolize passion and support for their relative's campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes casual shorts as they feel too informal for the image they want to project in support of their relative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers comfortable loafers for staying on their feet during long hours at rallies without discomfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes bright neon colors as they find them too distracting and not suitable for the serious tone of political events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes roast chicken as it reminds them of family gatherings discussing their relative's achievements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes spicy curry as the intense flavors overwhelm them and distract from important conversations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes fresh salads for their healthy and refreshing taste, keeping them energized during long campaign days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes chocolate cake as a treat after a successful event to celebrate their relative's positive impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes energy drinks as they make them jittery and unable to concentrate on supporting their relative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes green tea for its calming effect, helping them stay focused and composed during stressful situations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes soda due to its excessive sweetness and lack of nutritional value, which doesn't align with their health-conscious lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes alcoholic drinks as they need to stay clear-headed and responsible while supporting their relative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes backpacking as it is too unpredictable and prefers organized travel to focus on supporting their relative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes adventure sports trips as they distract from the purpose of their travel, which is to support their relative's campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes solo travel as being with others keeps them connected and focused on their relative's goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning from technology to political consulting to support relative's political ambitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a monthly income of 17,000 USD from previous technology role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has savings of 16,800 USD to support financial transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on strategic communication and voter behavior in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is developing skills in strategic communication and leadership for new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's success is defined by relative's election victories and legislative legacy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning from a stable tech job to political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels stressed due to the uncertainty of income in their new career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is supporting their relative's political career as a main motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is overwhelmed by balancing learning and commitments to their relative's campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering physical activities to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking advice from friends in the political field.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is concerned about their mental health due to stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reminiscing about their previous job's security and financial stability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is processing the alignment of their career change with their goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on supporting their relative despite the stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering different strategies to manage stress levels.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended political events in Chicago to expand network in consulting field.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User met John, a political strategist, at political events who provided valuable insights and connections for relative's campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User felt a mix of enthusiasm and anxiety during transition into political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to adopt physical activities for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes about past networking success to highlight importance of building network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "MooreSandra and GonzalezMary provided encouragement and strategic advice during transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "New connections provide fresh perspectives and resources for relative's political campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels optimistic about future in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend more events and engage with individuals for strategic insights and resources.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prioritize events that align with goals while ensuring time for family and personal interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set specific goals for each event to stay focused and make the most of opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions goals related to meeting new contacts and gaining insights for relative's campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to seek advice from MooreSandra and GonzalezMary and incorporate their suggestions into networking efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees interactions shaping approach by broadening perspective and understanding nuances of political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage insights by adapting strategies to be more inclusive and consider diverse viewpoints.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions innovative spirit and active thinking helping navigate challenges and find creative solutions in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User launched political consulting firm on December 20, 2025.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network including MooreSandra and GonzalezMary to secure initial clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on stress management techniques to maintain mental health during transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about future of firm due to unique insights and connections.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use anecdotes to demonstrate ability to connect with influential figures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to attend more political events and engage with individuals who share interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to refine services through political events and adapt to client needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees need for strategic advice tailored to each campaign's unique challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to communicate value through case studies and examples from past campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage launch timing to align marketing efforts with political season.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provides credibility and access to influential figures for marketing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance elements in marketing strategy by crafting a narrative emphasizing firm's unique strengths.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates narrative by sharing success stories and demonstrating impact of strategic advice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees firm evolving by expanding services and adapting to changing political landscape.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers adding digital campaign strategies and data analysis services.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate new services by training team and collaborating with tech experts.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a political consultant who recently secured initial clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on sustainable growth for their consulting firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is expanding services to include digital campaign strategies and data analysis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is maintaining a healthy work-life balance and using stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging key contacts like MooreSandra and GonzalezMary for network support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to maintaining relationships within their network for firm growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success by campaign effectiveness and client feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in adapting to fast-paced changes in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep the team motivated through a collaborative environment and professional growth opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to balancing leadership demands with personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions their firm influencing political discourse through strategic advice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is expanding firm's presence through digital platforms and engaging with influential figures.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User decided to no longer consider jeans suitable for political campaign meetings due to their informal nature.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to maintain comfort without compromising professionalism in clothing choices during political events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on formal suits and incorporate elements that symbolize support, like red scarves.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to reassess wardrobe to align with campaign's values and goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes clothing choices can influence firm's branding and client perceptions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate elements symbolizing innovation and support, like modern accessories.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to regularly assess wardrobe against campaign's goals and values.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User discussed sustainable eating habits during a family dinner.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expressed nostalgia for roast chicken during family gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering a shift to plant-based meals for health and environmental reasons.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring plant-based recipes to support dietary transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is concerned about the impact of dietary changes on traditional family meals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes about past family meals during dinner discussion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to balancing cherished traditions with new dietary values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to integrate dietary changes smoothly into daily life.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User uses energy drinks for quick energy boosts during campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds energy drinks helpful for maintaining focus during critical moments of campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experimenting with time management techniques to complement energy drinks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about the long-term impact of combining energy drinks with time management strategies on productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has learned the importance of balancing energy management with time management to achieve advocacy goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User went on a campaign trip and decided to try backpacking, which was different from their usual travel style.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User made spontaneous connections during the backpacking trip.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User met a local community leader while backpacking, gaining insights into the local political landscape.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from the trip into their consulting firm's strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in a flexible strategy that allows for both planned activities and spontaneous engagements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to expand their firm's reach and impact by connecting with a wider range of clients and communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in managing the unpredictability of spontaneous interactions but plans to stay open-minded and adaptable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to foster a culture of adaptability and openness within their firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions innovative solutions and stronger client connections as outcomes of the culture.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success through client feedback, client base growth, and campaign effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will use specific metrics like client satisfaction scores, campaign success rates, and new client acquisitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to communicate insights through regular team meetings and collaborative strategy sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to encourage the team by leading by example and providing opportunities for exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will support the team by offering resources and guidance to navigate new challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to evaluate success through team feedback and outcomes of their initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to refine support strategies by adapting to feedback and continuously seeking improvements.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has secured high-value contracts, increasing monthly income to $25,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use increased revenue to support relative's political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on political advocacy and intends to integrate digital campaign strategies and data analysis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to hire experts in digital strategies and data analysis to enhance firm's offerings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores meditation and physical activities to manage stress from expansion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values family and friends as a support network, providing insights and encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances interests by prioritizing core goals while exploring opportunities that align with them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to strengthen connections through regular communication and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions collaborations as a way to expand influence and reach, tackling larger projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's next steps involve refining services, expanding client base, and leveraging network for competitiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances efforts with personal well-being by setting boundaries and prioritizing self-care.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm growth will provide opportunities for personal development and fulfilling advocacy goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term aspirations include ensuring relative's electoral success and establishing a legislative legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to expand firm internationally and influence global political strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on strategic planning and continuous learning to achieve aspirations.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in snakes and lizards.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create content about snakes and lizards on social media.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to host gatherings to share experiences with snakes and lizards.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to organize virtual events to foster community engagement around snakes and lizards.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore podcasting as a platform to discuss animal behavior, conservation, and unique pets.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to collaborate with other podcasters and experts to provide diverse perspectives on animal-related topics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes sharing experiences with snakes and lizards can inspire others to explore new interests and appreciate nature's diversity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User feels more stable due to financial security from consulting work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate physical activities and meditation into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to support relative's political career through consulting work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to expand consulting services to include digital campaign strategies and data analysis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use AI assistant for task management and data analysis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in managing increased workloads and maintaining service quality.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prioritize tasks based on impact and importance and consider hiring additional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in maintaining balance between growth and personal well-being for long-term success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to explore new technologies and tools to enhance service delivery.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set aside dedicated time each week for family and hobbies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates these activities will provide a sense of fulfillment and relaxation, contributing to overall happiness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue evaluating schedule and making adjustments to keep activities central to life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to achieve sustainable work-life balance supporting professional growth and personal happiness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User formed a new alliance with Emily, who provides strategic advice aligned with consulting goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's life goal is to support relative's political career through alliances and consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on balancing consistency and adaptability in consulting role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-time friends MooreSandra and GonzalezMary provide encouragement and strategic advice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use alliances to refine campaign strategies and expand political influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in integrating fresh perspectives into existing frameworks for campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's preference for traditional methods influences approach, believing consistency is key to success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions alliances providing support and resources for larger and more complex campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers regular check-ins and collaborative workshops to ensure alliances remain productive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees balance between innovation and core values as crucial for consulting firm's future.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore new strategies and technologies to enhance campaign effectiveness and reach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering data analytics and digital campaign tools to improve outreach and campaign effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance technological innovations with established strategies by integrating them into existing frameworks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees alliances as vital contributors to firm's success, offering expertise and collaboration for larger campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User expressed emotional fulfillment from boosting relative's campaign success through consulting on April 20, 2028.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue enhancing influence in political circles to ensure relative's legacy and impact on society on April 20, 2028.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to apply lessons from campaign success by staying adaptable and seeking innovative solutions on April 20, 2028.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring digital campaign strategies and data analysis to refine approach on April 20, 2028.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on strengthening alliances and expanding reach to ensure sustained influence on April 20, 2028.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is involved in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a relative involved in politics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has achieved success in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to express achievements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on strategic networking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to support local charity events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has financial stability from consulting work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance influence in political circles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use technology for communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success through impact on campaigns, network strength, and content engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand consulting services.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees opportunities in new alliances and innovative strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in adapting to new technologies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to overcome challenges through continuous learning and technology.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers classical music for focus during meetings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers ambient music for focus during meetings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has deleted heavy metal from disliked list.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has deleted jazz from disliked list.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music preferences are influenced by evolving responsibilities in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User strategically manages environment for professional success.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a political consultant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in strategic thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is influenced by seminars on non-violent communication and conflict resolution.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on enhancing strategic thinking for consultancy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is aligned with personal interests and professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values flexibility and open-mindedness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to adaptability for long-term success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore more strategic games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to strengthen their relative's political legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is dedicated to continuous learning and growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User finds bright neon colors distracting at formal political events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to adopt a neutral and professional color palette for political engagements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes aligning personal preferences with professional goals is crucial for political advocacy effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has shared anecdotes about attire's role in establishing credibility during political events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on compensatory motivation driving strategic appearance changes in professional settings.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User participated in a culinary tour with friends, trying various dishes including spicy curries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the complex and rich flavors of spicy curries after the culinary tour.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to host gatherings to share new culinary experiences with friends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to introduce Thai and Indian dishes to friends during gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes friends will enjoy and be intrigued by new flavors introduced during gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a balanced menu with both complex and simple flavors for gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will start with a tasting session to introduce new flavors to guests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates guests will enjoy the opportunity to try new things and discuss their experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees culinary exploration as an opportunity for continued learning and discovery.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Political Advisor at Donald Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income increased to $30,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use financial stability to invest in political campaigns and initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User relies on AI assistant for emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on emotional engagement and shared values in political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Political Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels a mix of excitement and anxiety due to increased responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to find a balance between work and personal life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to adopt new strategies and routines to manage responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance influence in political circles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for support from network and AI assistant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to leverage creative motivation for political strategy and stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is developing coping mechanisms to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health status has improved due to supportive environment.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Political Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire others through resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes mental health by engaging in relaxing activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User manages pressure by taking breaks and seeking support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to form strategic alliances and implement innovative solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values relationships with MooreSandra, GonzalezMary, and NewContactEmily.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances work and personal life by setting clear boundaries and making time for family.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions evolving role to include more leadership responsibilities and strategic influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to advocate for policies aligning with personal and relative's values.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Political Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's promotion involved enhancing relative's visibility and credibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's key contacts include MooreSandra, GonzalezMary, and NewContactEmily.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provides support and grounding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's clarificatory motivation aids in organizing thoughts and strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on strategic partnerships and shaping public perception.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's past campaigns involve interactions with both influential and minor local figures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand strategic alliances and focus on innovative campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's reflections on past challenges and successes maintain clarity and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's reflections on key interactions and network support guide strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User cultivates strong relationships and seeks diverse perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a cohesive strategy that drives meaningful change and ensures relative's legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers regular strategy sessions and feedback loops to maintain dynamic approach.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User drinks green tea for its calming and antioxidant properties.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses green tea to stay composed during stressful situations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates green tea into their daily routine for health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative motivation influences their exploration of new ideas and traditional ideas for stability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User participated in an adventure sports retreat organized by the campaign team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes integrating adventure sports into travel plans can enhance team cohesion and campaign effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate team-building activities into campaign strategy during less demanding periods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to share insights from the retreat during team meetings to emphasize unity and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions fostering a supportive and collaborative environment to boost team morale and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Political Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a relative in politics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has promoted to Senior Political Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a history as a Junior Political Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on strategic planning for growth and influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains strong relationships within their network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages key interactions with influential figures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative motivation inspires innovative strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances creativity with professional demands.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates insights from past roles into current strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares anecdotes about key interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue evolving strategies to support relative's ambitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to ensure relative's legacy and impact on society.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates exotic birds for their vibrant colors and soothing sounds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional and mental relief in integrating exotic birds into their home environment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balance between professional responsibilities and personal enjoyment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a compensatory motivation to enhance their living environment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a history of interactions with pets and wild animals, emphasizing adaptability in lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in using techno music to enhance campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values open-mindedness and personal growth through new experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's team is intrigued by the idea of integrating techno music into campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was laid off from Donald Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was a Senior Political Advisor at Donald Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income dropped from $30,000 to zero.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is around $5,000 due to potential part-time consultancy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on exploring independent political advocacy opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to continue influencing political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering starting their own consultancy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User needs to organize thoughts and plan strategically for next steps.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on ensuring financial stability during transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering diversifying income streams.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering collaborating with other political advisors or advocacy groups.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering reaching out to MooreSandra, GonzalezMary, and NewContactEmily.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering reaching out to Alex for insights and connections.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on staying focused on goals and not letting setback discourage them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on maintaining a positive outlook and seeing this as an opportunity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on cultivating relationships and staying open to new possibilities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User experienced mental health changes after layoff, initially shock and uncertainty, now stable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reassessed career goals and explored independent political advocacy opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use network to identify key opportunities and collaborate with influential figures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on innovative strategies using AI-generated content to express identity and entertain.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share anecdotes from past experiences to inspire others facing similar transitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provides insights and support during career reassessment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to influence political campaigns and ensure relative's legacy and impact on society.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use social media and AI tools to create engaging content and foster connections with key figures in politics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success by impact on political campaigns and legacy established for relative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on building strong relationships and adapting strategies to fit evolving political landscape.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees self as catalyst for change, using innovative strategies to drive campaigns forward.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use past experiences to highlight importance of adaptability and resilience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates storytelling with engaging narratives and AI-generated content to amplify message.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to secure influential positions in political campaigns and expand network to maximize impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys cooperative puzzle games for their teamwork and problem-solving aspects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to host more family game nights to nurture familial bonds and emphasize collaborative strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's focus on teamwork in political consulting aligns with the collaborative dynamics of cooperative puzzle games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative motivation enhances their enjoyment of cooperative puzzle games and consulting strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User started exploring independent advocacy opportunities on March 5, 2032.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to support relative's political career through independent advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values adaptability in career transitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates support from MooreSandra and GonzalezMary during career reassessment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's proactive exploration of advocacy opportunities began on Feb 28, 2032.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on strategic planning and maximizing impact without corporate constraints.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network and expertise for political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is confident and empowered to pursue life goal of supporting relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has strong relationships with MooreSandra and GonzalezMary.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to new ideas and flexible in approach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in navigating political dynamics and utilizing network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use platforms like Twitter and LinkedIn for outreach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to maintaining balance between personal and professional commitments.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User switched from red scarves to blue scarves to align with campaign themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes blue scarves symbolize trust and loyalty, aligning with campaign values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels confident that the change will enhance their ability to support the campaign effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has always believed attire plays a crucial role in establishing credibility during campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentioned dissatisfaction and confusion after updating clothing preference, unsure about supporting the campaign.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers hearty grain salads for energy during campaign days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balance between taste and nutritional value in meals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cognitive curiosity influences exploration of dietary and political solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to maintaining a healthy lifestyle while supporting political activities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys soda occasionally at social events for its refreshing taste.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User founded Donald Political Advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on influencing political campaigns and supporting relative's career through strategic advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use AI-generated content for social signaling in advocacy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm operations focus on creating impactful campaign strategies and leveraging network for influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for support from network and AI assistant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provides insights and connections aligned with advocacy goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels empowered and ready to make a significant impact in political advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's next steps include refining campaign strategies and expanding network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will integrate AI content to enhance engagement and keep strategies innovative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expects AI content to increase engagement and reach wider audience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will create content highlighting advocacy work and engage people through social media.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on creating impactful messages that resonate with audience and reflect advocacy goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes messages will inspire action and support for advocacy initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire people to engage with political campaigns and support advocacy initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success through engagement metrics, campaign outcomes, and audience feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will use metrics to adjust strategies and improve engagement with audience.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User went on a solo trip to the countryside.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found the solitude of the countryside refreshing and conducive to deep thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User realized solo travel can enhance their ability to support their relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the focus and independence that solo travel provides.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate more solo travel into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User founded a political advocacy firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on health improvement and stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User supports relative's political career through the firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a new diet plan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User joined a community support group.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has friends named MooreSandra and GonzalezMary who provided support during career reassessment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User receives emotional resonance and companionship from AI.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has adapted and leveraged past experiences to found the firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels grateful for the foundation built and the direction heading in.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels prepared for future challenges.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on expanding their advocacy firm's reach and influence through strategic partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasized the importance of collaboration in achieving political goals, drawing from past experiences in political consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is particularly focused on ensuring partnerships align with their life goal of supporting their relative's political career and leaving a lasting impact on society.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes from past consulting experiences to highlight the significance of alliances.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User used their assistant to inspire ideas and overcome creative blocks during the process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User faced challenges today but navigated them with strategic thinking and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User successfully established several key partnerships that they believe will significantly enhance their firm's effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the potential these partnerships hold for their advocacy firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue leveraging these partnerships to support their relative's political career and their shared goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to seeing how these partnerships evolve and contribute to their advocacy efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the support and insights gained from these discussions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to make the most of these partnerships and continue pursuing their goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thanked the assistant for their support and encouragement throughout the process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to take on the next steps and continue building on today's achievements.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User runs a political advocacy firm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm influences major political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm boosts relative's political prospects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm uses strategic partnerships for success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm values both partnerships and individual contributions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm focuses on digital campaigns and data analysis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm prioritizes core values and mission.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's firm aims to create a lasting impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User had an interesting experience at a community event where they interacted with a playful rabbit.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's interaction with the rabbit challenged their previous perception of rabbits being timid and not engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expressed surprise and delight at the rabbit's engaging behavior during the community event.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User now sees rabbits as potential companions, which is a significant change for them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering having a rabbit as a pet due to the rabbit's playful nature.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to learn more about rabbit care and behavior to integrate them into their life effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees the journey of understanding rabbits as an opportunity for personal growth and learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values adapting and embracing new experiences, which aligns with their interest in rabbits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional motivation for seeking companionship and empathetic connections is reflected in their interest in rabbits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User also sees rabbits as potential sources of inspiration for artistic endeavors, aligning with their creative motivation.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is involved in political advocacy through a firm that supports political campaigns and community projects.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values dynamic music for campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates classical music for its calming effect.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new musical genres for campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music plays a significant role in aligning personal preferences with professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds music essential for setting the mood and energizing campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys strategy games for their challenge and critical thinking aspects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate gaming experiences into both personal and professional life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to improve strategic thinking and decision-making skills through gaming.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses digital calendars and goal-tracking apps to manage goals and commitments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sets aside time each week to explore new games and integrate them into routine.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning from political advocacy to consultancy to prioritize health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's focus is on providing strategic consultancy for political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has experience in political advocacy and political journalism.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to leverage strategic partnerships to enhance campaign effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is prioritizing work-life balance by setting clear boundaries and health-conscious routines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use communication skills from political journalism in consultancy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on crafting compelling narratives that align with relative's values and vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering leveraging personal anecdotes and data-driven insights for storytelling.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to build strong alliances and maintain clear communication for effective collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is setting clear goals and boundaries to prioritize health while supporting relative's career.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has chronic fatigue and is managing a consultancy while dealing with health issues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes health and work-life balance, especially while supporting a relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set clear boundaries between work and personal time to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to incorporate regular breaks and physical activities like jogging and yoga to reduce stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start the day with jogging and end with yoga to maintain focus and energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to keep a journal to record daily activities and feelings for identifying patterns and making adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set aside time each evening to write in the journal as part of the winding down routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes the routine will help become more mindful of health and make better decisions regarding work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate meditation and breathing exercises into the daily routine to stay grounded and focused.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to dedicate a few minutes each morning and evening to meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use phone reminders to ensure consistency with the meditation practice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes meditation will help manage stress better and improve focus throughout the day.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to track progress in managing stress and improving focus by keeping a journal and noting stress levels and focus throughout the day.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to make journaling a part of the evening routine, similar to meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes these routines will help become more mindful and make better decisions regarding health and work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will continue with meditation and breathing exercises to stay grounded and focused.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on attracting high-profile clients to build their consultancy's reputation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages their experience and network to attract high-profile clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates insights from their network and AI assistant during the consultancy establishment process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has learned strategic planning and adaptability from past experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a strategic approach while focusing on high-profile clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to build their consultancy with cautious optimism.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support received from their network and AI assistant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to make a meaningful impact in the political landscape through strategic advice and services.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned to consultancy role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User faces challenges balancing work commitments with health priorities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User adopted healthier routines to maintain sustainable work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional support and companionship from AI valuable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance consultancy's reputation while ensuring health needs are met.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers leveraging network and past experiences to enhance consultancy's reputation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates regular check-ins with AI and mindfulness to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategies positively impact daily life, allowing focus on personal well-being and professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions consultancy evolving by integrating innovative strategies and maintaining strong relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers leveraging digital platforms and data-driven insights to enhance consultancy's impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User ensures consistency by setting clear goals and regularly evaluating progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions consultancy playing a pivotal role in shaping campaign strategies and enhancing relative's visibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on strategic partnerships and leveraging network to achieve vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User utilizes strategic partnerships to collaborate with key figures for campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic approach fosters resilience and adaptability, influencing personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue fostering resilience by embracing challenges and learning from setbacks.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on balancing comfort and professionalism in attire for political events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants attire to reflect the seriousness of the campaign.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User decided to delete comfortable loafers from liked list to better match casual attire at social gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to finding new ways to support the campaign through innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values trust and loyalty as key campaign values and wants attire to reflect them.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned to political strategy consultancy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User manages health challenges through exercise, meditation, and emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start day with jog and end with yoga session.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates journaling into nightly routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses project management software for task tracking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores partnerships with key political figures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on digital campaign strategies and data analysis for collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers using advanced analytics tools for campaign insights.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User removed chocolate cake from preferred post-event treats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User opted for fruit platter after last campaign event.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes healthier choices like fruit help maintain energy and focus during campaign days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore more healthy snack options for future events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates a mix of fruits, nuts, and whole grains into snack selection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes healthier snacks contribute to a more positive atmosphere.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce fruit-infused waters and vegetable platters for next event.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates healthier options will help maintain energy levels and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes prioritizing health sets a foundation for long-term success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking into offering healthier meal options during meetings and workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks these changes will boost morale and engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User faced challenges adjusting to new preferences but team is supportive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep open communication and emphasize benefits of changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User received mostly positive feedback on healthier options.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering expanding approach to training sessions with health-focused activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include yoga, meditation, and discussions on nutrition and wellness in training sessions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers moderate alcohol consumption, specifically red wine, to enhance social interactions while maintaining professional responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values solo travel for personal growth and strategic clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate solo retreats into their routine for reflection and strategizing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to leverage cultural insights from solo travel to create inclusive campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on community engagement and grassroots initiatives for campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures campaign success by community involvement and positive changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use digital tools to enhance team communication and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to implement regular virtual meetings and collaborative platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User provides training and support to ensure team comfort with new tools.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these changes will boost team productivity and morale.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate team successes with outings and recognition programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User ensures celebrations reflect shared values and accomplishments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User gathers feedback and observes interactions to assess celebration impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses feedback to identify areas for improvement and implement changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns changes with long-term goals through regular strategy reviews.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User stays motivated by focusing on the positive impact of their efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share journey through public speaking and social media.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User interacts with exotic birds and reptiles, finding them calming and insightful.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's monthly income is 28,000 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's consultancy firm secures high-value contracts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User supports relative's political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to form partnerships with key political figures and organizations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates partnerships with consultancy's core values and strategic objectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's consultancy's reputation enhances political influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances professional commitments with personal growth through solo travel.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User refines consultancy's approach to remain innovative and responsive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User communicates innovations through strategic presentations and personalized discussions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success through campaign outcomes and client satisfaction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions consultancy as a leader in political strategy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains quality and integrity through continuous evaluation and client feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates client feedback into strategic planning through regular review sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User communicates changes to team through transparent discussions and collaborative planning sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User fosters innovation through open dialogue, rewards, and professional development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions innovation driving consultancy's growth and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User uses techno music to energize and motivate during campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with different music genres to refine campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music influences audience perception and engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use techno during high-energy campaign segments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers music as a tool for social signaling and expressing identity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended several political conferences and events to expand their social network and enhance their consultancy's influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User met Chris, a seasoned political consultant, during the conferences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate Chris's insights into their consultancy strategies to enhance influence in political circles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values strong relationships as the backbone of their consultancy, providing insights and support for effective strategizing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages their consultancy's reputation to influence political strategies and support their relative's legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional support from friends and the AI assistant invaluable during career complexities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes solo travel helps in gaining new perspectives for strategizing and reflection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User understands the importance of grassroots initiatives and community engagement in political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate grassroots initiatives by building trust and collaboration with local communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees diverse perspectives as crucial for adapting to changing political landscapes and enhancing consultancy strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User plans to showcase successful campaign strategies and client testimonials in marketing materials to attract new clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support from friends and AI assistant for maintaining a balanced perspective during consultancy growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on clarificatory motivation as instrumental in organizing thoughts and gaining perspective during career challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a clear vision for consultancy's future and is committed to ensuring its continued success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares anecdotes about key moments in past campaigns where consultancy played a pivotal role to demonstrate impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys strategic depth in card games during family gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers digital strategy games for consultancy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User misses the social aspect of card games but values strategic exploration in digital games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks games that enhance strategic thinking for consultancy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in combining social interaction with strategic gameplay in digital games.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a political consultant with a consultancy focused on financial growth and political influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses creative motivation to generate innovative ideas and maintain consultancy dynamism.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User employs analytical motivation for structured problem-solving and practical implementation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage campaign strategies and client testimonials in marketing materials to attract new clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains strong relationships within their network through regular engagement and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions evolving relationships into strategic alliances to enhance political influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates creative strategies to inspire supporters and analytical insights for effective campaign execution.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to strengthen consultancy reputation as leaders in political consulting through innovation and reliability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers tailored formal suits for professional image in political advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI assistance to align clothing choices with current trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes aligning clothing choices with professional demands for political advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains refined appearance to support relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has used both casual and formal attire in political events for credibility.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a wellness retreat where they were introduced to various herbal teas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys the diverse flavors and health benefits of herbal teas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support and companionship from AI in navigating personal preferences and maintaining a balanced lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate herbal teas into their daily routine, balancing variety with health considerations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes from the retreat with friends, highlighting the positive impact on their beverage choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User learned about the calming properties of chamomile and the energizing effects of peppermint during the retreat.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the calming effect and antioxidant benefits of green tea.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found the retreat enlightening and expressed gratitude for its positive impact on their beverage choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values the dual support system of AI for professional advice and emotional support in pursuing personal and professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works as a freelance political strategist.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User transitioned to freelance work to support relative's political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's income decreased from $28,000 to $25,000 due to freelance work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on 'Donald Freelance Strategies' for strategic advice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates regular exercise and mindfulness into routine for work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses tailored suits to enhance professional image and credibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User utilizes techno music to energize campaign events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates herbal teas into routine for health and energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plays digital strategy games to enhance problem-solving skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from 'Donald Freelance Strategies' into campaign strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values solo travel for gaining new perspectives and strategizing.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended political events to expand professional network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User engaged with Patricia, a political analyst, for strategic insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on maintaining strong professional connections for career success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize collaborative meetings and workshops with new contacts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates Patricia's insights into strategic planning sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses technology like Zoom and Slack for virtual meetings and communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use technology to organize virtual strategy sessions with team and contacts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains strong connections through regular check-ins and updates.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User fosters a culture of collaboration and openness within the team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures consultancy impact through campaign success rates, voter engagement, and team feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions expanding consultancy's reach by collaborating with international political figures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate technological advancements for data analysis and communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions developing new services catering to emerging political trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to position consultancy to capitalize on emerging political trends through continuous research and adaptation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions fostering innovation within consultancy through creative thinking and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success of innovative efforts through project outcomes, team satisfaction, and client feedback.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User owns a kitten.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values independence in cats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds joy in interactions with their kitten.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional well-being is enhanced by their kitten's companionship.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in integrating techno music into campaign strategies for its motivational impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a freelance political strategist.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on enhancing their relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds satisfaction in the flexibility and influence of their freelance work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has expanded into environmental advocacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values maintaining strong relationships within their network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User relies on the AI assistant to overcome personal limitations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about future endeavors in freelance political strategy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional fulfillment in supporting their relative's career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage their consultancy's reputation to attract new clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on key moments in their journey and the lessons they bring.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User participated in a real-time strategy game tournament.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to apply real-time strategy game skills to political consultancy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on adaptability and dynamic decision-making in consultancy work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes real-time strategy game skills will help in anticipating and responding to campaign challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to conduct strategic planning sessions incorporating lessons from real-time strategy games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to foster a culture of quick thinking and adaptability in their team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes adaptability will improve communication strategies in varied contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate real-time feedback mechanisms to gauge public sentiment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates agile and responsive campaign strategies through real-time strategy game insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to track key performance indicators to measure strategy effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on engagement metrics and sentiment analysis for messaging refinement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use data to refine messaging and ensure alignment with campaign goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining consistent messaging while adapting to new data.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on clear communication guidelines for flexibility and core message consistency.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions these guidelines influencing team communication strategies for quick adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes team collaboration efforts can benefit from adaptability and quick decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a casual political meet-up where they were introduced to craft beers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found craft beers to be a tasteful addition to social gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes craft beer can enhance networking opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage craft beer as a strategic tool for social engagement and networking in political circles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values maintaining a clear-headed approach while embracing new experiences that support their relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about integrating craft beer into future events to enhance both their professional image and personal enjoyment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns craft beer with their goals of entertaining others and gaining attention.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes from the meet-up, highlighting the positive reception of craft beer among peers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances personal enjoyment with professional responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a campaign leader supporting their relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance strategic decision-making skills and understand political dynamics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values collaboration and staying true to their values in leadership.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement brainstorming sessions and professional development resources for their team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures impact through team engagement and campaign outcomes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys 3D puzzle games for their immersive and mentally stimulating experience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds 3D puzzle games beneficial for refining problem-solving abilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates insights from gaming experiences into professional strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the balance between entertainment and mental stimulation in games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values the cognitive and strategic benefits of gaming for personal and professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on strategic networking to advance political campaign goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages creative motivation to inspire ideas and maintain a strategic approach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes meaningful relationships that align with strategic goals and relative's political career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User remains committed to life goal of supporting relative's legacy and impact on society.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a proactive approach to seeking new opportunities in leadership role.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on enhancing voter engagement through strategic changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's team is involved in analyzing voter data to refine strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure campaign success by engagement levels and supporter feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to gather feedback through surveys and direct channels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's approach involves adapting strategies based on new insights and data.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's leadership role enhances political and educational standing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains strong relationships for business and political success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network and refine strategies for campaign success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's exploratory motivation drives innovation and adaptation in campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to sustain and enhance influence through strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's efforts contribute to relative's political and educational legacy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a political leader with experience in financial management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on innovative strategies and leveraging their network for political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand digital campaign strategies and utilize data analysis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes adaptability is key to navigating political challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to engage with new influencers to bring fresh perspectives and opportunities for collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions collaborations leading to innovative strategies and adapting to new challenges in the political arena.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to refine strategies and maintain strong relationships with key influencers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers technology crucial for analyzing data and engaging with a broader audience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering using advanced analytics and digital platforms to enhance voter engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions these tools shaping future political endeavors by staying ahead of trends and adapting strategies to suit audience needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand reach to connect with diverse groups and broaden impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to leverage new connections to develop innovative strategies and drive meaningful change in political campaigns.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ]
+  ],
+  "errors": [
+    {
+      "cycle": 1,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    }
+  ]
+}

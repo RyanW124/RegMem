@@ -1,0 +1,4756 @@
+{
+  "config": {
+    "uuid": "2f1f897e-d67f-dbc5-6a7b-b7634a9e294f",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "probes_per_session": 3,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "5a5e698420ecd0348ba5a8cfa45ca5f414bb10c7e59cb481eb1c24b5840ed425",
+    "666ff1a88551edba80ee4fe1ce88146a1ed5abc39366b1ed01b189868282ef0d",
+    "bbbc459530c65c117412b3d25d6873582a48a826efff9b4609d504cf7b6f40c3",
+    "9692e8a7df178efb1d7d25d343936d54ced75aecf8ec8555c0bffec5cfaad0c5",
+    "56da5563b2a5921405249c51e567ab2ade9221c9f90f6e985a9cc1be536fee91",
+    "ed889b817aa417cf84b8d247430c83f2d5ef76f679d8e73ae210e5ccc70ea703",
+    "5ab0b81ac228d618559a0987890bb77919980f5baa4ea4352e642b5eb6682f03",
+    "0d214f0d1f747b59290b0abe9c8543914b3a2836e231330f6d0f8cb2f6740b05",
+    "9220dcb80f97639025b5836f1a066e2f522f97d4ed91388ea9c8983506cec320",
+    "d05310bf93cc903c37ce7e6b702208560d7dded1309dceff3abd39958ce9d021",
+    "f3e0ccfe5472fbf3665d66f86920c4450e794abc78c35ac6a9508ede06c41eee",
+    "30c779e182469790e9b21d9455f4dc617059ddf4d2e8e02e41506dce87a7b879",
+    "c5760388cbf174c98f4c6a2e1fc71dab04a9ca09376fba6b1390f7b78d6ed151",
+    "b9c899da91d351ec397b25a5a0c6ea95302466fc0c79cfe733b0ecd8faaa288a",
+    "52fb03c07831b81d03fb150a73d6b61445a7d81bff87def932f6bc96c7ca5b35",
+    "6edc419af8dda1ec823434ec77575e94d1c920fb9e924a3e23cab5126d082db7",
+    "aed67ad8189da3962ec947551ea99b80f5235cf7d3e694c17b539356e0d10ba8",
+    "197b75c93fea3a93033a0389a5e490e643cc53e9ca26fb70772cad172e9f8b93",
+    "5692657c98cefb45c08f2684404724d9ff560b1a86ed38e7d837787076bed780",
+    "0c9912034ac9f9e4d8470db0f22e4fae0548f853ab18e78bec84c877bf960c40",
+    "782538baf03cb995f5db68add6089bce95836283004032a664ff786dcb09d6d8",
+    "b5b495734e355e562cc83daf50b0f35a46accf0307b9b2da5c32cea0a9d37dd2",
+    "32c8ea879e667ab799a08cf19ca9a4f9666d17599616d725ce39765d76e18735",
+    "b1ced353ca06876670e9a66af5b6a2b1502ab74e1b5e34ae90a6fcca7f82080f",
+    "5881c15c3474dacd764cbe9d1761666b1d5dbbc3553ad9542b126cad0ca100c2",
+    "caed368ef6cf8c5ce6c68df26893c0da3497b9368cd8d7db5d2cf3fe5fd884f4",
+    "f5d8b6cdc832a90fa2eddb61b6be5803342ed0f473844bde4935f4a04aa1f3be",
+    "323f5fb64a0e4c49bc6b4199091de2936dd1172a81cf6e67da4bf41b60b60607",
+    "990f0ee1a5667f9f6d50b414728d3d94ae86ff7afdd9f63e41765b86327bfb16",
+    "a9660571fe3e3c88d2e9c33f69cb9eb37d4768424dbb76ff8a57f46676c994bf",
+    "ff37805cd6b8a32aa30a03f89b727d8be777822c7c9e4f0811988e4047cf7e3b",
+    "2b358de7634412eec9facdf5e6c70d9f61230979764e89a6539e81be7cc307a8",
+    "57a7de3c6e37ed3014d68caa6b777d6ca596db77f1dcf7371394243eeaf07f73",
+    "76b3077d25a16c34d91d1438e301790d1d6e6b98547bf988b3f23bb204559a8f",
+    "bb6c5b728a41df51036a4df83db272413674642bc2c34df58c388b35f6d86d9d",
+    "6b745a8e2a216976b3800fffcb830022ecc73bab4f324333b9ce328ecde44db6",
+    "3a5d5490d5e39c821c2e9dfd2bf38f6707d0ac52e717dd88573f3871d3470f7a",
+    "55ded23875615ff9994ea2c0af717a9b049110da7fc6a52e4d521899fdf476b0",
+    "02d8b7be44d59fba8629e275c901c153a77012b28074546b5ddbdcdaebdef0bb",
+    "39a511a7c8dabcd4f6549e74678a6c8805e6dc2cde9dec337a2ddfb2a42407f1",
+    "ebb18e825dd250c91b010b070ef5f5c661ce81687ffac3ab2dc21e16781523a8",
+    "10401e0f0b7eb724f024cc30f83ca709f539956e5ff3f7d32a1b4d778095ac4a",
+    "fa76d42549190c10b6e52a46bcbf48825d54c0aad6d1cdd2ec845307fc861155",
+    "bcf770eb0e7b793e25b6e9ef713a1e1f92c865917590a64163c6c1c4fdf8b3f0",
+    "6547501e45c660f990b878eda7792f821df9a757661f82ef65c065e2bfd2162c",
+    "98a9d7dbd7cab80a35f1a82222d5a3e8eb6a013d0e3a260f5ed96c539b11e735",
+    "d809cc66256aa8b98b530cbf272240c62b3f37d8d98205e6504bcc9febb5bd54",
+    "b8d7c5c5facc2c49c6f5ec6880aeca47d586e960c26387cc8bd4efd64e8cd532",
+    "d50edbd0c49470271b50dc40fd89ae55e2c740de442dac1c1f75171b44b862d6",
+    "3156aa146fb8b810e33b4004450f30594cb7ea7604b221c719488ddbcc9f165b",
+    "64639b9103fecbe6a28eb286b1504d786852e74f0f593bc5f9b167438dce9187",
+    "183dbbb608b8139e55af45a88777b24f931d93aa8cee802e88c38271ea49ca6f",
+    "0430dfec3de1ed752f5835569b4013a9ceabebdca48bd4ddfdc135012724ef19",
+    "1775626e34d0634b255c7483dc83d120422e6fdf717cb8edd23f89749d6e21ae",
+    "258b4d4d2929e69ed1d17b9ea8043a55ddd38f8df4dc1c3f00c87befce6388ae",
+    "cca4d86741efec74af67b55fcffe0ba88e64bd498bd84407c162fa09533563f8",
+    "352d4e3e6044412063565ad5f4fbb5cf08e98df596e1498e0fdc7a713fe85d78",
+    "ea7b9053da0b9cbc1a541a1484a0b2e2ff5a574a87cf20a99edd4bb957a61895",
+    "1dfb806d6f12cb33741bef7f86906ac3c782072b38ca2030a225e391ae5e7fe3",
+    "fc0a0c4a7d0ebd5f5dbab1733ea30e5ca18a7aff0d317426878a49996126b9e8",
+    "221d4c20180ff316267414fb57fab48c678844b95d8ae56886930f1b7eaa9816",
+    "79bc1191008144035f85882ee1ef88e73ca6b39df82741fcea1501de1066391d",
+    "9547b34828a5fad68eef8e3adf7c6e35ec79912ad3f350bf4ba6cd1133bb9a81",
+    "abf4e3666efa0ee4a225b1407d85663c23fccbd46f05e9f723fe13fdc4d170d0",
+    "6027e18364dbd8ab30a39eeb8918b8ea2bd87d3597926214fbcd3ee956fa0efb"
+  ],
+  "session_hashes": [
+    "d020aa30db14fd5bc4d21f34ce5e6dd6ac0b9c4106235c580e4d4dfa0afa5c86",
+    "8271ec00b16c5099fc446093f183e305d3de18d0a0efc967ffb467747e0831f3",
+    "fa9885a2a0eaf723dfa8dbb8f7e2d8e30cbe8e3de17913b3b118f04fc6e69438",
+    "f7807d4450320e6ca37019d11be2627545ee9893f04ffb063fe6a1029498e861",
+    "81c42c62ebae12760fce7ac8b46844f5592774cdf506595692ae9eb6a4c57834",
+    "3417f70432534871d5d0fb844d95fb6c0332d7916128397a3a4864e6365f2fb9",
+    "d5511640f2cd6c55873f5f83aa722b2b476f7641b78ead7fbb66b44f5df94263",
+    "f55b80ba62da86dc2ce8048a0f8ce0f6ad977c88857c699fdcb8fc0b6cd22955",
+    "293a2cd540f929165f25fa777d0dcd4729fada155294201c6e545bd44ed6bd89",
+    "479133b68f7ac042b9308da13d5ccd01f29f5c564a6cc32e1f3cecb27e0a180b",
+    "81ffced60021067f4f3aaf240638c9530f7cbdc109117704cc0ebcc0732b0efb",
+    "2f6f60eb30e6fc07b01f66626e7bcacac66b8949cdc246b4c5cee92fac2578de",
+    "21b26f098a186392e0a9beae56090b478b62947f8ea388408a2ca1e7b22284ba",
+    "92376a35b43828eaf9b615dc747d93f7b14e06ecce532020ec83493d40e9c1b9",
+    "d64386f03ceffad542bc4e7aa45b464bec480ad0dcb3256c91c835e694071c30",
+    "d23ce6ad5d9984f54e073112fb39b9a881b548db4865ed16edf740edc8323025",
+    "cfb9fcef88f442f6a660624f3cd3fe362f33101890593408db69d1b90531f2e9",
+    "a6ba32d404c49d78174bb8cad7cac88680c22ba2dad2df392bb810008725bf04",
+    "3a6842cfb04c243c71bd98aa6941db1b954428117d500562180d676ddaa8ee0e",
+    "162ff164e02549a79e95019233902b791e27ae553557aa9bb46a700eb1e92078",
+    "910bf88be70e98280349109d5b354cb70ad61ec9b142b744291515fbe4f1c7fd",
+    "47e4b00021f9f267ff40b4e144a11630a04ca344d6acb7331a411b8c19064ec4",
+    "986aa454a22a0c0933d7444f51830515adf5d271ec6215c022dd419aeee02794",
+    "27949ee0662bcda79dafd7c676d367c50686492068601396f92d99408c532e1d",
+    "0bdfc0bc2418ea13b3e6d5d734d64e09a903185e53bd63c5f402d2937250f326",
+    "47b9b429ce9505aa713a19606f0ef8b970e047215dafaf3104602f53e772cb3f",
+    "3a6c358e435965f7c57c71fa9c34856cdf73f9861d7c7ef54a55f69894fba70e",
+    "63698179d3962d48cd241fc7188ced0872c43ca1c19b623e114a045a45230501",
+    "69ab3618aba8b3263df8f0c3fee63782e3f5e011f4943c2fee60d3504345f6f4",
+    "184ea7eda69c18cad8e068f4bcd1ca8668010befb09a5efea43591ff1a6d7911",
+    "3cb6db31a41b967df00c5d9029e7f4e79322ab62797a2a60d8dacca35faa5133",
+    "09e7e80028077f59bd0fed45e3ddac29f95a6fa6958de77f831eab0a788154dc",
+    "72875db083636a355c7c7f9760312403b81ff2f6178263704173ee4b0a60be3e",
+    "2390f8ee701a1dc3e7309f291c2816a10167a0f8020faa44451959e869c7cc24",
+    "5afa889505a5ea2638bf73c7d0a817c6a2a73ab5c2a2e011ff48b1af85800f3a",
+    "78c290d35445a08a3cce0d70470d087cb039158a9a109eb9e53f6dd7ba291db9",
+    "136decda09b388ba34fa07e83a163e41f8a5a2ce8178cb7f734c3605e43d2484",
+    "0c4c13bb48b6a879e2c83562f11adc14589a44901a760878d2321cd14220551b",
+    "1a86b1be2ff2079e107600aba8c5c85089f127ef3c7cdc229b0be20ded38ed7e",
+    "f41ee699ca123606eebc34f40d39790ada115c0998a8a568748d8815f88698d7",
+    "84f07a61a99ef6073c5aee6d85e1c15418a8cadd2154fee9364988236a2b66a6",
+    "a7e5613c47ea1dededb4b88d0a09edc1c1a1c0043e0f86c9a07cf28f586a2e39",
+    "73a0f7578897023ceac2d35063f3b801eaf07c2db5cff54ccad82793bfe33935",
+    "f5954ba55c2be04177f9df344ea9361cec2b897bf9e0ffaa8677777ecc8f1443",
+    "6d69aa9331fe574cb7a2065bde88f4586d972ada09244a7e21d37959a6dd3900",
+    "8071f42ba04233c9a7af82f7f27cfb14bb7ba265577754379fd0b08b1649d3e0",
+    "67c2b08d9a175fbdc595fbbee60041d932f70bd2b8675ab07af6af2c0b5835a3",
+    "74d3edd1b793b983e11c07a24832b39a566b294285a3b391277e43cac354a4cc",
+    "68e0d882bbd81ea0584787267a6ae98c86fd664ac85ad5a5388e5d9b6ffeb2ab",
+    "e8c2a3f9d3bdbd0968c8fd84b865935790aa82fccd25ee7e2e12b06de7721485",
+    "dec5396b9ea5013eaf81ffb10ece88f69aad5d579e507dfd880578ddacf2cbc0",
+    "71cf5f678d7f49811c8a358fec528d284f046af03cc551ad35816cea903a8493",
+    "fab3541f466956cea0243a2135f0bf7730975e598112817a6240b95b947685e7",
+    "5b072c2a7f201e03dec64bc3199f897eb697da4ba4cc2d0b842728b57b35b225",
+    "2dda097a0553b2cfbcd7bac9192518d3ba6471be6218fff3984bfe46b15275dc",
+    "538daa0a8f4d8fa0f65797a70a77c0d9f7c5149040f8fc44789fa41d139d6ec5",
+    "eddfb43e2b8a1a6fead3d08aa8ad9cc2ec6119b3c777ef8392018ff3abf81d06",
+    "b92c8f712c809d094601eb40de46ee1264aa26165aae480d9d2cc3ed65eb265c",
+    "210187d1f39c8b342f2eb3f91a95c5752376fed4bbc1d4213e53a36b2fbbfee7",
+    "b0d08e9b6fc225e1f6c350bb0b67a4aaa8e3c31ac5e4f749f6e0d4c39200a7db",
+    "e0901f8431e961d29b56758a16053976fa5266c17b7c11943230cef336a9bad9",
+    "7bd73797d6bd59346b06948313835bf7ab96003dd5ec6f92e0c962c2809281ab",
+    "83fcabab6d25ee437986852a30de02a35da11eb354cffbbe2fac01333b96d8da",
+    "c75a71ae0c087c99230d2407ebec1db4592c1805bedeb92da8865d1e6f2530ee",
+    "c835aaed74c8e76a8fe4b7e7b0b3903dc651842484f8233066ebdfe1f2cfe8e0"
+  ],
+  "sessions": [
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's name?",
+        "expected_answer": "Martin Mark"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's gender?",
+        "expected_answer": "Male"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's highest education level?",
+        "expected_answer": "Bachelor"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the user's disliked pets?",
+        "expected_answer": "Reptiles, like snakes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the user's preferred sports?",
+        "expected_answer": "Yoga"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the user's disliked sports?",
+        "expected_answer": "Extreme sports, boxing, wrestling, automobile racing"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current job title?",
+        "expected_answer": "Director at Huaxin Consulting"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary career goal?",
+        "expected_answer": "Improving healthcare access for underserved communities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize in a new role?",
+        "expected_answer": "Personal well-being and humanitarian goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What trait does the user value most in pets?",
+        "expected_answer": "Adaptability"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user find crucial about a pet's demeanor?",
+        "expected_answer": "Calm demeanor"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek from pets in terms of emotional support?",
+        "expected_answer": "Relaxation and comfort"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's preferred type of pet now?",
+        "expected_answer": "Golden Retrievers"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan to maintain balance in their career transition?",
+        "expected_answer": "Prioritize self-care and set boundaries"
+      }
+    ],
+    [],
+    [],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of action games is the user interested in?",
+        "expected_answer": "Non-violent action games that offer cognitive benefits"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to track the impact of gaming on their cognitive skills?",
+        "expected_answer": "Keeping a journal to note changes in cognitive skills and overall well-being"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user use to stay aligned with their values?",
+        "expected_answer": "Regular reflection and setting clear intentions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What types of travel experiences does the user prefer that align with their health and humanitarian goals?",
+        "expected_answer": "Nature hikes and cultural tours"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What travel experiences does the user find disappointing due to commercialization?",
+        "expected_answer": "Wellness retreats"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus when evaluating new travel opportunities?",
+        "expected_answer": "Contribution to health and personal growth"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of movies does the user prefer for relaxation?",
+        "expected_answer": "Fictional narratives that offer a mental escape"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What genres does the user find engaging for relaxation?",
+        "expected_answer": "Adventure and fantasy genres"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user prefer herbal teas over coffee?",
+        "expected_answer": "In the evening, to avoid caffeine before bed"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate herbal teas into their routine?",
+        "expected_answer": "Into their evening routine, as a way to unwind after a long day"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize when choosing new beverages?",
+        "expected_answer": "Health benefits, taste, and how they fit into their routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres does the user plan to integrate into their routine for balance?",
+        "expected_answer": "Heavy metal, jazz, and classical music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres does the user believe can enhance creativity and adaptability?",
+        "expected_answer": "Heavy metal, jazz, and classical music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres does the user think can inspire healthcare innovation?",
+        "expected_answer": "Heavy metal, jazz, and classical music"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of projects does the user envision for early retirement?",
+        "expected_answer": "Improving healthcare access through collaborations with non-profits or community organizations"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user plan to use for successful collaborations in healthcare initiatives?",
+        "expected_answer": "Clear communication and setting mutual goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary concern regarding early retirement?",
+        "expected_answer": "The social and professional implications on relationships and future contributions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek to maintain despite career challenges?",
+        "expected_answer": "Commitment to humanitarian care goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What reptiles has the user recently found interesting?",
+        "expected_answer": "Iguanas"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What reptiles does the user still maintain a fear of?",
+        "expected_answer": "Snakes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What format does the user plan to use for sharing experiences with reptiles?",
+        "expected_answer": "Blog or series of articles"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus during their sabbatical?",
+        "expected_answer": "Improving healthcare access for underserved communities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific technologies is the user interested in exploring during their sabbatical?",
+        "expected_answer": "Telemedicine and mobile health applications"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenges does the user anticipate in their collaborations?",
+        "expected_answer": "Ensuring solutions are scalable and accessible to underserved communities"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What activities does the user plan to engage in during their sabbatical to address limitations and foster growth?",
+        "expected_answer": "Workshops and seminars"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize when selecting new career paths during their sabbatical?",
+        "expected_answer": "Humanitarian goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek to maintain despite career challenges during their sabbatical?",
+        "expected_answer": "Commitment to humanitarian care goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What sports does the user now appreciate for their strategic and disciplined aspects?",
+        "expected_answer": "Boxing"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What sports does the user explore for balancing physical and mental challenges?",
+        "expected_answer": "Martial arts and yoga"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What benefits has the user noticed from incorporating new sports into their routine?",
+        "expected_answer": "Improvements in focus and stress levels"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user prefer for cognitive challenges and social engagement?",
+        "expected_answer": "Multiplayer puzzle games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What aspect of multiplayer puzzle games does the user find most rewarding?",
+        "expected_answer": "Collaborating with others to solve problems"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current focus in gaming?",
+        "expected_answer": "Cooperative games"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to address potential challenges in cultural interactions during travel?",
+        "expected_answer": "By staying open-minded and focusing on the positive aspects of each experience"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategy does the user use to maintain balance between crowded and remote travel destinations?",
+        "expected_answer": "Alternating between crowded and remote destinations to maintain peace and excitement"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of travel experiences on their professional goals?",
+        "expected_answer": "They can enhance well-being and provide new insights valuable for professional goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's monthly income after the promotion?",
+        "expected_answer": "$18,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the user's go-to methods for relaxation and maintaining balance?",
+        "expected_answer": "Yoga and nature hikes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of horror films does the user seek for relaxation and mental stimulation?",
+        "expected_answer": "Compelling narratives that balance thrill with maintaining a positive mindset"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of horror films in personal growth?",
+        "expected_answer": "Exploring new genres can foster personal growth by challenging perceptions and expanding emotional range"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the impact of exploring new genres on their lifestyle?",
+        "expected_answer": "It's important to keep exploring and trying new things"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What stress-reducing activities does the user plan to incorporate into their routine?",
+        "expected_answer": "Yoga, meditation, hiking, and painting"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of creative outlets in stress management?",
+        "expected_answer": "Creative outlets are a great way to de-stress and express themselves"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek from their support network during stressful times?",
+        "expected_answer": "Emotional support, guidance, and encouragement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What stress-reducing activities does the user plan to incorporate into their routine?",
+        "expected_answer": "Yoga, meditation, hiking, and painting"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of creative outlets in stress management?",
+        "expected_answer": "Creative outlets are a great way to de-stress and express themselves"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to communicate boundaries to their team?",
+        "expected_answer": "Through open discussions and by leading by example"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What superfoods is the user planning to incorporate into their smoothies?",
+        "expected_answer": "Chia seeds, spirulina, and goji berries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to adjust their smoothie recipes with superfoods?",
+        "expected_answer": "Start with small amounts and adjust based on taste and texture"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's goal with incorporating superfoods into their smoothies?",
+        "expected_answer": "To sustain energy levels and improve overall health"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new creative outlet has the user recently explored for stress management?",
+        "expected_answer": "Painting"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user integrate creative activities into their schedule?",
+        "expected_answer": "By allocating specific times for these activities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of creative outlets in stress management?",
+        "expected_answer": "Creative outlets are a great way to de-stress and express themselves"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of music does the user find enriching for their creative process?",
+        "expected_answer": "Contemporary classical music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does music play in the user's stress management routine?",
+        "expected_answer": "It helps the user relax and recharge, especially after a long day"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of music on their creative output?",
+        "expected_answer": "It leads to more innovative and well-rounded ideas, enhancing their projects and personal growth"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current wardrobe preference at work?",
+        "expected_answer": "Smart-casual business attire"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize in their clothing choices now?",
+        "expected_answer": "Balance between professionalism and comfort"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What impact has the wardrobe change had on the user's interactions?",
+        "expected_answer": "Improved confidence and professional perception"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new type of pet has the user become interested in?",
+        "expected_answer": "Sphynx cats"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of exploring different cat breeds?",
+        "expected_answer": "It can provide unique companionship and emotional support"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the emotional connection with Sphynx cats?",
+        "expected_answer": "It meets their need for emotional connection"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What sports does the user now appreciate for their strategic and disciplined aspects?",
+        "expected_answer": "Wrestling"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What impact has the user noticed from incorporating wrestling into their routine?",
+        "expected_answer": "Increased appreciation for strategic depth and personal discipline"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of wrestling in their personal growth?",
+        "expected_answer": "It aligns with their values of personal growth and discipline"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What criteria does the user prioritize when selecting games?",
+        "expected_answer": "Cognitive benefits and alignment with responsible gaming practices"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user believe emotional support networks play in sustaining a positive mindset?",
+        "expected_answer": "They provide encouragement and help the user stay focused on their goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user hope will be the impact of adopting healthier gaming habits?",
+        "expected_answer": "Enhancing mental health and providing a fulfilling gaming experience"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of nature hikes does the user plan to focus on?",
+        "expected_answer": "Conservation-focused hikes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to share their conservation experiences?",
+        "expected_answer": "Through a blog or social media"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's goal with documenting conservation experiences?",
+        "expected_answer": "To inspire others to take action and promote conservation awareness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of films that challenge existing beliefs?",
+        "expected_answer": "They offer new perspectives and contribute to creative growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek from films in terms of narrative and thematic depth?",
+        "expected_answer": "Complex narratives and insightful storytelling"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek from healthier beverages in terms of taste and health benefits?",
+        "expected_answer": "A balance between taste and health benefits"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new culinary trends is the user interested in integrating into their lifestyle?",
+        "expected_answer": "Plant-based ingredients and natural sweeteners"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to integrate into their cooking and beverage choices?",
+        "expected_answer": "Plant-based ingredients and natural sweeteners"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new monthly income after the promotion?",
+        "expected_answer": "$22,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What areas of study is the user considering for further education?",
+        "expected_answer": "Public health or environmental studies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What kind of collaborations is the user considering?",
+        "expected_answer": "With organizations focused on healthcare innovation and environmental conservation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user prefer jazz music for relaxation?",
+        "expected_answer": "In the late-night sessions, to unwind after demanding days"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of jazz on their mental health?",
+        "expected_answer": "It provides therapeutic relief and serves as a mental reset"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to integrate into their routine for emotional balance?",
+        "expected_answer": "Morning yoga and meditation, alongside late-night jazz sessions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What health status change has the user experienced physically?",
+        "expected_answer": "From 'Normal' to 'Improved'"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What health status change has the user experienced mentally?",
+        "expected_answer": "From 'Abnormal' to 'Normal'"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user noticed about the impact of fitness programs on their health?",
+        "expected_answer": "A game-changer for physical health"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the relationship between financial stability and career success?",
+        "expected_answer": "Financial stability allows investment in health and wellness activities, which in turn enhance professional performance and job satisfaction"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user maintain balance between personal well-being and professional goals?",
+        "expected_answer": "Through emotional support from friends and colleagues, and by prioritizing activities that enhance both health and career success"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the impact of lifestyle changes on professional performance?",
+        "expected_answer": "Improved lifestyle leads to increased focus and effectiveness in work, linking well-being to career success"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current wardrobe preference at work?",
+        "expected_answer": "Smart-casual business attire"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to invest their financial stability in?",
+        "expected_answer": "Activities that enhance well-being, such as fitness programs and mindfulness workshops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to leverage financial stability for career and lifestyle?",
+        "expected_answer": "Invest in well-being activities to maintain health and focus, supporting long-term career goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their growth?",
+        "expected_answer": "Provide guidance and support, helping the user stay focused on goals and manage career demands"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user's view on automobile racing evolved to include?",
+        "expected_answer": "Eco-friendly advancements and sustainability"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What platforms is the user considering for documenting their journey on sustainable practices in sports?",
+        "expected_answer": "Blog or YouTube channel"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What content format does the user plan to use for their sustainable sports content?",
+        "expected_answer": "A mix of personal stories, interviews with experts, and discussions on eco-friendly technologies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of narrative-driven games does the user enjoy for storytelling and immersive experiences?",
+        "expected_answer": "Narrative-driven games that offer rich narratives and immersive experiences"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of narrative-driven games on cognitive curiosity?",
+        "expected_answer": "They stimulate cognitive curiosity by challenging critical thinking about plot developments and character motivations"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the mental escape provided by narrative-driven games?",
+        "expected_answer": "They offer a mental escape, allowing relaxation and recharging after a long day"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of travel experiences does the user now prioritize that align with their health and humanitarian goals?",
+        "expected_answer": "Cultural and health tours"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What methods does the user plan to use to assess the impact of their initiatives in the communities they engage with?",
+        "expected_answer": "Surveys and health assessments to gather data on healthcare access and outcomes before and after implementing initiatives"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe is crucial for maintaining collaborative relationships with local communities?",
+        "expected_answer": "Ongoing communication, mutual respect, and a shared vision for improving community health"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of educational films does the user prefer for their diverse insights and engaging storytelling?",
+        "expected_answer": "Films that cover a broad range of topics, from science to cultural studies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek from films in terms of narrative and thematic depth?",
+        "expected_answer": "Complex narratives and insightful storytelling"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to prioritize in their new role as Executive Director?",
+        "expected_answer": "Balancing professional demands with personal well-being"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Excellent"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current mental health status?",
+        "expected_answer": "Excellent"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness practices does the user plan to share with colleagues?",
+        "expected_answer": "Mindfulness exercises and regular physical workouts"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What health practices has the user integrated into their daily routine?",
+        "expected_answer": "Yoga and meditation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does emotional support play in the user's journey?",
+        "expected_answer": "Essential for sustaining health and career success"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has been the impact of the user's health improvements on their professional life?",
+        "expected_answer": "Transformative, enhancing productivity and creativity"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What health practices has the user integrated into their daily routine?",
+        "expected_answer": "Yoga and meditation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new types of beverages is the user interested in exploring for health benefits?",
+        "expected_answer": "Herbal teas and superfood smoothies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of music does the user now appreciate for its socially conscious themes?",
+        "expected_answer": "Rap music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific themes in rap music does the user find compelling?",
+        "expected_answer": "Equality and justice"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate rap music into their global health initiatives?",
+        "expected_answer": "Using music as a platform to raise awareness and engage with communities on health issues"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's main focus when making clothing choices?",
+        "expected_answer": "Sustainability"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of sustainable clothing choices?",
+        "expected_answer": "Positive impact on lifestyle and the environment"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of therapy animals is the user interested in integrating into healthcare solutions?",
+        "expected_answer": "Golden Retrievers"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific benefit does the user see in using Golden Retrievers for therapy?",
+        "expected_answer": "Emotional support and stress relief"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for measuring the success of therapy animal programs?",
+        "expected_answer": "Improvement in participants' mental health and overall well-being"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of films has the user recently started to appreciate for their complex narratives and exploration of human psychology?",
+        "expected_answer": "Psychological thrillers"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific aspect of psychological thrillers does the user find intellectually stimulating?",
+        "expected_answer": "Intricate plot and character dynamics"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What genre of films did the user initially have a strong aversion to?",
+        "expected_answer": "Horror films"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new types of beverages is the user interested in exploring for health benefits?",
+        "expected_answer": "Kombucha and matcha"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to do to evaluate the impact of these beverages on their well-being?",
+        "expected_answer": "Monitor how they feel over time and note changes in energy levels and overall health"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek from these new beverages in terms of health benefits?",
+        "expected_answer": "Probiotic content and antioxidants for enhanced well-being"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific technologies is the user interested in exploring for their initiative?",
+        "expected_answer": "Telemedicine and mobile health applications"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Who are the key individuals in the user's social network that have supported their Global Health Initiative?",
+        "expected_answer": "Susan, Daniel, and Joshua"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role has the user's social network played in their Global Health Initiative?",
+        "expected_answer": "Providing emotional support, innovative insights, and collaborative spirit"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new addition has the user made to their Global Health Initiative team?",
+        "expected_answer": "A GlobalPartner"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new wardrobe focus?",
+        "expected_answer": "Stylish and functional athletic wear"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user seek to balance in their clothing choices?",
+        "expected_answer": "Comfort with fashion"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What impact does the user expect from their wardrobe changes?",
+        "expected_answer": "Positive impact on confidence and interactions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What platforms does the user plan to use for sharing insights on pet communication?",
+        "expected_answer": "Social media and community workshops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user believe pet communication skills play in community engagement?",
+        "expected_answer": "Enhancing emotional well-being and fostering deeper connections"
+      }
+    ],
+    []
+  ],
+  "extractions": [
+    [
+      {
+        "content": "User's name is Martin Mark.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is male.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was born on 1996-08-02.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is 29 years old.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User currently lives in Columbus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's highest education level is Bachelor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's major is Public Health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's personality type is ENTP.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is described as Innovative Spirit, Active Thinking, Debate Skills, Empathetic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents are both alive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has no relationship status.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has no children.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's father was born on 1963-08-02.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's father is a retired doctor who inspired Martin's interest in health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mother was born on 1963-08-02.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mother is a nurse with a passion for community health.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is employed in the healthcare industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User works at Huaxin Consulting as a director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is 15700 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has 43700 USD in savings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health is normal.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has no chronic diseases.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health is mildly abnormal.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has several important friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "ThomasSusan is the user's friend.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "MartinezDaniel is the user's colleague.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "WilliamsJoshua is the user's colleague.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers dogs, especially Labradors, for their friendliness, loyalty, and companionship during outdoor activities like jogging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes reptiles, such as snakes, due to their unpredictable movements and lack of social behaviors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes cats for their independence, affection, and the soothing sound of their purring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes parrots for their intelligence and ability to mimic speech, making interactions fun and engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes extreme sports, such as skydiving, due to the high risk of injury and preference for safety.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids boxing due to its aggressive nature and potential for physical harm.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes wrestling because of its confrontational nature and preference for sports emphasizing teamwork and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes automobile racing due to environmental impact and lack of physical engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes yoga for maintaining flexibility and mental clarity, essential for their medical profession.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes violent video games as they promote aggression, contrary to their values of peace and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes puzzle games for their mental challenges and problem-solving benefits in their profession.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes gambling games due to the risk of addiction and financial stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes wellness retreats for relaxation and activities promoting physical and mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes crowded tourist spots as they are overwhelming and stressful.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes nature hikes for connecting with the environment and enjoying tranquility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes cultural tours for gaining insights into different lifestyles and traditions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a director at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reflecting on career and mental health impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to find a role aligning with life goals and personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to improve healthcare access for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values collaboration and innovative problem-solving.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has resolved past conflicts through innovation and teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks environments that encourage open communication and innovative thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to research companies' values and community impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has contacts in the industry for networking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on positive aspects and long-term goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices yoga for mental clarity and flexibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prioritize regular exercise and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User treats self-care as non-negotiable appointments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User discusses work-life balance during interviews.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to negotiating work-life balance aspects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes humanitarian goals over financial stability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values adaptability in pets.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds calm demeanor in pets crucial for their lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates emotional support and companionship from pets.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's preference for Golden Retrievers reflects openness to new experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is considering a career change to improve mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in non-profit roles focused on healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values aligning work with personal values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks mentorship for career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prioritize self-care and set boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a preference for Golden Retrievers.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is seeking a new job that offers better work-life balance and aligns with humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values support from friends and colleagues during career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has received support from Susan, Daniel, and Joshua during career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in non-profit roles focused on healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging social network to secure interviews and job offers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is prioritizing personal health and well-being in career decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking for roles that offer flexibility and growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support received during career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the possibilities of making a meaningful impact in a new career.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned to a new role that offers a healthier work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health improved significantly after transitioning to the new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's previous job caused stress and pressure that negatively impacted mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends and colleagues provided crucial support during the career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Susan, Daniel, and Joshua were instrumental in helping the user transition to the new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's new role allows for creative expression and aligns with humanitarian care goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the future and feels empowered by the new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support received during the transition process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey to find balance was long but worth it.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the potential for impact in the new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to embrace new challenges and opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore the possibilities of the new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated by the potential for impact in the healthcare sector.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to make a difference and inspire change.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the journey and the lessons learned.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to embrace the future with open arms.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User tried simulated skydiving at a team-building event.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys adrenaline rush from extreme sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to trying new things.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User combines yoga with extreme sports for a well-rounded fitness routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has Golden Retrievers as pets for emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values a supportive network for personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for opportunities and career changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User keeps an open mind and embraces curiosity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees life as a journey of learning and growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in cognitive development and action games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids violent video games due to values of peace and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes balance between leisure activities and work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks non-violent action games that offer cognitive benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start with short gaming sessions during downtime.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking for game recommendations that align with values and cognitive benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in games like 'Journey' for exploration without aggression.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes gaming can complement mental well-being and stimulate the mind.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set aside specific times for gaming to avoid interference with work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes gaming will boost creativity and problem-solving skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has experienced personal growth from embracing new perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep a journal to track cognitive skills and well-being changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes journaling will help stay mindful of progress and value alignment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses regular reflection and clear intentions to stay aligned with values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees adaptability and openness to new opportunities as key to growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share experiences through workshops to encourage others to explore new perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values travel experiences that balance relaxation with cultural and intellectual engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers activities that align with health and humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning a trip that includes nature hikes and cultural tours.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is concerned about the commercialization of wellness retreats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring new travel experiences that align with their values.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers fictional narratives for mental escape and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in adventure and fantasy genres for their engaging and relaxing qualities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees movie preferences as a tool for maintaining work-life balance and recharging creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to explore different storytelling styles to enhance creativity and problem-solving.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about cultural narratives to broaden understanding of the world and inform humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in herbal teas for relaxation and health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers traditional coffee flavors for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate herbal teas into evening routine for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes herbal teas can enhance yoga practice by promoting relaxation and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is cautious about energy drinks due to their stimulating effects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on health benefits, taste, and routine fit when choosing beverages.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring new beverage options that align with health goals and lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees beverage choices as a way to foster meaningful conversations about health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes beverage preferences can influence career and hobbies by promoting relaxation and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay flexible and open to new options that align with evolving goals and aspirations.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a health conference on Jul 27, 2027, discussing heavy metal music's calming effects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring integrating heavy metal, jazz, and classical music into their relaxation routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes exploring different music genres will enhance creativity and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a playlist mixing heavy metal, jazz, and classical music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how music can influence their lifestyle and professional life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the potential for music to inspire new projects in healthcare.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes this exploration will lead to a more balanced lifestyle and increased creativity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a seminar on sustainable fashion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in sustainable athletic wear.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring sustainable choices beyond clothing, such as reducing single-use plastics and supporting local farmers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes promoting sustainability in healthcare can lead to more efficient and equitable systems.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how technology can support sustainability, such as telemedicine reducing travel emissions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to lead by example, encouraging sustainable practices in the workplace.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of sustainability without compromising on personal comfort and style.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay informed about sustainable innovations and incorporate them into lifestyle and work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to make a more sustainable and impactful lifestyle, both personally and professionally.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering applying sustainable practices to travel and dietary habits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to track carbon footprint and assess changes in overall well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore sustainable technology and its applications in everyday life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate sustainable tech in home and advocate for its use in healthcare.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in balancing sustainability with convenience but is committed to finding solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others by sharing experiences and encouraging sustainable practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize workshops and discussions to engage community in sustainability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is considering early retirement due to work-related stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is employed at Huaxin Consulting and finds the role financially rewarding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in maintaining social connections and professional identity post-retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to continue contributing to healthcare initiatives even after retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring stress management techniques and work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering activities like nature hikes and cultural tours for relaxation and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions projects focused on improving healthcare access, possibly through collaborations with non-profits or community organizations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to reach out to previous organizations for potential collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in aligning goals and resources for collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use clear communication and mutual goals to address collaboration challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to foster a collaborative environment through open dialogue and celebrating small wins.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates celebrating milestones like increased healthcare access and successful community outreach events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User needs additional support in terms of funding and volunteer engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to approach potential funders and volunteers by highlighting the impact of initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions maintaining engagement through regular updates and involving supporters in decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to communicate the long-term vision and positive impact to supporters.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a director at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing stress due to their role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering early retirement to alleviate stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to continue contributing to healthcare initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is uncertain about the social and professional implications of early retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User needs to balance professional responsibilities with personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's commitment to humanitarian care goals remains strong.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reassessing their career path to manage stress effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking guidance on achieving a healthier work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is struggling with stress and its impact on mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring ways to balance professional responsibilities with personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to ensure their commitment to humanitarian care goals remains strong.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is finding it difficult to know where to start with career reassessment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User needs guidance on managing stress and achieving a healthier work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is dedicated to contributing to healthcare initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is uncertain about the implications of early retirement on relationships and future contributions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User visited a reptile sanctuary and found iguanas interesting due to their social behaviors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a fear of snakes due to their unpredictable movements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about interacting with iguanas more and sees potential in learning from them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to visit the sanctuary more often and incorporate insights into work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to start a blog or articles to share experiences and insights about iguanas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a blog with a mix of personal reflections, scientific insights, and practical applications.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use visual content like photos and videos to enhance blog engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to encourage comments and discussions to foster a community of shared interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use feedback to guide blog content and ensure relevance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to balance personal reflections with audience-driven content on the blog.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use narrative techniques to make content more relatable and memorable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to share personal anecdotes to convey lessons and insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire others through shared stories and foster a collaborative environment.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a director at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing stress from their role as director at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering a sabbatical to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network has been supportive during the decision to take a sabbatical.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's main focus during the sabbatical is on humanitarian goals, specifically improving healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in integrating new technologies into their humanitarian initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering partnerships with tech companies to develop innovative healthcare solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is targeting areas that improve access to primary care and preventive services for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring telemedicine and mobile health applications.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in ensuring scalability and accessibility of solutions for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement strategies that focus on community engagement and technology integration to enhance healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is taking a sabbatical to address limitations and focus on personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's sabbatical includes workshops and seminars to expand skills and explore career opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage in yoga retreats and nature hikes for relaxation and refocusing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network, including Susan, Daniel, and Joshua, has been crucial in supporting the sabbatical decision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's humanitarian goals are a key motivation for the sabbatical and career exploration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates strategic and disciplined aspects of boxing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks activities that balance physical effort with mental engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores martial arts and yoga for physical and mental balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates sports into lifestyle for physical health and mental clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User notices improvements in focus and stress management through sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore new sports and activities for balance and growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance professional skills and explore humanitarian career opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks to align career with humanitarian goals and values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network for innovative healthcare roles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to attend industry events and engage with thought leaders.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes for collaborations to drive change in healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to work on projects improving healthcare infrastructure in underserved areas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use collaborative approach involving local communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes collaborations will lead to sustainable solutions and improved health outcomes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on building relationships with local leaders and ensuring project adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User started sabbatical on June 1, 2028, to focus on personal well-being and career reassessment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in sustainable healthcare practices and innovative solutions for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from sabbatical into long-term career goals aligned with values and sustainable healthcare practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will maintain balance during sabbatical by prioritizing stress-reducing activities and seeking support from social network.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys multiplayer puzzle games for collaboration and problem-solving.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values teamwork and social interaction in gaming.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds cognitive challenges in games stimulating.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers cooperative games over competitive ones.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns gaming preferences with professional goals in healthcare.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks games that offer both cognitive challenges and social engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to fostering collaboration and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how gaming impacts personal and professional skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring new gaming experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the potential of gaming to support personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User visited a popular tourist spot and found it culturally enriching.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a compensatory motivation to explore diverse cultural experiences to overcome personal limitations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sometimes avoids cultural experiences due to personal limitations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring more crowded destinations for cultural interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values remote locations for tranquility and isolation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks destinations that offer a blend of cultural richness and manageable crowds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns travel with humanitarian goals to promote global well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes travel experiences can enhance understanding and appreciation of different cultures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay open-minded and focus on positive aspects of experiences to overcome challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees balance between crowded and remote destinations as a way to remain stress-free and pursue enriching experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates becoming more open to new experiences and gaining deeper cultural understanding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance travel by alternating between crowded and remote destinations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes travel experiences can enhance well-being and provide insights for professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to approach frustrating situations with patience and focus on understanding different perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates being more open to crowded destinations for cultural enrichment while valuing remote locations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes travel experiences will enrich life both personally and professionally.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Director at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the promotion but anxious about increased responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to have a greater impact on healthcare outcomes and further professional development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income increased from $15,700 to $18,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on responsibilities and expectations of the new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been thinking about stress management techniques due to past challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network has been supportive during the transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices yoga and nature hikes for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering attending workshops to expand skill set.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these practices will help stay grounded and focused.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set clear boundaries between work and personal time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to maintain a healthy balance between personal life and professional responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire innovation within the team and contribute to healthcare improvements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in projects that improve healthcare access for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success by impact on healthcare outcomes and number of people reached.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes challenges can be overcome with a strong team and clear vision.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a film festival and watched a horror film that was incredible with a gripping plot and masterful suspense.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore more horror films as they offer unique relaxation and mental stimulation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking for horror films with compelling narratives that balance thrill with maintaining a positive mindset.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds exploring new genres like horror films helpful for personal growth by challenging perceptions and expanding emotional range.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes evolving preferences can have a profound impact on lifestyle and is adapting to find what works best for them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to see where the journey of exploration takes them and values finding new ways to unwind and enjoy life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the insights and support and is looking forward to the next conversation.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing stress due to their new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in yoga and meditation for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys creative outlets like painting for stress relief.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a strong support network of friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values maintaining balance between professional and personal life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to their humanitarian care goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic and resilient in the face of challenges.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is feeling grateful for support from their social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is in a new role as Senior Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentions Susan as a friend providing emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentions Joshua as a colleague improving team collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentions Daniel as a colleague providing innovative ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentions a new colleague with fresh perspectives and a collaborative spirit.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering integrating yoga and meditation into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering hiking and painting as stress management activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to foster open communication and encourage innovative thinking within the team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goal is to improve healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to maintain a balance between work and personal life by setting boundaries and prioritizing self-care.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to have open discussions with the team about work-life balance and lead by example.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these practices will enhance team morale and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to see projects make a tangible impact on healthcare access and witness team growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate successes by acknowledging contributions and organizing team-building activities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in superfoods for their health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate chia seeds, spirulina, and goji berries into smoothies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to experiment with superfoods gradually and adjust based on taste and energy levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to share insights about superfoods with friends and colleagues interested in nutrition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User keeps a journal to track progress and adjust recipes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is the Senior Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User manages stress and responsibilities effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices yoga and meditation for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sets boundaries between work and personal time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative motivation helps overcome work challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's colleague Joshua supports stress management and team collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's colleague Susan provides emotional support for humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores painting as a creative outlet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User allocates specific times for creative activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's approach contributes to well-being and performance as Senior Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about a new healthcare initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prepares for new challenges by coordinating with team and setting objectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values adaptability and innovation from past experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to foster creativity and open communication in healthcare initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes fostering creativity and open communication leads to innovative solutions and strong team dynamics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sustains dynamic through regular feedback and continuous learning.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in contemporary classical music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds contemporary classical music engaging and inspiring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores compositions that blend traditional and modern elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses music as a backdrop for brainstorming and creative thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User notices increased creativity and innovation due to musical influences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates music into stress management and relaxation routines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees music as a key part of personal growth and creative motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate music more deeply into creative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to experiment with different genres for creative inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to continually evolve and push creative boundaries through music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will focus on integrating music into daily routines and exploring new compositions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User decided to refine wardrobe from casual business attire to smart-casual business attire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds smart-casual attire more comfortable and versatile for long work hours.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User noticed a shift in how colleagues interact with them due to updated attire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more confident and engages more effectively with colleagues due to updated attire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring further wardrobe options while maintaining professional image and comfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to seek feedback and explore options that align with professional goals and comfort needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions evolving wardrobe choices with new experiences and feedback, always aiming for the right balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees positive impact of attire on interactions and career growth, presenting themselves well while feeling comfortable.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in exploring different cat breeds, particularly Sphynx cats, due to their unique appearance and social behavior.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional connection and companionship from pets, which aligns with the affectionate nature of Sphynx cats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's openness to new experiences influences their evolving pet preferences, including a growing interest in Sphynx cats.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a live wrestling event that changed their perception of the sport.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values personal growth and discipline, which aligns with wrestling's strategic depth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates sharing insights about wrestling with their social circle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's evolving sports preferences reflect a continuous pursuit of personal growth and cultural exploration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in responsible gaming practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support networks in gaming.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks cognitive benefits from games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to discuss game choices with support network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to maintain a balance between enjoyment and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in aligning leisure activities with environmental and humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys nature hikes and finds them beneficial for connecting with the environment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User joined a conservation group during a nature hike.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User joined a photography club during a nature hike.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus more on conservation-focused hikes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to encourage others to think about the environmental impact of their activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found that sharing personal experiences and tangible benefits of conservation efforts resonates with people.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate more eco-friendly practices into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these changes will enhance sense of purpose and fulfillment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to document experiences through a blog or social media.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use digital tools like calendars and task management apps for time management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User used Trello in the past for managing projects and tasks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use Trello to outline blog posts, schedule hikes, and track conservation efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to convey the importance of integrating environmental conservation into everyday activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand the blog to include guest contributions and diverse perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a forum or social media group for contributors.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates films with complex narratives and underlying themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to films that challenge their preconceptions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes excessive violence in films detracts from narrative depth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends have introduced them to films with complex narratives and underlying themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about finding films that balance narrative depth with insightful storytelling.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in healthier beverage choices with lower sugar content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to integrate healthier beverage options into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring plant-based ingredients and natural sweeteners for culinary purposes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start a blog or social media platform to share insights on health and wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about virtual cooking classes and wellness workshops as interactive elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to make a meaningful impact in healthcare by promoting well-being and creative solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering sharing stories of personal growth and transformation through their content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to incorporate lessons learned and actionable tips into their content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in integrating beverage exploration into their content for fresh perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values audience feedback to refine and improve their content.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's salary increased from 18000 to 22000 at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more secure financially and is excited about lifestyle enhancements and exploring new hobbies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring new hobbies, including traveling to culturally rich places.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering public health or environmental studies to support humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network includes Susan, Daniel, and Joshua, who provide valuable insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to involve their social network in brainstorming sessions for new initiatives and stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to focus on expanding healthcare access and integrating environmental awareness into initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees their role evolving to include more strategic planning and collaboration with diverse teams.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering collaborations with organizations focused on healthcare innovation and environmental conservation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain balance between personal growth and professional responsibilities by setting priorities and leveraging their social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to document their experiences through a blog or social media to inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to expand knowledge in public health and environmental conservation to develop programs combining health and environmental awareness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes their programs will improve healthcare access and promote sustainability in their community.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User finds jazz therapeutic for stress relief and emotional balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses late-night jazz sessions as a ritual to transition from work to relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates yoga and meditation as morning rituals for focus and calmness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores creative writing as a means of self-expression and processing thoughts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start a blog to share insights on music's therapeutic benefits and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's physical health status improved from 'Normal' to 'Improved'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status transitioned from 'Abnormal' to 'Normal'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more balanced and less stressed due to health and wellness activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates financial stability for investing in health and wellness activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels empowered to focus on personal growth and well-being thanks to financial stability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has joined a fitness program, which has been a game-changer for physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User attends mindfulness workshops, which have improved mental clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels the emotional support from wellness activities is crucial.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has noticed improvements in stress management through lifestyle changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health improvements have brought a sense of relief and satisfaction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User invests in health and wellness activities to enhance quality of life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the ability to focus on personal growth and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has experienced lifestyle changes that have positively impacted their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial stability from a salary increase has allowed them to focus on health and wellness activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved lifestyle has led to increased focus and effectiveness in their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more focused and effective in their work due to lifestyle improvements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's professional performance is linked to their enhanced well-being and lifestyle changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has noticed an improvement in their professional performance due to wellness activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels grateful for the emotional support from friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's compensatory motivation involves using resources to overcome personal limitations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about exploring new opportunities and contributing to healthcare initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's dialogue reflects a thoughtful consideration of how improved well-being can sustain career success.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers comfort and practicality over formal wear.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values maintaining a professional image with casual attire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in eco-friendly fabrics and smart-casual pieces.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks to integrate versatile clothing for both work and leisure.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more confident and relaxed with their current clothing choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to sustainability and ethical production practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes their wardrobe changes will guide future fashion choices towards versatility and sustainability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a salary increase that has helped them explore new hobbies and interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances lifestyle enhancements with professional responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dedicates time to personal growth activities like fitness programs and mindfulness workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides guidance and encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial stability allows them to focus on personal growth and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's lifestyle changes have led to increased productivity and job satisfaction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses clarificatory motivation to organize thoughts and gain perspective.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network supports their humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial stability has been a game-changer for their well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's lifestyle changes have positively impacted their professional performance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's clarificatory motivation helps maintain a balanced lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network continues to support their growth and goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use financial stability to invest in well-being activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes lifestyle changes will positively impact long-term career trajectory.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network plays a crucial role in their growth and career management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue using clarificatory motivation for decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in parrot conservation and responsible pet ownership.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has shown interest in ethical considerations of pet ownership for turtles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking to connect with others who share similar values regarding conservation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in joining communities and participating in workshops related to conservation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to aligning pet preferences with conservation awareness.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in eco-friendly automobile racing and its alignment with sustainability values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start a blog or YouTube channel to document sustainable practices in sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to incorporate personal stories, expert interviews, and discussions on eco-friendly technologies in sports content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring how technology can make sports more sustainable and apply these innovations across disciplines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use interactive elements like Q&A sessions to keep content engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to build a community around shared values and encourage active participation through feedback and discussions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to track engagement metrics and assess the impact of content on promoting sustainable practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goals include inspiring widespread adoption of eco-friendly practices in sports and creating a platform for innovation and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate milestones with community events and recognize member contributions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these celebrations can strengthen community bonds and motivate continued contributions towards shared goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of adapting, listening, and engaging with the community for its growth and sustainability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys narrative-driven games for their storytelling and immersive experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds narrative-driven games captivating and looks forward to exploring more titles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the mental escape provided by narrative-driven games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values the balance between leisure activities like gaming and professional commitments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how narrative-driven games can stimulate cognitive curiosity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how narrative-driven games can contribute to personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys sharing experiences with friends and receiving recommendations for games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds the social aspect of gaming rewarding and compares it to a book club.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the possibilities and depth narrative-driven games offer beyond entertainment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking for recommendations on where to start with narrative-driven games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore new games and has been encouraged by the suggestions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges the importance of balance in maintaining a fulfilling lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to dive into new stories and experiences provided by narrative-driven games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to the adventures and discoveries that narrative-driven games can offer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support and guidance provided during the conversation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to embrace the journey of exploring narrative-driven games.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in cultural and health tours to understand global health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to work closely with local communities to align healthcare initiatives with cultural beliefs and practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to share insights through workshops and conferences to foster collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success of initiatives by improvements in healthcare access and health outcomes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses surveys and health assessments to evaluate the impact of initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions fostering community involvement by collaborating with local leaders and organizations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain collaborative relationships through ongoing communication and shared vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User foresees differing priorities as a challenge and plans to address it through open dialogue.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User facilitates open dialogue by creating spaces for discussion and valuing stakeholder input.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User organizes regular meetings, workshops, and community events to encourage dialogue and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures effectiveness of dialogue efforts by stakeholder engagement and progress towards shared goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User identifies increased participation, improved health outcomes, and strengthened partnerships as indicators of success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate successes by sharing stories and testimonials through various platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to convey the importance of collaboration, cultural sensitivity, and community empowerment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage with communities in regions with limited healthcare access to understand their challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User gathers information through surveys, interviews, and focus groups to inform initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a film marathon featuring educational films.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in educational films that balance entertainment and educational value.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring films for diverse insights and engaging storytelling.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to leveraging educational films for global health initiative.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Executive Director at Huaxin Consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is 23,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to balancing professional demands with personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering investing in personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is incorporating mindfulness practices into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on maintaining relationships with colleagues and friends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated by financial stability and plans to use it wisely.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to making a positive impact in healthcare delivery.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is an Executive Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has improved mental clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has improved physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to health through activities like yoga, meditation, and balanced nutrition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering exploring new career paths to enhance contribution to global health initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share mindfulness exercises and regular physical workouts with colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize weekly wellness sessions for team-building.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to gather feedback and observe changes to measure the impact of wellness sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to expand global health initiative by incorporating wellness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage communities through educational workshops and community-led wellness programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions collaborations with other organizations to expand initiative reach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to reach out to potential partners and explore synergies for collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions expanding initiatives' scope and gaining understanding of diverse healthcare challenges.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is Executive Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices yoga and meditation for health improvements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health improvements have positively impacted their professional life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's team is motivated by their personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes integrating health practices into team routines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges initial challenges in balancing health and career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's perseverance has led to professional success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support from colleagues and friends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey highlights the importance of emotional connections.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's positive atmosphere has been rewarding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's commitment to maintaining balance and inspiring team.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey showcases the importance of health practices and emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Executive Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates yoga and meditation into daily routine for stress management and mental clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial stability allows investment in fitness programs and mindfulness workshops for personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health practices positively influence work environment, fostering a positive and energetic atmosphere.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement regular wellness check-ins and provide stress management resources for team well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures impact of initiatives through qualitative feedback and quantitative metrics like productivity and engagement levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores opportunities for further education and professional development courses aligned with humanitarian goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in expanding knowledge in global health initiatives and leadership skills to improve healthcare access for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate new skills into strategic planning and team collaboration efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers mentorship programs and collaborative projects to support team growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User assesses success of initiatives through feedback and tracking professional development progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes initiatives will enhance team performance by fostering collaboration and skill development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue sharing experiences and encouraging team to prioritize health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions role evolving to focus more on strategic planning and team development.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in health-oriented beverages like green tea, herbal teas, and superfood smoothies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring dietary changes to improve energy levels and overall well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating yoga and meditation into their wellness routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in outdoor activities like hiking and cycling for physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to track progress through a journal and possibly consult a nutritionist.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to sharing wellness experiences on social media or through a blog.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a community event highlighting rap music's role in social change.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values positivity and humanitarian care.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in socially conscious rap.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use music as a platform to raise awareness about health issues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to increase healthcare access for underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions fostering a culture of empowerment and equality through music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure campaign impact through community feedback and engagement metrics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to sustain campaigns by continuously engaging with communities and adapting based on feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goals include advocating for social change and inspiring others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is committed to eco-friendly living.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on sustainability in clothing choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in sustainable travel options.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share experiences through social media and community events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is keen on finding genuinely sustainable clothing brands.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a harmonious and balanced lifestyle through sustainable choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with like-minded individuals for sustainability efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success of initiatives by environmental impact and community awareness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate successes through events highlighting sustainable achievements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand knowledge on sustainability through research and workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to share solutions through community workshops and online platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees platforms as a way to reach a wider audience for sustainability awareness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep momentum by engaging with the community and staying informed on sustainability trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions personal fulfillment and professional opportunities in sustainability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance new opportunities with existing commitments by setting priorities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees balance as enhancing well-being by reducing stress and increasing satisfaction.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in integrating therapy animals into healthcare solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by the impact of Golden Retrievers as therapy animals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to research training and care of therapy dogs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions therapy dogs providing comfort in hospitals and community centers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in ensuring therapy animals are well-trained and adaptable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering partnerships with local animal shelters and training centers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success through improvements in participants' mental health and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share findings through community workshops and social media platforms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on developing detailed training programs and securing partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns initiative with long-term vision of improving mental health in underserved communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by the potential of therapy animals to transform lives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to volunteer at local shelters and community centers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to document experiences and insights through a blog or social media.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the journey ahead and the opportunity to make a meaningful impact through therapy animals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a strong aversion to horror films due to their disturbing nature.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's aversion to horror films has shifted towards an appreciation for psychological thrillers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is driven by exploratory motivation and cognitive curiosity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to watch more psychological thrillers and explore films that delve into human psychology.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes exploring new genres broadens their understanding of narrative complexity and thematic depth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates insights from film discussions into everyday interactions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers herbal teas for their calming effect.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is drawn to potent health drinks like kombucha and matcha for their health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to incorporate kombucha and matcha into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys the comfort of herbal teas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has initial skepticism about the taste of new health beverages.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to trying new experiences despite initial hesitation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the impact of new health beverages on their well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to monitor their energy levels and health to evaluate the impact of new beverages.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes evolving preferences will lead to a more diverse and fulfilling lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to new experiences in fitness and mental well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay curious and explore different options that align with their goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees their lifestyle evolving towards balance and alignment with their values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue evaluating choices to stay aligned with their values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks an open and evaluative mindset will benefit relationships and work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions authentic interactions and fulfillment in work through an open mindset.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys jazz and contemporary classical music for their balance of relaxation and creative stimulation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds Max Richter's compositions particularly moving due to their blend of traditional and modern elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's shift in music preference encourages exploration of new activities and embracing change.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music preferences align with their emotional motivation for deeper engagement and stimulation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's focus on empathy and innovation in healthcare is influenced by their openness to new experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to foster an empathetic and collaborative environment in their team to encourage innovative solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success in their team dynamics and patient care outcomes through improved innovation and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the future and the potential for growth and positive change through their journey of exploration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is launching a Global Health Initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is transitioning from Huaxin Consulting to self-employment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in partnerships with non-profits and health tech companies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on telemedicine and mobile health applications.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring funding opportunities and grants.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to highlight the initiative's potential to improve healthcare access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage with stakeholders through presentations and collaborative discussions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a Global Health Initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network includes Susan, Daniel, and Joshua.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Susan provides emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Daniel offers innovative insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Joshua contributes collaborative spirit.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has added a GlobalPartner to the initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values maintaining strong relationships for future endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to express identity and entertain network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in leveraging AI-generated content further.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering organizing events to express appreciation and gather insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about themed events and interactive elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how AI can further support the initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore opportunities for personalizing engagement with AI.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in real-time feedback and its value.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support and guidance received.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering organizing workshops to foster collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in updating their wardrobe to include more stylish and functional athletic wear.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by a fitness influencer who combines style with practicality.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes that updating their wardrobe can positively impact their self-perception and interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on past clothing choices and how they impacted their confidence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the idea of integrating style with functionality in their clothing choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to seeing how these changes will affect their daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about the impact of these new clothing choices on their interactions and self-perception.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to see how these changes can enhance their confidence and interactions, supporting their active lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes that clothing is a powerful tool for self-expression.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to the positive impact these changes will have on their confidence and interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks these changes will help them express their identity and gain attention in a positive way.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in feline communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in canine communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in birds' communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate feline communication insights into daily interactions with pets.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use therapy animals like Golden Retrievers in global health initiative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions creating programs that utilize animals' communication skills to enhance emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure impact through feedback and observing community dynamics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share insights through social media and community workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain engagement by regularly sharing content and hosting interactive sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights into daily routine by observing and interacting with pets.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User launched Global Health Initiative on Sep 15, 2035.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's family has a medical background.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to provide healthcare access to 1 million people.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on expanding partnerships and scaling efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Susan's support has been a pillar for the user.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides insights, resources, and emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to deepen relationships and collaborate on innovative solutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in leveraging technology to enhance healthcare delivery and access.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges including data security and adapting to technological changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on continuous learning and collaboration to stay ahead of technological advancements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is proud of the collaborative spirit and positive impact in communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring partnerships with tech companies and NGOs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to expand the initiative globally to provide healthcare access to those who need it most.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ]
+  ],
+  "errors": [
+    {
+      "cycle": 1,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    },
+    {
+      "cycle": 6,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    },
+    {
+      "cycle": 8,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    }
+  ]
+}

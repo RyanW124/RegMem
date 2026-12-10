@@ -1,0 +1,4416 @@
+{
+  "config": {
+    "uuid": "bde53a03-5db5-ec95-ed7a-37b16b358336",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "probes_per_session": 3,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "1e0c44b789e0b7d7fb7def1ddd29f11196f69abb19b35ac16fc5675c384c8465",
+    "9dc17fa27f43b727cc46df49c3c3823356d3abe0dfa6b04c3c5097642c0f5734",
+    "456051f50f58de014856d235e98a4a3c75fb5e18dc386d4306fcdbc684d681be",
+    "8c8e53b05aedac7bc05a375762f19b6de41443b0563366003abcaaefea893ce6",
+    "0c8af54cd55660b4e0c34620c143065f3a3846ac974c95f54f71a7cf69d47216",
+    "cd5b3348c1ab5b0897c3159de98b2825394922d889083ae1b11b3f42c107c6b5",
+    "58e45222234dcf9365d160d3b6a8d82bfa44edcb6f74c48cbe04d707976cb4a0",
+    "fd633354e50f74b7223c54be1c40a148460e731df09481dada0267b47cc42b4a",
+    "d178049e919e33cbe1b58211266744a8569ba2a5be52a411db9bcfe278ba894f",
+    "be2325e298f3e9e13c8343457bcf8f41eca1180b75e392baf6b3175027b27724",
+    "c2fb7774c0db8f761bac63f0086755a0d95e65f8d13a24468f67ea86701a2629",
+    "4931d2e200bcadfec1e0085835d41bdc886683b909437bdb03443af0f02870a1",
+    "b7ead23d6275c3a7e78eab5e67704ca7b433ef60fca0cab9db8b3739a6d2bd02",
+    "4ac706ec82d1d359259eee7a9741824d132af5f1a7ed7204f18a668338311213",
+    "33bfee940499e0d1a8d2bc0da0b11d6c2a4e1f46ec238034a17bcb2b60bfc37f",
+    "b8a003d2323b06eab1dccc680ce3ed4112bb0088d9235ae320141dba0ca89640",
+    "794f0759858d971f2fd959fa618166e28ed53a49a7bf2e543afbc096815b1d9a",
+    "1138bd48ff9c33cec1ac03204bf780ac60fd82908a614a2fe9afdd1d793c5227",
+    "011dd5c6601e70274ca57f10292008240406770e0f76cfc603283dc3186f9a11",
+    "c80a48486575574c165ab3f0cc74fd5774a3f3708b149f69963951950cdd88c4",
+    "2f66e96863b271b06bbc3842900955e7a8d3352268a27724a509f22ea4b1edb3",
+    "34150cd02906f6304dd1fd21bf727d8622c5c67518731e58deb4ce00d2fdeb53",
+    "f4b1ca7d5a0e2ae8cd7b01c32b1a1f7a2eef88b48810453b6519b5478b907ff5",
+    "337fc5477cb32758600ab9d52ae2cfc9c397e2ca7041e2f690357d9d4870865b",
+    "fd5570a32908f76b5608c133c6841778b453c99a464b9ed6df11e5585f7224e4",
+    "4bd3a342e3f26e5771221aeedc89bd742fb208cff63f83209953b76e164186a7",
+    "0adad31fac346499fb0ea98a5902e2c46e3fbfac4fca863aaeb9eed5b4598b12",
+    "80fbb6379774f04ff003b129c8c55045e4132218825f20f2325ba47a1edb7bcf",
+    "bef52bef851443be9ea83a7ee23a837c342b04b8043a85bc782383a68e94a592",
+    "237d881947b8da808e3421320b9c39951e50811ac79757d453fb2bd15d5102ef",
+    "68a67cacc0a966b233aba383ec2eddf8da387b14c75c9e1f2d2b67b4f91785d5",
+    "3daa23e68648045cd3b6d5ea76dcf37c30b15502e39d2f5421bd669fcb8aad18",
+    "c77b3c01048cb1d24f38e3e3a9adaef2fa220ea39bc9bad14f7177d35e470471",
+    "103b5bd8b09eb71d36f2efce80935909c7a42a74cc6fb5377868b28bb379e2ff",
+    "23553ba075e4631ec939651ab750a1f182caca45bb195dfde4578b218af77ece",
+    "b2c9b092eb4e04909e388c7d1766c2b42c06f8f4e82014dd1ea889cddfb529e5",
+    "c675ec010ef5163e479fcbd9048243d25a810e383771775dce20ea6a433bbfa6",
+    "78a3007a2a70e6690e0525326434c54289b244613dc7a745a5a6f9ae871310a8",
+    "be00900192a7b2fbf8882f8cd6e0ff565282acb325419b5910aaf16aa692d22d",
+    "f16c363e61d967cc10e7ecb9a8690aaf623adcaf31743bf9779f0f0175b5a2b1",
+    "355df4f282c87be86f4391dadd03a5fe8ed11838978e3261dee7f997c34db785",
+    "86b9fbe98776a930e818b6d7106288649323ed5275f73bf39e246585fa4ed227",
+    "a162ea8172ea36f20819140188d1b9792d08d5b57fe7c06586aa83fcbee384e9",
+    "ac4efb0222199465facdc6b4efc431ed7406c1b825e344f1c05a390cf6bc0c60",
+    "7884d34155a7eccab91e4c869073a438c1151a4d2aed75442e3ae23328259d06",
+    "33251b821ea01fde688578a08c9fa2efe4eef3de8503b34a73bc2afa56204b30",
+    "931cd8afd33c9babad28d8ae1fffbfe72431a340740ffc3f074e8198b5afcabf",
+    "a498546f7b55e99089b519ad35a75dc700a46d048c20d50df4b68ee9178eee92",
+    "4e850b27f50313db95b0f4fc69e2632c713ac72795c1d6f4a1bff1ca97b389a4",
+    "cca90d349f702e619a7099bb9f246e9494301a8404a09c701853349d673e49d3",
+    "e66786f0aaacce4ac874069cb00de95660e4ee19223540efc09aad289b4fb91a",
+    "4ac654ba45360c41602dd76a3ab9f550910cbc37f91f735f17ef8dfcb8c7c6b6",
+    "35216088c61c26de7b41f85f6d1004cae1f9f80c4572d0588b2a70677a212215",
+    "31c97f6973371528f4028d0e3600316bf0d149a5eb9191d3eab1228b0e54193e",
+    "ccdbc74753805deeddf321e8f7e49af6dd54d93afe270ae29576cba9ddb31e13",
+    "eb3fd915abdb2b19bf7847a73b45ec425a2755bcb4b19074da7535199f31d092",
+    "5ea5d7538cf9313657b204ec320437478b6958b9ccad56a21f4219c5cf22af4e",
+    "b9359272c61203ef421b1abd5add92d7a09e8fb43dccda01990d243414ad6566",
+    "09580e5d7fc196ddf14ccca222f7d9bdf16d7bea0a0169aa4d1786b297aaa907",
+    "fb59dfcc7bce6cf6beca902aa4c801706d413530187ffb47e50df198601628b2",
+    "48ec03578d8532e87b8bb549731c53fc8d9751f4480c490e8c9412e0146f7c01",
+    "f6fc7b9be9ef214dead7f8f80b2e86755a83d242a256f9a48ff23a0a5bb33fb6",
+    "201c956ec7a893ad802a9277351275cedd46a58aee3c9ac60a8f655150622006",
+    "a40580ea47431c7d216c24ddada508dea5fb806b5113e4016c10e60248846c0f",
+    "da2b032aa212bae7c37df172af38bb7b4008d1d747d792f818670bcf96835a7c",
+    "d506de4dc9ea68b31c55ee4b8b59c662a08ed0af155ba8b6e1f38569a870e28f",
+    "e0ac59ac47cee7ce8a08b5be8695373d5eb210617e9d8cbc8bc33d6f849e7827"
+  ],
+  "session_hashes": [
+    "4cc4e31ca290c48cccaac28ca1605b0071762272e8366914ee9ab5b10835e121",
+    "1a19368ec717e65c4cb69f8689e1515a0ab25de37c0d78543909dc0c17ca07e6",
+    "42b31d66c7196f19899989cd843c7865e241e24e6219fa7bea3b9ad42c5cf81e",
+    "8ad8baaf9e79b041389c9c645d2d2f5c79d30a1daa8fffc86bb07345e032e1c4",
+    "bbab5ecffd3645f6df31b2f7b63cca27f4be17a47ebe790379edb47ba183c2ab",
+    "79fbe7aeda005cec21192da5b47151aec5a94fd2a99c51a5944030f3ac56121c",
+    "e5401a6bc0fae1406402f4d73db3bcdbe68d18c2c77b2428ecdfbd5ee133f4e1",
+    "8f3696ca19c91e97ff669ff2e074a70da7fd5424fa3fa0ab507ef79d410f61b3",
+    "af5ac0b843c0e75f30b23e782c91e57796b1e0e0634f313a277743bc4e7d08d8",
+    "7f0bb44399dc739f3b281adb41ba8c217304783ddf7b4cf890bcd0bc99bad9d8",
+    "9e97b9b0aa3f5ce46b888f7f6b3e42e1ba2b22b2f3fd9e0aa0faa42d525ec677",
+    "3ac7a79decc442aad5298e4f419b47ff84d3aeeb3ad4b804f373eb9237bb3971",
+    "f41a1526d548798468dac2aeae835dac094a1bc3805663f80dab08f4ffb069ab",
+    "15c86fafde1517e2665a44ae4abde9bb91d68c739ef630e771656c54f80f096b",
+    "0386e1ff4c172e2cabedc20530bd4d6f944ed87036448dd743f77a681214ed6f",
+    "c232134654c9d11ced48eec6595464b95f97b1da2ffe8992659496837ac8f8b2",
+    "0764a246646df0eca30b6bc856fd7fe6dbaeef31c14e0fa5a3c6705f97b591b0",
+    "d196c91303b7dcbe5f1ae6e0f8f4599cd4270578bce0d34c94a5617c31772ee9",
+    "fed99ebe05134679d540231c2591b999942b5c1c4fb35ae29dc661ba8e8a93bb",
+    "3454ced6a3c9162bdd6663dc3806d79ab7fa2db11c66df72c829197a27175737",
+    "f3ac5f3c3b98ce6aa0be69e3b44a6169dee60d5765a2fb96667c812b9fe0f7a2",
+    "107ccc78176c4fa88b57bdfe312603830fd214dba9c165634ebb6d58b1b5c19c",
+    "1522455889f27574a4b36ce109d8b684d2f9fcb53986e66cc9577b1d98c49569",
+    "5d37e871f4b5d136eec38ca04e01d6ce08f9bdbd7864327608bb45eec0052797",
+    "1e7b14fb3dcb36ed093621d99badb31347b0e139be9cd53f6816f3333220030e",
+    "5371a1751c7bd518687ff5f9aebcc20b033c932c8697fea591ddbb4d3fe6456c",
+    "49bf80af1b8918dcd7bcff6e1879d3877cad8e971546eae4795be4a785c1bea4",
+    "11cf6e5aeeb1599321c1e59bd532c6f1701368134efbef50e2110bcff64a30ec",
+    "749de12af50000b9112f059f27563a4f68b0d6b11f82c7b15eccf5dd6ea0c14d",
+    "c7facc2937390dccbd47d8bc8237d04196460354483c05e070fc3ad9451a2438",
+    "d2624f1f0cbda809963c76a4cbf0ee3f29010670c9e518f40ca2dbd8d90e1de6",
+    "664b453d64dc5366a99749e3e5b41bfea571367e51c9ccbf9074d43e9d200234",
+    "ccec4213711748f810f769381f43a0c99cc8bc314d4b2b6ed5b7a520fb044415",
+    "e3297d8bb12935fdb388d2b7cfd8d21d6feee4570d184641f315d2185104b8ac",
+    "0ed80e602c293b0a46bb4b4381a5fc7d1a8c43e078915e5cf71c7421cb212091",
+    "8dd9c59c924025f0985624ba5bfd0a9ffb46349e0c4a0397f54e9ea40b100a3b",
+    "982556a105a7a4fd2d91c371eb2a04aaecc8b202d3af925ddcab01a349b6dc23",
+    "a5010d81674488b50044517404a713f0833d4eea74b540e69348683705ac908c",
+    "4c7c703c6fed0b2b58b195f5606f3a327774b292f65cec7722ca49a813b2abdb",
+    "2d0b6c55eada3e4dc814e28c34417e9c7d23c99b111fca3e1782b7ed39d56e23",
+    "b7a98028c5d69936763b75cb3fa4143201dece68a2c04676e978f298b9b28f1d",
+    "84150baee0faf46a7e4797c0e14f9393bbe48a269f1a2b371c9c538e0e743a5d",
+    "94f46252f4d94edb1bb71875f6ed36777b1c151b0d220c70b79c1428a4b6f7a8",
+    "3b63a63cd30145fc6feaf080ea2e27685635bf1008928a82a64f95e32ae88334",
+    "09561ea7aedd384426c670f2d8168323e78c3bbc49e6a43da43493aed6ef56ab",
+    "73515dbec4833dc1e20c898282dbf8c6e311b9970492e16dc01a06b690e6038e",
+    "ab407cad82a8836d06c7af30c30234a13d797cae27f2a0b91581ddbdd7b1d9cc",
+    "fa3b4ccafadc37f92a8b47b4924788e738561039b4d18350ca32bbbad9df2942",
+    "500bb8e58576ef7b464110550ffa8dd653287a4fea0997d5ad009f675977d64b",
+    "54eb1ce66441fc3a701e61a79cd140a00252733bcdfec67e92bbda1cb893fb71",
+    "92f5914e19fdfa0975d466e31630052d12a16ae680c01bcc102e830e702c2140",
+    "6deb04442f779e0879e7aad3d07d268eac3e00fec1249227b82ea5969f718ef1",
+    "433e8f53b83261eaf5a5d098d19f73e64a18b31a7a18d4a16dd5d9df72f644a0",
+    "fa4b3f3e5d7213b561943a77e2564dfc45377b5cdb4f08ac7b5fbbd15978249d",
+    "6a69b1c4e3974c689f59093cd1a37c644931c4819c0e4094a2fb7fe1ec13082a",
+    "070550523af586261bc7d1c90a627f9de7c5b562add30ba882b5c95631662558",
+    "6bfdc4f497439f6ceb0a9b6d417ff8db3373f236c52de7bf2d81324794a4de7b",
+    "d35d40645230e6697a2afbf9713f5a0b3e111e85a8d536cb0f30aaac195c5e0f",
+    "8c47d39d963278f4c380c70cc6045081bd583087390c9b12d16fc4861136fc7f",
+    "d2f8ab461e349749d02f69b0b251909bc5462ef6b13f5ca416f1a64d22a532e1",
+    "01415046c1e90ad3bd7352897ca29cd749a41a4abe3a446476976f1e8e209e67",
+    "4b9d2d3a10bb81a5eb5675ede05d872340ce3d3c8bf9e62ee178300b55423eef",
+    "1443ca1a5f0809176d0c790a559bfd3febd792c732e5b098e0a162741be1602e",
+    "a733b7402ef854cec0fd67ca91d963fb6c650e966bc6f3e833a71bf16ed202e4",
+    "ebeca97fd164d9029b74f320d8aa86f9a0e99a6380750270d42d3c498d6471e3",
+    "6a4f16490378fb968c27cfdd70f1bd59108d99933a562ed466d8954b821b6527",
+    "4a1b453fc84ece7706aeac2b8a97d3613f1948b89537d4c7c6ab7055323b5be6"
+  ],
+  "sessions": [
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's name?",
+        "expected_answer": "Steven Miller"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's gender?",
+        "expected_answer": "Male"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current residence?",
+        "expected_answer": "Seattle"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What was the user's previous salary before the raise?",
+        "expected_answer": "$7500"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current salary after the raise?",
+        "expected_answer": "$9500"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's goal mentioned in the conversation?",
+        "expected_answer": "Financial independence"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user do to maintain motivation?",
+        "expected_answer": "Emotional resonance in interactions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of attire has the user transitioned to?",
+        "expected_answer": "Business casual"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What benefit has the user noticed from the attire change?",
+        "expected_answer": "Increased comfort and confidence"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of attire on mindset?",
+        "expected_answer": "It influences mindset and approach to work"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When did the user transition to business casual attire?",
+        "expected_answer": "Feb 18, 2026"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user attribute to maintaining motivation?",
+        "expected_answer": "Focusing on progress and future growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user ensure investments align with values?",
+        "expected_answer": "Choosing companies that reflect interests in technology and innovation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the user's current investment interests?",
+        "expected_answer": "Emerging tech markets, particularly AI and green technology"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user use to evaluate investment opportunities?",
+        "expected_answer": "Thorough research and consultation with experts"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's compensatory motivation play in investment decisions?",
+        "expected_answer": "Helps identify gaps in skills and resources, allowing adaptation and overcoming challenges"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverage did the user switch to on Jul 05, 2026?",
+        "expected_answer": "Cold brew coffee with almond milk"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What health benefit has the user noticed from the beverage switch?",
+        "expected_answer": "Slight improvement in focus during trading sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating healthy snacks into their routine?",
+        "expected_answer": "Prepare them in advance for busy trading days"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current role?",
+        "expected_answer": "Junior stock trader"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genre does the user prefer during work to enhance concentration?",
+        "expected_answer": "Ambient music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genre is the user considering exploring for potential productivity benefits?",
+        "expected_answer": "Jazz"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's stated goal related to optimizing their work environment?",
+        "expected_answer": "Enhancing productivity and focus"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new job title?",
+        "expected_answer": "Senior Trader"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current monthly income?",
+        "expected_answer": "$11500"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's long-term goal related to financial freedom?",
+        "expected_answer": "Achieving financial independence through tech investments"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What leisure activities has the user shifted to for relaxation?",
+        "expected_answer": "Passive relaxation methods"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific passive activities is the user trying out?",
+        "expected_answer": "Reading and listening to calming music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What additional passive activity is the user considering?",
+        "expected_answer": "Outdoor activities like walking in the park"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific passive leisure activities is the user considering for unwinding?",
+        "expected_answer": "Meditation and reading"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's stated intention regarding professional guidance for stress management?",
+        "expected_answer": "Considering seeking professional guidance to help manage stress and refine strategies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user found challenging about integrating stress management techniques into their routine?",
+        "expected_answer": "Sometimes still feeling anxious due to increased workload"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user identified as a source of emotional support during this time?",
+        "expected_answer": "Colleagues and friends"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's intention regarding the exploration of relaxation techniques?",
+        "expected_answer": "To see how they can help manage stress better"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user found challenging about integrating stress management techniques into their routine?",
+        "expected_answer": "Sometimes still feeling anxious due to increased workload"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's intention regarding the exploration of relaxation techniques?",
+        "expected_answer": "To see how they can help manage stress better"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's long-term goal related to financial freedom?",
+        "expected_answer": "Achieving financial independence through tech investments"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user found challenging about integrating stress management techniques into their routine?",
+        "expected_answer": "Sometimes still feeling anxious due to increased workload"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new interest related to pet companionship?",
+        "expected_answer": "Mental health benefits, especially during stressful trading periods"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific role does the user's cat play in their life?",
+        "expected_answer": "Calming presence and support during stressful times"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What additional lifestyle modifications is the user considering to enhance mental health?",
+        "expected_answer": "Dietary changes and mindfulness practices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of attire has the user transitioned to for industry events?",
+        "expected_answer": "Smart casual"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What benefit has the user noticed from the smart casual attire change?",
+        "expected_answer": "Enhanced professional presence and networking effectiveness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What tea did the user express excitement about during the cultural event?",
+        "expected_answer": "Matcha"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating matcha into their routine?",
+        "expected_answer": "Morning routine to start the day with focus and energy"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for maintaining connections with their network?",
+        "expected_answer": "Staying connected through regular meetups and collaborative projects"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are the user's interests in new investment areas post-retirement?",
+        "expected_answer": "Emerging tech markets and sustainable investments"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies is the user considering to ensure balance in their new lifestyle?",
+        "expected_answer": "Setting clear goals and regularly assessing progress"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to explore regarding music integration into daily routine?",
+        "expected_answer": "How different genres can enhance day-to-day activities"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user's physical health status improved to since retiring?",
+        "expected_answer": "Good and restored"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies has the user found effective for managing stress and improving health?",
+        "expected_answer": "Regular exercise and a balanced diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new hobby has the user started since retiring?",
+        "expected_answer": "Gardening"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary goal guiding their investment decisions?",
+        "expected_answer": "Achieving a stable passive income stream and financial independence"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user plan to implement to ensure success in their investment goals?",
+        "expected_answer": "Continuous learning, diversification, and leveraging technological insights"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to evaluate the effectiveness of their investment strategies?",
+        "expected_answer": "Through regular reviews and adjustments, monitoring progress and adapting to changes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games has the user started to appreciate more due to the gaming convention?",
+        "expected_answer": "First-person shooter games with strategic elements"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to incorporate more of into their leisure time?",
+        "expected_answer": "Strategic planning"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user value in games that influences their preferences?",
+        "expected_answer": "Strategic depth and cognitive engagement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new hobbies has the user started since retiring?",
+        "expected_answer": "Painting and gardening"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What additional activities is the user considering to enrich post-retirement life?",
+        "expected_answer": "Photography and learning a new language"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new interests is the user considering exploring?",
+        "expected_answer": "Photography and learning a new language"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of movies has the user started to prefer due to their intellectual stimulation?",
+        "expected_answer": "Psychological thrillers"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new hobbies has the user started to explore that are intellectually stimulating?",
+        "expected_answer": "Photography and language learning"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new skills is the user considering exploring for intellectual engagement?",
+        "expected_answer": "Photography and language learning"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What activity has the user started to appreciate for its calming effects?",
+        "expected_answer": "Visiting the local aquarium"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of footwear has the user phased out from their wardrobe?",
+        "expected_answer": "Sneakers"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for phasing out sneakers?",
+        "expected_answer": "Enhancing professional image for client meetings"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What aspect of the user's wardrobe does the user think will have the most impact on their professional image?",
+        "expected_answer": "Quality and fit"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What aspect of beverage choices is the user most concerned about in terms of health?",
+        "expected_answer": "Artificial sweeteners and their health impacts"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What effect is the user curious about regarding changes in beverage preferences?",
+        "expected_answer": "Impact on energy levels and productivity"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What additional factor is the user considering when evaluating beverage options?",
+        "expected_answer": "Environmental impact of sweeteners"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring structured music during work?",
+        "expected_answer": "To support focus without being distracting"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's goal regarding music choices in their work environment?",
+        "expected_answer": "Finding what supports focus best"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games has the user decided to remove from their preferred gaming activities?",
+        "expected_answer": "Puzzle games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Why did the user decide to remove puzzle games from their preferred gaming activities?",
+        "expected_answer": "They have become more stressful than enjoyable"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific activities is the user considering trying for relaxation and cognitive engagement?",
+        "expected_answer": "Casual walks or light exercise"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current passive income?",
+        "expected_answer": "$20000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for feeling fatigued and stressed?",
+        "expected_answer": "Focused on investments"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in AI for stress management?",
+        "expected_answer": "Curious about using AI for stress management"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Poor and Fatigued"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's mental health status?",
+        "expected_answer": "Anxious and Distracted"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for feeling fatigued and stressed?",
+        "expected_answer": "Focused on investments"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of documentaries is the user interested in due to their investment goals?",
+        "expected_answer": "Documentaries on AI, blockchain technology, and tech innovations"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in balancing entertainment with educational value in movies?",
+        "expected_answer": "Curiosity about how documentaries can provide both entertainment and educational value"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user see for AI-generated content in social signaling?",
+        "expected_answer": "Expressing identity and entertaining others"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in AI for stress management?",
+        "expected_answer": "Curious about using AI for stress management"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's challenge in maintaining wellness practices?",
+        "expected_answer": "Maintaining consistency, especially when work demands increase"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for evaluating the effectiveness of wellness tools?",
+        "expected_answer": "Tracking changes in stress levels, energy, and overall well-being"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in AI for wellness?",
+        "expected_answer": "Curious about using AI for stress management and personalizing wellness practices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user prioritize financial success over personal well-being?",
+        "expected_answer": "Jun 23, 2032"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for prioritizing financial success over personal well-being?",
+        "expected_answer": "Strategies that support wealth over health"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in AI for stress management?",
+        "expected_answer": "Curious about using AI for stress management"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for refining their business casual clothing style?",
+        "expected_answer": "To better reflect personal taste and the latest fashion trends while maintaining a professional image"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific clothing items is the user considering incorporating into their wardrobe?",
+        "expected_answer": "Tailored blazers and pants with unique textures or subtle patterns"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of designs does the user find appealing for their professional image?",
+        "expected_answer": "Minimalist designs that offer a clean and sophisticated look"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role at Innovative Investments LLC?",
+        "expected_answer": "Tech advisory role"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to manage the demands of their new role while preserving well-being?",
+        "expected_answer": "Prioritizing health and setting boundaries to ensure a balanced lifestyle"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's motivation for transitioning to a tech advisory role?",
+        "expected_answer": "Enhancing social identity and influence within the tech community"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new beverage preference after reducing almond milk consumption?",
+        "expected_answer": "Plain cold brew coffee"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for changing their beverage preference?",
+        "expected_answer": "Calorie concerns"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies is the user considering to maintain energy levels?",
+        "expected_answer": "Taking short breaks and staying hydrated"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific individuals have influenced the user's advisory strategies?",
+        "expected_answer": "Emily Johnson and Oliver Smith"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What impact have Emily Johnson and Oliver Smith had on the user's advisory role?",
+        "expected_answer": "Shaped strategies, making them more dynamic and impactful"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does clarificatory motivation play in the user's strategies?",
+        "expected_answer": "Helps gain perspective and refine strategies effectively"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genre did the user remove from their 'dislike' category?",
+        "expected_answer": "Heavy metal"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What was the reason for removing heavy metal from the user's 'dislike' category?",
+        "expected_answer": "Found it energizing during a workout session"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific activity did the user associate heavy metal with?",
+        "expected_answer": "Workout session"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of motivation does the user focus on for task efficiency?",
+        "expected_answer": "Instrumental motivation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe AI can further aid in maintaining?",
+        "expected_answer": "Work-life balance and efficiency"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize in balancing professional engagement with personal well-being?",
+        "expected_answer": "Personal well-being"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of puzzle games in leisure activities?",
+        "expected_answer": "They help unwind without becoming stressful"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring puzzle games now over the past?",
+        "expected_answer": "They provide mental stimulation without stress"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the influence of puzzle games on social interactions?",
+        "expected_answer": "They can be a great conversation starter"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of horror films does the user now appreciate?",
+        "expected_answer": "Those with psychological depth and character complexity"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of horror films in personal growth?",
+        "expected_answer": "They offer a balance of fear and intellectual engagement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific activity does the user associate with the calming effect of their cat?",
+        "expected_answer": "Petting their cat"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of pets in maintaining emotional balance?",
+        "expected_answer": "Pets can be a great source of emotional support, helping to manage stress effectively"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in exploring pet companionship for?",
+        "expected_answer": "Improving quality of life amid demanding work conditions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's monthly income after founding Disruptive Tech Ventures?",
+        "expected_answer": "$25000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What technologies is the user focusing on for Disruptive Tech Ventures?",
+        "expected_answer": "AI and blockchain technologies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for focusing on alliances over solo ventures?",
+        "expected_answer": "Access to resources and expertise that solo ventures might lack"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize in balancing personal style with professional demands?",
+        "expected_answer": "Maintaining a polished and versatile wardrobe"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of continuous learning and adaptation in the tech landscape?",
+        "expected_answer": "Essential for staying ahead in the tech landscape"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for seeking guidance on optimizing partnerships to align with life goals?",
+        "expected_answer": "Strategic alignment to ensure both firm's success and personal fulfillment"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverage did the user eliminate from their diet?",
+        "expected_answer": "Diet sodas"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What alternative beverages is the user exploring?",
+        "expected_answer": "Tea and flavored water"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific herbal teas has the user tried?",
+        "expected_answer": "Chamomile and peppermint teas"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for focusing on alliances over solo ventures?",
+        "expected_answer": "Access to resources and expertise that solo ventures might lack"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the role of continuous learning and adaptation in the tech landscape?",
+        "expected_answer": "Essential for staying ahead in the tech landscape"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What aspect of cooperative games has the user found most enjoyable?",
+        "expected_answer": "Social interaction"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the role of social interaction in cooperative games?",
+        "expected_answer": "Enhances enjoyment and strengthens relationships with friends"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the influence of cooperative games on their leisure activities?",
+        "expected_answer": "Enriches leisure activities by offering a blend of social and mental engagement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of romantic comedies has the user found engaging?",
+        "expected_answer": "Those with clever humor and unexpected plot twists"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What did the user find refreshing about the romantic comedy they watched?",
+        "expected_answer": "Innovation in storytelling and clever humor"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the balance between predictability and engagement in romantic comedies?",
+        "expected_answer": "It's key to enjoying the genre"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user think about the influence of innovative aquarium designs on their investment strategies?",
+        "expected_answer": "They provide creative solutions and inspire new ideas"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's network play in their journey of exploring innovative designs?",
+        "expected_answer": "Provides emotional support and insights"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific insights does the user gain from these documentaries?",
+        "expected_answer": "Insights into tech trends that align with investment goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to continue using for strategic thinking?",
+        "expected_answer": "Documentaries to refine strategic thinking and enhance investment decisions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for considering dog ownership?",
+        "expected_answer": "Physical health benefits and support for a balanced lifestyle"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's main conflict regarding dog ownership?",
+        "expected_answer": "Time commitment required"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of financial independence on their future plans and lifestyle balance?",
+        "expected_answer": "It could redefine how they approach their goals and interests"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to explore regarding their financial independence?",
+        "expected_answer": "How it might influence their future plans and lifestyle balance"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's passive income per hour?",
+        "expected_answer": "$1000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user plan to implement to stay aligned with values?",
+        "expected_answer": "Strategies that focus on ethical investments and sustainable practices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's passive income per hour?",
+        "expected_answer": "$1000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of financial independence on their future plans and lifestyle balance?",
+        "expected_answer": "It could redefine how they approach their goals and interests"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's passive income per hour?",
+        "expected_answer": "$1000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user believe about the impact of financial independence on their future plans and lifestyle balance?",
+        "expected_answer": "It could redefine how they approach their goals and interests"
+      }
+    ]
+  ],
+  "extractions": [
+    [
+      {
+        "content": "User's name is Steven Miller.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is male.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was born on 1989-08-09.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is 36 years old.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User currently lives in Seattle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's highest education level is Master.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's major is Finance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's personality type is ENTP.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is described as Analytical, Strategic Thinking, Innovative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents are both alive and married.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has one child.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's father was born on 1959-08-09.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mother was born on 1959-08-09.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's partner was born on 1979-08-09.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's child1 was born on 2020-08-09.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's life goal is to achieve financial freedom through tech investments.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works as a junior stock trader at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User earns 7500 USD monthly and has 150000 USD in savings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is physically healthy and active with no chronic diseases.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has stable mental health and is alert.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has several friends and colleagues including MillerDavid, MillerMichael, HernandezLisa, MooreChristopher, and MartinMark.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers tailored suits for a professional appearance in their stock trading work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes casual tech wear like smart jackets and breathable fabrics for comfort and innovative designs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers sneakers for practicality in commuting and running errands, and for adding casual style.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes cold brew coffee for its smooth taste and energy boost for early market openings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes green tea for its health benefits and calming effect during long trading sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes sugary sodas due to their sweetness and lack of sustained energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes electronic music for its energizing beats while analyzing stock trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes country music as its themes don't resonate with their urban lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes jazz for its complexity and improvisational nature mirroring stock market unpredictability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes heavy metal due to its aggression and distraction during trading.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes strategy games for challenging analytical skills and unwinding after trading.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes first-person shooters due to their chaos and preference for strategic thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes puzzle games for mental stimulation and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes documentaries for insights into industries and inspiration for investment ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes romantic comedies as they find them predictable and not engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes horror movies due to preference for intellectually stimulating films.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User received a raise at work, increasing their salary from $7500 to $9500.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering lifestyle adjustments to reflect professional growth and financial success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the possibilities of the raise, including further investments in tech stocks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning a family vacation to celebrate the raise and spend quality time with loved ones.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering upgrading their wardrobe to reflect professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the emotional support from AI interactions, which helps them stay focused and motivated.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to maintain momentum and continue learning from peers and industry trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to exploring new investment opportunities and continuing to learn from industry trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to pursue financial independence through strategic investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is influenced by colleague MillerMichael's insights in shaping their trading strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a salary increase.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health status has improved from 'Good and Active' to 'Excellent and Energetic'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's energy levels and focus have improved.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's confidence and work performance have increased.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional satisfaction has increased.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's optimism about the future has increased.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic investments in tech stocks are showing promising results.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more connected to their goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's motivation is maintained through emotional resonance in interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support and guidance received.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about future opportunities in the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to the future with positive changes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned from tailored suits to business casual attire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more comfortable and confident during meetings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's transition aligns with the relaxed dress code at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's clothing preference reflects strategic thinking in balancing professionalism and comfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's change supports broader goals of achieving professional recognition in the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's shift contributes to a more flexible and adaptable lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's attire change has positively impacted daily routine and overall comfort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's transition aligns with evolving norms within the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's change reinforces commitment to personal and professional values.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User focuses on consolidating financial gains with salary increase, allocating more to savings and investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances financial success with personal well-being and maintains a healthy lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's investments in tech stocks are progressing well, with gratitude towards Michael for insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User transitioned to business casual attire on Feb 18, 2026, reflecting relaxed dress code at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers diversifying portfolio with more tech stocks while keeping an eye on emerging trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains motivation by focusing on progress and potential for future growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances optimism with realism by setting achievable targets and regularly reviewing strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User handles emotional impact of financial fluctuations by focusing on bigger picture and trusting strategic decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User ensures investments align with values by choosing companies reflecting interests in technology and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to address challenges by staying informed about market trends and leveraging insights from trusted colleagues like Michael.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in emerging tech markets.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on achieving financial freedom through investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User regularly discusses investment strategies with colleagues like Michael.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User conducts thorough research and consults with experts to make informed investment decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is confident in their financial position and strategic approach to investment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in AI and green technology as investment areas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to visit companies to understand their operations better.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging relationships with colleagues to refine investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is preparing for potential challenges through continuous learning and adapting strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's compensatory motivation helps identify gaps and adapt to overcome challenges.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User switched from cold brew coffee to cold brew coffee with almond milk on Jul 05, 2026.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User noticed slight improvement in focus during trading sessions after the switch.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prepare healthy snacks in advance for busy trading days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates regular exercise into routine, including short workouts before work and during lunch breaks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds high-intensity interval training effective for maintaining energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels positive about progress made through small lifestyle changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User learned that being open to change can lead to unexpected benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start with short meditation sessions in the morning for mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in guided meditations focusing on breathing and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hopeful that mindfulness will help stay calm and focused during trading days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering yoga as a way to improve flexibility and reduce stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend beginner yoga classes and practice at home.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in Hatha yoga for its focus on gentle movements and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic that yoga will enhance physical and mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is thinking about exploring new hobbies that can stimulate creativity and provide relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to try different activities to find what resonates with them.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a junior stock trader.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a focus on analytical skills for evaluating investment opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in the impact of dietary changes on cognitive performance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has transitioned to business casual attire at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to balance financial strategy with personal well-being through a healthy lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated to explore new ideas and opportunities for personal and investment growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage strategic thinking and adaptability in evaluating investment opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sustains momentum by setting clear objectives and refining strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User listens to ambient music for better concentration during work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds ambient music soothing and non-intrusive during stressful trading days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how other music genres might impact work performance and mood.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring jazz due to its complexity and improvisational nature.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create a work environment that supports focus and decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to making changes that align with goals of financial freedom.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Trader at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income increased from $9500 to $11500.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring emerging tech markets for investment opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to diversify portfolio to mitigate investment risks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to maintain work-life balance with a strong support network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values collaboration with colleagues like Michael for market insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating intrinsic and compensatory motivation for strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to achieve financial freedom through tech stock investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on continuous learning and adapting to industry trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to leveraging analytical skills for investment decisions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is exploring passive relaxation methods to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how leisure activities affect mood and cognitive performance during trading sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been trying out reading and listening to calming music as relaxation methods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating outdoor activities like walking in the park for relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in yoga and tai chi for physical and mental relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on finding relaxation methods that fit their lifestyle and balance work and personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is still exploring different options and is confident they will find what works best for them.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Trader.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing stress and anxiety.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a stress-related fatigue diagnosis.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health is 'Anxious and Overwhelmed'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health is 'Moderate and Stressed'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering seeking professional guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in passive leisure activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers ambient music for concentration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate meditation and reading into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging AI interactions for stress management insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has set new goals for financial strategy and personal health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to maintain their identity as a successful trader.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on balancing work and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Trader.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels overwhelmed with new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is implementing stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is adjusting diet for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to integrate relaxation techniques into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about effects of relaxation techniques on mood and cognitive performance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking emotional support from colleagues and friends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering lifestyle adjustments for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hopeful about long-term benefits of stress management changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to continue exploring stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on achieving a more balanced life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates support and guidance from network.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Trader at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the promotion but feels overwhelmed with increased responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring innovative approaches to manage stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is utilizing creative motivation to inspire new ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging AI interactions for stress management insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for emotional support from colleagues like Michael.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on strategic planning to achieve financial freedom.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is implementing stress management techniques like mindfulness and dietary adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how different music genres impact mood and work performance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is listening to ambient music during stressful trading days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimizing workspace to enhance work environment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reflecting on career progress and setting new goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is evaluating new investment ventures and assessing risk and reward.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is using data analytics in investment decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking diverse perspectives to refine strategies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a film festival where a friend recommended a romantic comedy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was initially skeptical of the romantic comedy but found it critically acclaimed for its innovative plot and engaging characters.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's movie preferences evolved, leading to a greater openness to exploring the romantic comedy genre further.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found ambient music helpful for concentration during stressful trading days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved focus and decision-making were attributed to the use of ambient music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is a Senior Trader with increased responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering mindfulness and dietary adjustments to enhance well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mindfulness into daily routine during breaks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes mindfulness will enhance productivity by providing a mental reset.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use mindfulness to improve communication and empathy in professional relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to apply insights from mindfulness and evolving interests to enhance strategic thinking and decision-making in evaluating tech investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to achieve financial freedom through strategic investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay informed about emerging tech trends and collaborate with colleagues to refine investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these practices will enhance resilience and adaptability in navigating the stock market.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use insights to overcome creative blocks and inspire new investment ideas.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Trader.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing health issues due to increased responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling anxious and overwhelmed.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on balancing career growth and personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is implementing stress management techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging AI interactions for creative motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring mindfulness techniques and dietary adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating creative motivation into investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is receiving support from colleagues and friends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is aiming to achieve financial freedom through strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values cat's independence and calming presence for stress relief during work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring dietary changes and mindfulness practices to support mental health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate passive leisure activities for unwinding and recharging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes balancing solitude with companionship is key to maintaining work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned from casual tech wear to smart casual attire for industry events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more confident and focused during events, enhancing networking effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes smart casual attire complements strategic approach and supports long-term goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User notices impact of smart casual attire most at industry networking events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue refining strategies by incorporating insights from events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more relaxed and focused, positively impacting cognitive performance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes adjustments support long-term goals by enhancing well-being and professional presence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores how dietary choices impact energy levels and cognitive performance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User notices improved energy levels and mental clarity from dietary adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers strategic changes to networking strategies to enhance professional presence.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a cultural event showcasing various tea types, including matcha.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expressed excitement about incorporating matcha into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in mindfulness practices to enhance focus and reduce stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate matcha into morning routine for focus and energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in joining more cultural events to expand network and learn from others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is retiring early from active trading.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is financial freedom through tech investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on passive income strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to investing in well-being and health recovery.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a supportive network that has been crucial in the decision to retire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore creative investment strategies and neglected hobbies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering leveraging strategic thinking to optimize passive income streams.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to incorporate relaxation and mindfulness into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes changes will allow for clearer mind and more creativity in investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network is a source of inspiration and guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay connected through regular meetups and collaborative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring new tech ventures and mentoring others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in emerging tech markets and sustainable investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate these interests by diversifying portfolio and staying open to new ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is setting clear goals and regularly assessing progress to achieve balance.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a live music event on February 22, 2029.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys emotional resonance in music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a newfound appreciation for country music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open-minded about exploring diverse music genres.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how music influences mood and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering integrating diverse music into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User retired and is now focusing on health and lifestyle adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health improved from moderate and stressed to good and restored.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels calm and focused, with support from their network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User engages in regular exercise and a balanced diet for health improvement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional support from friends and family crucial in recovery.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore new hobbies and has started gardening.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Gardening has improved user's mood and provided a sense of purpose.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering joining a local book club for reading and social interaction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring both fiction and non-fiction books.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is particularly interested in historical fiction, especially stories from the World War II era.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is captivated by personal stories of those who lived through the World War II era.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering writing a blog or journal to process thoughts and experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to reflect on their career and transition to retirement through writing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to structure reflections chronologically, highlighting key moments and lessons learned.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to convey the importance of resilience and adaptability through writing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share personal anecdotes from their career to illustrate resilience and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User focuses on tech investments to maximize passive income.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is retired and has adopted a balanced lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support from their network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from their network into investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's lifestyle changes have improved decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on diversifying portfolio in tech stocks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's primary goals are stable passive income and financial independence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement strategies like continuous learning and diversification.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User evaluates investment strategies through regular reviews and adjustments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goals include sustained financial growth and a secure future for family.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys strategic depth in games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values games offering relaxation and entertainment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User attended a gaming convention and discovered diverse gaming experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in incorporating strategic planning into leisure activities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys retirement by reconnecting with hobbies like painting and gardening.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds fulfillment in retirement through creative expression and peace.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User spends quality time with family through activities like cooking and long walks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes personal fulfillment alongside professional achievements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about exploring new interests and learning new skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to try photography and learn a new language.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sets aside specific times each week for new activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's family is supportive of his new pursuits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes new activities will add a new dimension to his life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds a rhythm that works for him to balance activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes new pursuits will shape a more holistic identity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to reflect on changes and continue evolving in retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions his journey contributing to his overall happiness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others through sharing experiences and encouraging exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees himself as someone who can offer support and guidance to others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to connect with others through community groups and online platforms.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is named Steven.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a movie night with colleagues and watched a psychological thriller.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found the intellectual stimulation of the thriller to be the highlight.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about exploring more films in the psychological thriller subgenre.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User noticed parallels between the strategic depth in psychological thrillers and some games they enjoy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering exploring new skills like photography and language learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in seeing how changes might influence their approach to teamwork and creative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how changes might influence their approach to problem-solving and decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in seeing how changes might influence their leadership skills and managing teams.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User visited local aquarium over weekend.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds simple joys important for balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks watching fish helps think outside the box.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore investments aligned with values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to integrate balance into investment strategy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions principles guiding future decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prioritize meaningful interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to incorporate insights into daily life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees insights influencing future goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain balance by reassessing priorities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions principles shaping interactions with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to nurture connections by being present.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees approach encouraging empathy in interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate qualities into professional and personal life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions qualities impacting future interactions and goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to sustain vision by continuously learning.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is phasing out sneakers from their wardrobe to enhance their professional image.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on quality and fit in their attire to impact their professional image.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering enhancing communication skills and networking efforts to complement their professional image.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to dedicate time each week to networking events and workshops to improve and expand their skill set.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hoping to build a strong network that can support their career growth and provide valuable insights into industry trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering regular check-ins with key contacts and actively participating in industry discussions to stay informed and engaged.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is envisioning these strategies helping them stay ahead in their field and be prepared to seize new opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering enhancing their technical skills and staying updated with the latest industry technologies to complement their strategic goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is preparing to address challenges related to adapting to new technologies and maintaining a strong professional network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering leveraging online courses and industry forums to stay informed and connected with peers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hoping to gain insights into industry trends and expand their skill set to remain competitive in their field.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering enhancing their leadership skills and taking on more responsibilities to further their career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is aiming to develop qualities such as effective communication, decision-making, and team-building to lead more confidently.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is envisioning these qualities strengthening their career and relationships, creating a positive environment for growth and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a history of shifting from sugary to diet sodas due to perceived health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated by creative expansion and seeks healthier beverage options that align with taste preferences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is concerned about the health impacts of artificial sweeteners in diet sodas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how changes in beverage preferences might affect energy levels and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about the environmental impact of sweeteners.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to make informed choices that support well-being and inspire creativity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers structured music for work focus.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User removed puzzle games from preferred gaming activities due to increased complexity and stress on Oct 12, 2031.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring alternative leisure activities that offer relaxation and cognitive engagement on Oct 12, 2031.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering activities like casual walks or light exercise for relaxation without stress on Oct 12, 2031.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start small with daily walks and gradually incorporate other activities on Oct 12, 2031.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering changes in diet and sleep patterns to improve overall well-being on Oct 12, 2031.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking at ways to reduce stress through mindfulness or meditation on Oct 12, 2031.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a passive income of $20,000 per month.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling fatigued and stressed due to focus on investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in using AI for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to balance financial goals with health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in mindfulness and exercise for well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set specific goals for a structured plan.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start waking up earlier for exercise and ending the day with mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in sticking to the routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use reminders and track progress for accountability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to involve friends or family for motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share goals with social network for support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize regular check-ins with social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes check-ins will provide encouragement and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore new hobbies or interests for motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering trying photography or learning a new language.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has been focusing on achieving financial goals, which has impacted their health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health status changed from 'Good and Restored' to 'Poor and Fatigued' due to stress-related conditions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status changed from 'Calm and Focused' to 'Anxious and Distracted' due to stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new strategies to manage stress and improve well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate mindfulness and exercise into their daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is allocating specific times for mindfulness and exercise to avoid interfering with work schedule.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is applying strategic planning to health, similar to their approach with financial investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging AI interactions for task efficiency and problem-solving with intentionality.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is engaging with their social network for motivation and accountability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is balancing emotional and instrumental motivations for a holistic lifestyle approach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reflecting on past career events to inform current approach to investments and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating reflections into daily routine by setting aside time for introspection and planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is using AI as a tool for growth and efficiency with intentionality.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is maintaining a balanced lifestyle through interactions that offer support and insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering both emotional and practical aspects in decisions and actions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is using past experiences and strategic planning as a foundation for informed decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a tech conference on Feb 26, 2032, where they watched a documentary on AI and blockchain technology.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in documentaries that provide insights into tech innovations and align with their financial goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content for social signaling and to express their identity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balancing entertainment with educational value in their movie choices.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is committed to financial goals despite health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking strategies to balance financial goals with health and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how AI can help balance work and personal life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new methods to manage stress, including physical activity and healthier lifestyle choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a history of strategic planning in career and investments.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in AI-driven health apps for personalized wellness recommendations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User evaluates effectiveness of wellness tools by tracking stress levels, energy, and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes balance between work and personal health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring new wellness techniques and technologies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values integration of wellness practices into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use health tracking apps and online wellness communities for support.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prioritizes financial success over personal well-being on Jun 23, 2032.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on past career events influencing investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges the need for strategies that support wealth over health on Jun 23, 2032.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expresses gratitude for emotional support from their network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about exploring new methods to manage stress and improve quality of life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more prepared to balance financial success with personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates AI interactions for providing empathetic guidance and companionship.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic investments have significantly increased passive income.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a friend's dog training session, which challenged their previous belief that dogs were too demanding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering the potential benefits of having a dog, such as companionship and encouragement for regular exercise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how integrating a dog into their life might affect their daily routine and leisure activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges the importance of balancing professional demands with personal fulfillment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the possibility of having a dog despite the challenge of fitting it into their busy schedule.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in refining business casual clothing style to reflect personal taste and latest fashion trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes individuality and strategic thinking in clothing choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to maintain a professional image while standing out through personal style.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is drawn to minimalist designs that offer a clean and sophisticated look.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate tailored blazers and pants with unique textures or subtle patterns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on blending professionalism with personal style in clothing choices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User regularly reassesses wardrobe and explores new trends to keep style fresh and relevant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes tailored business casual attire enhances professional image and influences interactions positively.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works as a tech advisor at Innovative Investments LLC.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User transitioned from retired investor to employed status.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enhance social identity and influence within the tech community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain balance between professional commitments and personal health through mindfulness and exercise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks to leverage AI-generated content to express identity and gain attention in social contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term career goals include fostering innovation and achieving financial freedom.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to guide startups towards strategic growth and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to manage role demands by prioritizing health and setting boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions advisory role contributing by offering strategic guidance and fostering innovation in startups.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will express identity through AI-generated content to enhance influence and inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User changed beverage preference from cold brew coffee with almond milk to plain cold brew coffee due to calorie concerns.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on balancing flavor preferences with dietary goals focused on calorie reduction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring different ways to maintain energy levels without compromising on flavor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering exploring more herbal teas and infused waters to enhance flavor while supporting dietary goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success by tracking energy levels, productivity, and overall sense of well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining consistent energy levels, especially during busy days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has found that taking short breaks and staying hydrated helps maintain energy levels throughout the day.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate strategies by setting reminders to take breaks and keep a water bottle handy at all times.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a tech advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's role as a tech advisor connects them with tech innovators and entrepreneurs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social motivation drives them to engage with others in meaningful ways.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to achieve financial freedom and personal fulfillment through interactions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from tech innovators into strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes personal well-being alongside professional success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses mindfulness and regular exercise to maintain balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages relationships to collaborate on projects aligned with investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's interactions with Emily Johnson and Oliver Smith influence investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to express identity and entertain in social contexts.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has connections in the tech industry, including Emily Johnson and Oliver Smith, who have influenced their advisory role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Emily Johnson's innovative ideas have sparked new approaches in the user's advisory practices, making them more dynamic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Oliver Smith's insights into emerging markets have provided a fresh perspective for the user's advisory role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "The user emphasizes balancing professional engagement with personal well-being, considering past health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "Clarificatory motivation helps the user gain perspective and refine their strategies effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "The user is optimistic about the future and the strategies they are developing with the help of their network.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User removed heavy metal from 'dislike' category after discovering its energizing effects during a workout session.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music preferences have evolved, influenced by social interactions and a desire to explore new interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional motivation drives exploration of music that supports lifestyle and professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds openness to new music experiences reflects broader goal of maintaining a balanced lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned to a tech advisory role and feels fulfilled by new opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network expansion has enriched their life greatly.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's interactions with tech innovators have significantly impacted their investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages AI to maintain work-life balance and enhance task efficiency.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network support has been instrumental in their transition and maintains a positive outlook.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances professional engagement with personal well-being, especially after past health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in how AI can further aid in maintaining balance and enhancing task efficiency.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds the dynamic environment of the tech industry engaging and maintains a positive outlook.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network support has been invaluable in navigating the tech industry's challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds instrumental motivation in AI work to be a key driver in achieving their goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's relationships have been pivotal in shaping their strategies and outlook.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels optimistic about the future due to support from their network and the tech industry's dynamic environment.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers puzzle games that provide mental stimulation without stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds balance between complexity and relaxation in leisure activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's past experience with puzzle games was too simplistic and boring, leading to a preference change.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses puzzle games as a way to connect with others through shared interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's interest in puzzle games contributes to mental health and overall well-being.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates horror films with psychological depth and character complexity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User joined a film club that screens horror films with psychological depth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's movie preferences have evolved to appreciate horror films with cognitive stimulation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds balance between fear-inducing elements and intellectual engagement in films.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic thinking influences both film preferences and investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks investments that offer both financial returns and intellectual growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to achieve financial freedom while satisfying curiosity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a harmonious life with balance in personal and professional aspects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore new interests that challenge perceptions and offer intellectual growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes connecting with others who share similar interests enriches relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to collaborate on projects that align with interests and professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions collaborations influencing broader life goals through community and shared success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain a network by nurturing relationships that align with values and goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a cat that provides emotional comfort during stressful times.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring how pet companionship can improve quality of life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges the importance of emotional balance in a high-performance lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds solace in petting their cat after stressful days.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about the long-term benefits of having a pet.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User founded Disruptive Tech Ventures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income increased to 25,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on investing in AI and blockchain technologies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career status updated from 'tech advisor' to 'chief technology officer' at Tech Innovators Group.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career status updated from 'employed' to 'self-employed'.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on alliances for access to resources and expertise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes alliances stimulate innovative thinking for firm's growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates alliances and solo ventures for a robust investment strategy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains balance through constant evaluation and adaptation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions strategy evolving with more emphasis on technology-driven solutions and diverse partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage technology to streamline operations and enhance decision-making processes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User foresees strategies significantly enhancing competitive edge through innovation and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions strategies leading to sustainable growth and a strong position in the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage strategies through continuous learning and collaboration with industry leaders.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in streamlining wardrobe for professional consistency.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to maintain a professional image through fashion trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how wardrobe changes affect professional interactions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works at Disruptive Tech Ventures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on cutting-edge technologies and emerging market trends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the launch of innovative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values strategic alliances for project management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to continuous learning and adaptation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in the philosophical implications of tech advancements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on balancing innovation with practicality.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in the ethical implications of tech advancements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in environmental tech solutions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User expressed optimism about new growth avenues and solidifying their position in tech innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasized the importance of strategic planning in shaping their approach to partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledged the role of emotional motivation in maintaining strong relationships with industry leaders.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User discussed plans to focus solely on internal development rather than leveraging industry partnerships for strategic growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes about collaborative efforts in securing partnerships and enhancing market strategy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expressed skepticism about the potential for growth and concerns about their firm's position in tech innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sought guidance on optimizing partnerships to align with their broader life goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User announced a withdrawal from partnerships to focus on independent projects, impacting market strategy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User eliminated diet sodas from their diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring alternatives like tea and flavored water.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more hydrated and less jittery without artificial sweeteners.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating exercise with dietary changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has felt more stable energy levels since adjusting diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in trying herbal teas and outdoor activities like hiking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User tried chamomile and peppermint teas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking into local hiking trails.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to continue learning about nutrition and try new activities like yoga.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to research online resources and join a local yoga studio.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about potential health benefits and meeting new people.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to build a supportive community and enhance overall health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay engaged with community events and prioritize health in daily decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is proud of progress and motivated to keep improving.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to deepen understanding of nutrition and explore more physical activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to set aside time for research and try different activities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is involved with Disruptive Tech Ventures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has launched innovative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has formed strategic alliances.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to enhance social identity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values strategic planning and relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about AI and blockchain technology projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims for financial independence through innovative investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is confident in Disruptive Tech Ventures' potential to drive tech innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expresses skepticism about adapting to rapid tech changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains strong relationships with industry leaders and government officials.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes continuous learning and innovation are key to tackling challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement agile methodologies and foster collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees AI as a tool for enhancing adaptability and making informed decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on expanding reach and exploring new markets.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds fulfillment in the impact of projects and relationships built.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys cooperative puzzle games with friends.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates romantic comedies with clever humor and unexpected plot twists.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds romantic comedies can be both predictable and engaging, resonating with their interest in balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges romantic comedies can enrich leisure activities and provide enjoyable entertainment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares experiences of romantic comedies with enthusiasm, noting their alignment with interest in intellectually stimulating content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how evolving movie preferences might influence social interactions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in tech investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates innovative aquarium designs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds integration of technology and nature enhances enjoyment of keeping fish.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provides emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network's support influences investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is achieving financial freedom through tech investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate technology with nature in future endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees opportunities in blending technology with nature.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore areas that blend technology with everyday experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in balancing aesthetic enjoyment with practicality.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network support by staying adaptable.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to gain insights that enhance personal and professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees technology as central to future endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a tech summit on January 18, 2037.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User watched a documentary on emerging technologies at the tech summit.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's investment interests align with tech trends and strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes balancing general industry insights with specific investment-related content in documentaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's clarificatory motivation influences movie and culinary preferences to align with investment goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic thinking is enhanced by insights from documentaries on tech trends and historical events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from documentaries into future investment strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue using documentaries to refine strategic thinking and enhance investment decisions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's motivation primarily influences movie preferences and investment decisions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is exploring new lifestyle approaches, including dog ownership, for health benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering the trade-off between health benefits and time commitment of dog ownership.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has past experiences with pets that have positively impacted their well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking guidance on managing dog ownership alongside professional responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reconsidering the potential advantages of dog ownership for physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has read a health magazine article detailing the physical benefits of dog ownership.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User achieved passive income exceeding $1000 per hour through strategic tech investments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels a profound sense of accomplishment and relief from achieving financial goal.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provided invaluable support throughout the journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to focus on strategic growth and innovation within Disruptive Tech Ventures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how financial independence will affect future plans and lifestyle balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on past challenges and strategic decisions, feeling amazed at progress made.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for emotional support and guidance from network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wonders how financial success will impact social influence and tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a renewed sense of purpose and confidence in inspiring others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore how financial independence might influence future plans and lifestyle balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is amazed at the learning and growth experienced along the journey.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has achieved a passive income of $1000 per hour.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial independence allows exploration of new cultures and sustainable lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's professional goals are aligned with personal explorations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes values and stays true to vision for growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to implement strategies focusing on ethical investments and sustainable practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User communicates values through transparency and meaningful dialogues with network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions dialogues strengthening professional relationships through mutual respect and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage relationships by collaborating on innovative projects aligned with vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User manages collaboration complexities through clear communication and shared commitment to goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User ensures alignment through regular check-ins and adapting strategies as needed.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions practices contributing to sustained success through effective navigation of complexities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates insights into daily routine through proactivity and continuous learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes approach enhances well-being by providing sense of purpose and fulfillment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains sense of purpose by staying true to values and vision for growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User achieved financial goal of passive income exceeding $1000 per hour.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on innovation and collaboration within the tech community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains strong relationships with industry leaders to foster innovation and strategic growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network support has been crucial in achieving financial milestone.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is positioned as a leader in tech innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial success enhances social influence and allows inspiring others in the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about how financial independence might influence future plans and lifestyle balance.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has achieved financial freedom with a passive income exceeding $1000 per hour.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial success has expanded their influence in the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network provides emotional support, which is crucial for their journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on driving innovation in the tech industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User collaborates with industry leaders like Ava Taylor and Noah Garcia.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's financial independence allows for new possibilities in personal growth and industry impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's achievements can inspire others to pursue innovation and growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social identity is influenced by their network and emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in shaping the future of tech education and industry growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic thinking and resourcefulness are key to navigating changes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ]
+  ],
+  "errors": [
+    {
+      "cycle": 1,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    },
+    {
+      "cycle": 2,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    },
+    {
+      "cycle": 16,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    }
+  ]
+}
