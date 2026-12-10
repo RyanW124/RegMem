@@ -1,0 +1,4741 @@
+{
+  "config": {
+    "uuid": "ed9b924b-6bc0-67f9-67a1-a36401dd1782",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "probes_per_session": 3,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "2337f3d86e5bcc74b35440f04628ee65b5973990432dc1b25b838928e144e20a",
+    "5c0fa3312b8da45398de5cac63edc72dc1c3bb3d6a76c6b5264cf3a3cc34de47",
+    "3fd3fd6efa85813cc068cb744de0dbe1463cbf4dbfd9e768ea81016c73cfe63a",
+    "015ca4aafff6cbc000b818a4f5d36aa0251ae0d88ae2885af9e49341c729fc8f",
+    "cde279eed26c2f25eb963f200533e469134c6ba93be7b0f58ff2607b4762245b",
+    "ab139ce4dd73f21670374aefb10beb52f4b6eec676c0cc0f01c9f1e17a8277cc",
+    "1756762dc83a391c7c3c1f1424cc6b1c780a96ab3c0548d457b55c2dd78417f5",
+    "3a46138ba0569ef288e70e5cf86b61d89c5640a2e5ef051cbdcdceb7f128c3a0",
+    "a527054631202ea4f2f53e6a3346ab112156ff01f364946de193ae314172eb58",
+    "214a45dee3e1104bc6fc04e45b045d4d4606cdf4eeb2557ba79cf140fbe2b123",
+    "f9817f5d607f9eaaad777f68218852696f6e8f913fbc87893153e447feea9565",
+    "a443f9fdac40de0f0ced9ccd5b274fa366a81dea102b9d3f607ad71a71ea275e",
+    "0759510a2392f81c6683a3091e7354050bfa9c57db95f0860633d9a0b42bd248",
+    "41b971aad0ce77ecf435452a3147d8ec55dd89e880fa82f84a5742eae81c26bf",
+    "b945a8568e14fddbb7477088a8d486500d1c3705bb2c509428d47412bedd8f75",
+    "035dfafcebe23b430d54628cd52709cc4caf98d15cf9ea8cf673b25f2990eb85",
+    "dcb4f3847c88a35f1f5ade7a4c9746953914feb54ea5f37f402242f08ef0e4d2",
+    "5402b4e2b06d6b81bcf61bc4c71e52180f4dc216fb81fbfb09582026e2c82be7",
+    "35b2f859ad1f27de2c75cf73783aac5bdff6cf666e56109b5ddc5f12a59b31e5",
+    "663ae3f0d7ff883dcccd587ad173e9528e252ccc68bd2e914e2a14362169bcd4",
+    "5f6e33ccefdf92d71a56091e6b649ff1ac519f9089d8c776e4ab8a2915206097",
+    "b7bc175f8e9703872a07a7d82884c1147b294229c40db045cc99bf1f5fb46a3a",
+    "f15c03d133093c4575ae716367a59aca7a0afe027989cb453d9fbe48fab96925",
+    "154a4fb6e94bb1305972a84e6eb9286ea6aa4690fcd7de6349a02297d505f438",
+    "fe78ff7dfaa76853b6373a15f79fb217fccda13d41be751eaaea61f3aa651f38",
+    "8542fca3043fbf1dce4d6d3194d9bbc2a627beb64a320ccd835594b15734305c",
+    "8bab6bf1dbea2a2802705bfb700b23b11f585239e0193f9cfbcff415ea468f9e",
+    "4e8cad9d2e4f84ae7d5655ef6fab8b429d842933e7b11f71e2cd4f2aeb953eec",
+    "1b2db30a9f5858f3bd65d8fd70152cdb2b417fc3742841d8016fedf66422b2bc",
+    "1959ca854f95669cbd03dd05a6132cba1d7386b02bdaad8780ade999f141dcff",
+    "6e469c3e9da274fc2495b53cd047cb7dfbb483aeb148cd33bf2d4726898c8273",
+    "2bb0c275cfb633fcd1b64aceac66890f3bdbf8ff1515a935358cbcbbe4ac8347",
+    "0b2b5c64bf6ee0a3b847dc85f928a3dc906ab024be811c651a1fc18986feac26",
+    "85b7735c5bfa87c87d25346a2d5ab8b97fdac738d38e004ec8c1ce3b55f7e312",
+    "6c2d2ffdd115119a15cab30a7b84241f1993e15a4b38259c1311fcbcf0cb6053",
+    "c3123181c8f40d6195b1dc48047421c4760f54fcffdfa7473f5d82d9af60bffe",
+    "f77009cbdc1f4d21e0fb794cb47697bf689d2b561c13b07cbf348db259595023",
+    "5756998394d4804ea40c6b864b013713e62fb645c9bcc11898fcb8508b89af5e",
+    "605f4457f6aad6bb68bf9e444f7c50514619ec71cd61495f4fa7fee5ddfc021d",
+    "288d9f0d6c0c324659575b449d8e20e246c30d66f40df4f43a44beb211b4cf16",
+    "5b572c2025599ad05d99c1fc6b9c2a001510f440219d39d29c31c57914ea69eb",
+    "c0cf04ab8429b3b75dfed16302b37515f20a78c0c6b4203d7ffa8c29131bf375",
+    "9fca79a5cddbd5c9faa670b12817e90fba34d020814929219753ffcbe489c524",
+    "74f7f5468631f0d0c253228ba511e5a724fbe88c2cd72dea655ecfe5e0880e01",
+    "f9ef189f7d3224600cce749585ac9d9f42c18b9cb76c2e5d7e897dd9f90eeb72",
+    "b09debc59cc7449e65f658f458d2fa8e7500760e1e6e3cc168041444baee0cd1",
+    "9345351da26f55c84a64f6e594987e33fa4edfc317941c11e18dd1ca5316a1aa",
+    "f94d6167d8d8fb1c6aca3a6d129406d66bece75f1aad48c2c2a4b3f01bd7cb8b",
+    "bf1fa93e5bfbeaceb7a6add00e8f7bc0fe0ffe584b0865be37bf00cb5a6a7f4a",
+    "400271b3e9914c93d8a66c33292804712d83736b1f979d37e7dd6894273af2dd",
+    "f1b948887c3e92afe5d8044c0fa3619bb4b581d1756ba4daa29eb78dad977c2d",
+    "2e01124e6e6f580cebccfde9aceca35cdb1f18b6184919007beb61181c34787c",
+    "ec3ccbcfd791c4bbf6a58ae7514b1d27dacd5b928853641b90ccdb9e920cf0e7",
+    "0db3c94efafdc46745fa46e13d438caf7affaca1896ac0aa97cb943786e841dc",
+    "64c403608ca8f0adbec8fb2bb375b17e4f78e1662ffa7436c0ca598223eb88e0",
+    "61affaec57180237451ceb351a54df8464e503143624684d5d00c9d508430a78",
+    "2a2e33fb2798c51ea3bffd361438a8a3bc916f20a1353d27276057b0711877f1",
+    "0d966bd48e9ccf8a6b728f43c1854c6651a2383c1ac9dcf926ea5a5e88c5c122",
+    "b936afb51c346536181f75d2eab0a8e2e0e8cd05402e3e241109f140082f3e42",
+    "9543f2789c5d6614507b5e8274b72625b5c955eb1db7255f12c45a46ae39002b",
+    "00f57cbf1610a5905ed03f9f6e3400ab2c067733fd9f33017452957c45e0b4c1",
+    "7320f9f11ec66f4bde84da6a54f9303ce20f6bc5ba260ccd337ecc25e2585d1e",
+    "ee3da9f165c2c11867936810ee87d1bd0cab596f5871381368aa2e027c91fb43",
+    "181182336061e01b7492fe27ee08ea93ced98d83b009df85d1a90cb5737325da",
+    "1f18a1fd4de5bf4114acebd6e875a429af6ecb90e10d2d16c402e3982172fdc5",
+    "1f3b2b31ef384e8791e46e329c4c022446dce2a2134ae44beacaed05ac9363e9"
+  ],
+  "session_hashes": [
+    "68eb591027e29ec75efcffcd5358d7173d3357b2b3ca414e70025bd2fe8e2944",
+    "0f16a2302c725905e3b9c4021fabaf01c3f4f59f8506664f95970f653e2940c3",
+    "c8d57fd496e1d3e0a0c0f45a468262a1a04fc61fdcf76a765295233b528c2f09",
+    "57b9f5c698e67538680df1ec2fb59d9cbd6d6e2739b334bc7daae2358fa9b787",
+    "522f8ae90b6f2c9f4f4dc3845392b3eb5ad0f3e8e77f5bf7662c6c2b3cbc7d7c",
+    "113fa7b346e23fe574f03c6319511d29816bd2d32d2ea7bff4f0773e97458f97",
+    "805141836607456dde0504d8b7dffe4280a23ebbfcda647a125e14012728cdf7",
+    "5dddde5a3d6cea75e9919772d634c724081108b52d2298556a5ecbb72d9326af",
+    "2cbab4bdf1d31a46580f8afed321a60eed2a68651967ffe117508880a45f9248",
+    "71b0c5176fb5ddcb2b42f55341de88a613b09fda171bb10c42f31e6c541069f8",
+    "6d05e447ab59066fb2ddabe2393e04b8ca0b510e38a85f99d136146805c84995",
+    "83bbff8f0e771c69347c65c42c062252d1cdad687140bc1ec5065401ed9cd1a9",
+    "b33b3201bd7bfebe62324d11bb31bf1b1123eae9e3716f3f26b97f1caf579c94",
+    "356c764c0cb6590318527d049deaf2a7236f954f64deb8fdae34a6b0c6073f86",
+    "f700417167c2d1f8f50912efe7d154a9933ae68ea6bc861ce8371af480bdabb4",
+    "1200b94f85384ade11ff20368e5b64559ba40b2de249e4ba0e0ce7af9d5ac050",
+    "22547c7e49ad721ba7b350623569f42a54c4ee8032518bc61d34dba0188bbce8",
+    "9804e4fbbb336da2b23ad33c8f1d2b456278cd35b6c879160b6296fd40a75943",
+    "1e8290dd0ac1a2061474dc110a6cdeb4dfff72d870cc3d0d3cca9c3abef73183",
+    "194ca70646f3aca4f6abd50f9292e2dc82ba10e00cc62733bdb28da31d5a7879",
+    "5995b401661e3a56c04f5dab9265d79abf895191c1c7e4d101c157cc5b9187d6",
+    "2a43fa7f31d38a005cbeb7d86336bdec72d9f4219d698bf879f0828c919747cb",
+    "5de9797908b17a3068582081bcc9fcc1db2de826e93afef45fa91df4c82dac9a",
+    "62bbf41f2595dee628ab1e1daa2a90ae86784624f142e13b2cf006a9ebd64dd1",
+    "dc6a2f450e886a528b8ef7646f1496761cd09a7fb4ff0379f6efdb2938345f07",
+    "cafa8dd2a98b5f255a62f19abcf51eed4e631c9863b674973e7678c72374fd0a",
+    "154b0aa610078fc267627ebd659631a52f435310c1db44bb75dbaaea5525f1f0",
+    "4e84b377a3407e16d9f2190a461bb8e1b722459e1848a66ffa1847836f9d879f",
+    "4132087a2ee6ce9a7162fef6d232e429bfe49f656f4f86fc396c6243dcb852c4",
+    "9a030f2b2cfdf69e1c92d9d66e38d2d1bf3761294054adcacfee3dd5ec0c7871",
+    "a9f7f2456ec4b9b8c817aa064b9f5ad865e759fe194af4dc69e562ba541d9796",
+    "ae2fcfab2901c1420ff8ed5121567ee873265305955d09cb9bcb3eafe0f8d988",
+    "458cb83c7af4b63dd0d2d170ffbd902a407b21e694a223792264c7ae16eea380",
+    "b3aab84c5b980114cd6048a08c22a706cf53f47a8d8276524b004cee7cf0bf6a",
+    "662bf0734ecf3bd03d6b4d6567a571a0ad91e702c512fca7913780a7b9918126",
+    "cfdd095f1e036a31983334fa8264bba09729bfba6792dfd2eac7304244f675b2",
+    "13f46f353a261dfa9692424a77fef5ab12260bcdbfcf3cd57527099a5a1597ef",
+    "2e0b7f772aacaee69b982c91daa68984a50c5fc3091e89310ceda088682a3d52",
+    "96e166cdb95bf94db682b03bb86930eb82cf01875960f4b1fb4e5c42758e92d2",
+    "ed8f40762d6abe3d71c7726978308a6050e086a83d9a8a338534778453cc5fdb",
+    "8dde2e9a5b819a9c3eaffb7c3603af832e70136c7e2d0a64dcfc3eec0c12f32a",
+    "b8993d15f182aef5edc0890db625acf2c674885f3ce4f2393562a43802bb32da",
+    "3070b86915297fdb7f2b7ba25db0a7cb62cd9c90f4fc971a6d416789ad61ca83",
+    "49a42939208f21e386ac5b1ac27306526c4fda18d7e5a858da117352bb1c0a1d",
+    "2f96cd2b717d348b69f6b0dabbe7f4b2036b88c93ddc00937ba397b0932765eb",
+    "af627d8c1250ebe2e14f9054501fd665bbc13ff3412ee233de62b6515b2c96cf",
+    "58608a5358b5c9af37969a40d4d50dad2974f5c690cd5603e7ebe448df4c1806",
+    "ac72661f00b25e4239e0e7985328428fca80e06afc594287f724919e55683523",
+    "787b472d7b219ffa03e5e83eba225e03ddf9902916d366dfe890f162a99f5810",
+    "ad7447910e9a83e8d8d31a4f54c2e3ad2bb82c8a0ee70cccf8e9eb6ed97d54ee",
+    "5afb1e823b62b2bfa2fbfc848f3eaef34bad40e84bc135f5315f6448cfcf8f2e",
+    "2b3a2e3a26e780e4bb0cedc7cfbd70ec5aac0b85657ac8c08bbbdc5c8fb8f368",
+    "4002de388cd508848b013246d38f0e7045ef3453a31cd5a6b167126363d34248",
+    "cd1346934d230c898868c162a651eb0abe6de5072f748cace561c5f83418fbbe",
+    "d14473bf768d8c5347a0b95a7a77e2ce4a463de8cbde2c9abd9b8ecae435f72d",
+    "cb79bb728c00b9a161d5068dd944b1e50f7bbff7d782525670788a0a16007b09",
+    "88cb8b6ea8545ab0d461fd8ff4d31072e375cbb0a27132ebc93279e40afa1ef3",
+    "bfde0f0b5931fe990618971356cb9ef0830084d3d1768746e990f1c27dc31f9b",
+    "ba1807edef465e53d2f2ae11c12944542de35818bcb8e23992c8028cd28c41d6",
+    "8912cc7cda6838a7e8b3362609431309dd9e9c16cb7bd30bdc96611cc0b576dd",
+    "85c7256e46a384d51eb5fe29a5ea5f8cd35a7bcfb05aaa636f4e20d54ffe7e20",
+    "daef445430a5fb6574e4e496f715946091bcee9523da01c1f0c6d93fe65dae97",
+    "126c82d821cb10ba42641f4ddce22a44acd8185edce26084083faf91beaba380",
+    "132e3213c7f6771388b96b30902919fd9f09571cf1312f2d691de5041f532a99",
+    "7134f6d65a444a98910bb2aabc852eff50201d6498afc991612d4f0f449d20a7",
+    "949a6983a1903c424987f74455a9378b37b707da60f33a6d80804e95c530db3f"
+  ],
+  "sessions": [
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's name?",
+        "expected_answer": "Donna Gonzalez"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's gender?",
+        "expected_answer": "Female"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's highest education level?",
+        "expected_answer": "Master"
+      }
+    ],
+    [],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's long-term career goal?",
+        "expected_answer": "Influence 100 films and win multiple Academy Awards"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to balance personal and professional life?",
+        "expected_answer": "Prioritize health and well-being"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current health status?",
+        "expected_answer": "Chronic disease"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to manage their health?",
+        "expected_answer": "Seeking medical advice and incorporating healthier practices"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user prioritize in balancing work and health?",
+        "expected_answer": "Health and well-being"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging relationships in future projects?",
+        "expected_answer": "Continue nurturing relationships to provide support and inspiration"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to engage with the community to share experiences?",
+        "expected_answer": "Through workshops and public talks"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health practices does the user incorporate into their routine?",
+        "expected_answer": "Regular breaks and a balanced diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their creative process?",
+        "expected_answer": "Provide feedback and encouragement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to balance personal and professional life?",
+        "expected_answer": "Maintaining balance through regular breaks and a balanced diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific health practices does the user incorporate into their routine?",
+        "expected_answer": "Regular breaks and a balanced diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate the academy into their broader career objectives?",
+        "expected_answer": "The academy is integral to their career objectives, aligning with their goal of influencing film music and contributing to cultural heritage"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new activities is the user considering integrating into their routine?",
+        "expected_answer": "Marathon running and culinary arts"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for the music academy's curriculum?",
+        "expected_answer": "A place of creativity and innovation with interdisciplinary projects"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What method does the user plan to use for documenting their creative process?",
+        "expected_answer": "Keeping a journal of experiences and reflections"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of games does the user find most beneficial for their professional development?",
+        "expected_answer": "Advanced music rhythm games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How has the user's composing style been influenced by advanced music rhythm games?",
+        "expected_answer": "Added more depth and complexity to my work"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenges does the user anticipate in their future projects?",
+        "expected_answer": "Maintaining originality"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What approach does the user prioritize in their music composition guides?",
+        "expected_answer": "Practical application over theoretical knowledge"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate practical insights into their academy's curriculum?",
+        "expected_answer": "Offering programs that encourage both innovative and traditional approaches to music composition"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for the music academy's programs?",
+        "expected_answer": "Foster creativity and allow students to express their identity"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverages does the user prefer for maintaining focus and energy?",
+        "expected_answer": "Green tea and espresso"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for eliminating sugary soft drinks?",
+        "expected_answer": "To maintain focus and energy during composing sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of exercise does the user plan to incorporate for mental clarity?",
+        "expected_answer": "Yoga"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role at Atmospheric Sounds Inc.?",
+        "expected_answer": "Lead Composer"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to maintaining balance between creative pursuits and personal well-being?",
+        "expected_answer": "Incorporating regular breaks and a balanced diet into their routine"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate their experiences into the development of their music academy?",
+        "expected_answer": "By creating a curriculum that emphasizes creative exploration and innovation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new source of inspiration has the user found?",
+        "expected_answer": "A parrot's musical mimicry"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate the parrot's energy into their compositions?",
+        "expected_answer": "By experimenting with incorporating its energy into their compositions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to support students in discovering their unique musical voices?",
+        "expected_answer": "By encouraging them to explore a wide range of musical styles and techniques"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How has the user's health status improved?",
+        "expected_answer": "From 'Moderate' to 'Improved' due to regular exercise and healthier eating habits"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing health and career?",
+        "expected_answer": "Prioritizing health and well-being through regular breaks and a balanced diet"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for valuing creative autonomy?",
+        "expected_answer": "To innovate and redefine film music, aligning with their long-term goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user ensure their professional network remains supportive?",
+        "expected_answer": "By expressing gratitude and nurturing relationships"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of cultural experiences does the user find most inspiring for their compositions?",
+        "expected_answer": "A mix of traditional and contemporary performances"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to capture the essence of performances for their compositions?",
+        "expected_answer": "By taking notes and recordings during these events"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's long-term goal regarding film influence and education?",
+        "expected_answer": "Influence more films with soundtracks and establish a music academy to nurture future composers"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new activity has the user found inspiring for their creative process?",
+        "expected_answer": "Boxing"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate boxing's strategic elements into their work?",
+        "expected_answer": "Integrate strategic thinking from boxing into their compositions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate the meditative aspects of marathon running into their work?",
+        "expected_answer": "Focus and mental clarity"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of their workshop on gaming insights?",
+        "expected_answer": "Participants' feedback and their ability to apply gaming insights to their compositions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's long-term vision for integrating gaming insights into their work?",
+        "expected_answer": "Establish a music academy that nurtures future composers through creative thinking and innovation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role at Atmospheric Sounds Inc.?",
+        "expected_answer": "Creative Director"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's increased income as a result of the promotion?",
+        "expected_answer": "11,500 USD"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use their new role to influence the film music industry?",
+        "expected_answer": "Push creative boundaries and inspire innovative compositions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Deteriorated"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to managing stress in their new role?",
+        "expected_answer": "Adjusting work-life balance and exploring alternative therapies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their current challenges?",
+        "expected_answer": "Provide emotional comfort and support"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What networks does the user rely on for emotional support and collaboration?",
+        "expected_answer": "Social and family networks"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to maintain strong relationships as Creative Director?",
+        "expected_answer": "Regular engagement and mutual benefit"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user use to keep their network dynamic and beneficial?",
+        "expected_answer": "Regular communication and openness to new ideas"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to managing stress as a Creative Director?",
+        "expected_answer": "Adjusting work-life balance and exploring alternative therapies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new strategies is the user considering for stress management?",
+        "expected_answer": "Mindfulness techniques and alternative therapies like acupuncture"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate guided meditation into their routine?",
+        "expected_answer": "Set aside time each morning for guided meditation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of biographies does the user find most inspiring for their career?",
+        "expected_answer": "Biographies of composers who have overcome significant obstacles"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user feel about the impact of these biographies on their creative process?",
+        "expected_answer": "They have had a significant impact on my motivation and creative process"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role do these biographies play in the user's emotional resilience?",
+        "expected_answer": "They offer both inspiration and practical guidance for my own career"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing career and personal well-being?",
+        "expected_answer": "Commitment to making it work"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for expressing gratitude towards colleagues and friends?",
+        "expected_answer": "Acknowledging the role social connections play in their journey"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What beverages does the user prefer for maintaining focus and energy?",
+        "expected_answer": "Specialty green tea blends"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Why does the user prefer specialty green tea blends?",
+        "expected_answer": "To enhance relaxation and focus during composing sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user plan to incorporate specialty green tea blends into their routine?",
+        "expected_answer": "As a regular part of their daily routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's cat play in their creative process?",
+        "expected_answer": "Provide both calm and unexpected inspiration, crucial for the creative process"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user's cat influence their approach to composing music?",
+        "expected_answer": "Encourages embracing spontaneity and flexibility in compositions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user integrate their cat's influence into their creative process?",
+        "expected_answer": "Allowing themselves to be open to unexpected changes in direction and exploring new themes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current focus regarding creative stimulation?",
+        "expected_answer": "Adventure travel"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate power yoga into their daily routine?",
+        "expected_answer": "Start with a couple of sessions a week and see how it fits with their composing schedule"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for incorporating power yoga into their routine?",
+        "expected_answer": "To enhance energy and focus during composing sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current commitment to power yoga?",
+        "expected_answer": "Committed to making it a regular part of their life"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new salary as a Creative Director?",
+        "expected_answer": "12500 USD"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing their role as Creative Director with self-care?",
+        "expected_answer": "Prioritizing power yoga and mindfulness practices"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for focusing on power yoga and mindfulness?",
+        "expected_answer": "To maintain focus and energy during composing sessions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to managing stress as a Creative Director?",
+        "expected_answer": "Adjusting work-life balance and exploring alternative therapies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What tools does the user plan to use for tracking health metrics and work outputs?",
+        "expected_answer": "Health apps and project management tools"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to maintain strong relationships as Creative Director?",
+        "expected_answer": "Regular engagement and mutual benefit"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific elements from immersive game soundtracks does the user find most inspiring?",
+        "expected_answer": "Building tension and release to create an emotional journey"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate immersive game soundtracks into their music academy's curriculum?",
+        "expected_answer": "Teach students how to use music to enhance storytelling and evoke emotion"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing classical techniques and modern innovations in teaching?",
+        "expected_answer": "A balance between classical techniques and modern innovations for a well-rounded education"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What literary genre is the user now considering for creative expansion?",
+        "expected_answer": "Romance novels"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What literary genre did the user previously dislike for creative expansion?",
+        "expected_answer": "Science fiction novels"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate romance novel elements into their compositions?",
+        "expected_answer": "Enrich the emotional arcs of film scores"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of espresso blends does the user prefer for sustained energy?",
+        "expected_answer": "Smoother espresso blends"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Why does the user prefer smoother espresso blends?",
+        "expected_answer": "To provide energy without jitteriness during composing sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate emotional resonance into their music academy's curriculum?",
+        "expected_answer": "By encouraging students to explore emotional engagement in their compositions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new source of inspiration has the user found?",
+        "expected_answer": "Visiting the aquarium and observing the diverse colors and species of fish"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate the aquarium experience into their compositions?",
+        "expected_answer": "By drawing inspiration from the vibrant colors and movements of the fish"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What aspect of the aquarium visit did the user find most stimulating for their creativity?",
+        "expected_answer": "The vibrant colors and movements of the fish"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new career status?",
+        "expected_answer": "Independent Composer"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's monthly income after transitioning to independent projects?",
+        "expected_answer": "10,000 USD"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for transitioning to independent projects?",
+        "expected_answer": "To explore creative freedom and focus on projects that align with their artistic vision"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current health status?",
+        "expected_answer": "Good"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate diverse perspectives into their curriculum?",
+        "expected_answer": "Invite guest speakers and include collaborative projects"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new career status?",
+        "expected_answer": "Independent Composer"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new career status?",
+        "expected_answer": "Independent Composer"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current career status?",
+        "expected_answer": "Independent Composer"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to maintain creative momentum?",
+        "expected_answer": "By staying true to their vision and continuously seeking inspiration from diverse sources"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for their projects' impact on the film music industry?",
+        "expected_answer": "Challenge traditional norms and encourage more creative storytelling through music"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What values does the user want to instill in their future students?",
+        "expected_answer": "Creativity, resilience, and collaboration"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user see their role evolving as their academy takes shape?",
+        "expected_answer": "As both a mentor and a facilitator, guiding students while allowing them the freedom to discover their own paths"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenges does the user anticipate in integrating technology into their academy?",
+        "expected_answer": "Ensuring that technology enhances rather than overshadows the traditional aspects of music education"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What musical styles and instruments is the user interested in exploring for cultural fusion?",
+        "expected_answer": "Traditional instruments from different cultures, like the sitar or the djembe"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What sport did the user attend a match for that changed their perspective?",
+        "expected_answer": "Soccer"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How did the user's perspective on soccer change after attending the match?",
+        "expected_answer": "From disliking it due to chaos and noise to appreciating its strategic elements and teamwork"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What did the user find inspiring about soccer's strategic elements?",
+        "expected_answer": "New layer of inspiration for their compositions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate simulation games into their music academy's curriculum?",
+        "expected_answer": "Practical workshops where students can experiment with sound and visuals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenge does the user anticipate in developing the music academy's curriculum?",
+        "expected_answer": "Ensuring technology and resources are up-to-date"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to ensure their reading list supports their evolving creative needs?",
+        "expected_answer": "Regularly review my reading list to ensure it's aligned with my current projects and goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for prioritizing practical guides over biographies currently?",
+        "expected_answer": "They provide direct insights and techniques that can be applied to my compositions immediately"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for transitioning to part-time work?",
+        "expected_answer": "To manage their health and reduce stress"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new musical ideas is the user eager to explore during part-time work?",
+        "expected_answer": "Experimenting with different instruments and sounds to create unique compositions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to share their work with the audience during part-time work?",
+        "expected_answer": "By sharing snippets online and engaging with the audience for feedback"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for eliminating sugary soft drinks?",
+        "expected_answer": "To maintain focus and energy during composing sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current health status?",
+        "expected_answer": "Good"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to nurture their social relationships to support their long-term vision?",
+        "expected_answer": "By collaborating on projects and sharing insights through AI-generated content"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their health management?",
+        "expected_answer": "Provide emotional support and collaboration opportunities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate AI-generated content into their creative projects?",
+        "expected_answer": "To share their journey and inspire others as they work towards establishing the academy"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user's cat influence their approach to composing music?",
+        "expected_answer": "Encourages embracing spontaneity and flexibility in compositions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to continue exploring adventurous themes in their compositions?",
+        "expected_answer": "By staying open to new experiences and integrating them into their work"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user balance educational value and cultural enrichment from different game genres?",
+        "expected_answer": "Focus on core elements that resonate with them, like strategic planning and cultural contexts"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific areas is the user looking forward to exploring in their future projects?",
+        "expected_answer": "The interplay between music and storytelling in games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate historical and cultural context into their thematic choices?",
+        "expected_answer": "Use games as a foundation for thematic exploration and add authenticity to their work"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to balance advanced music theory with practical composition techniques in their academy's curriculum?",
+        "expected_answer": "Integrate practical workshops alongside theoretical studies to provide a holistic learning experience"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What approach does the user plan to use for ensuring students grasp advanced concepts without feeling overwhelmed?",
+        "expected_answer": "A tiered learning approach, where students can progress at their own pace"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to foster a supportive learning community among students?",
+        "expected_answer": "Encourage peer collaboration to foster a supportive learning community"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Why does the user prefer green tea and espresso?",
+        "expected_answer": "To maintain focus and energy during composing sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new beverage preferences is the user considering?",
+        "expected_answer": "Herbal blends with calming effects"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use beverages in their new soundtrack project?",
+        "expected_answer": "To explore new soundscapes by leveraging the energy and focus from beverage choices"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new monthly income due to freelance opportunities?",
+        "expected_answer": "8000 USD"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's ultimate life goal aligned with the financial boost?",
+        "expected_answer": "Redefine film music and establish a music academy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for prioritizing financial independence in their creative journey?",
+        "expected_answer": "Seek to minimize external interaction through AI"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific ambient sound does the user find most beneficial for their composing environment?",
+        "expected_answer": "The gentle bubbling of the aquarium"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user describe the impact of the aquarium's sound on their creative process?",
+        "expected_answer": "Provides emotional support and inspiration, crucial for the creative process"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for preferring the aquarium's sound over other ambient sounds?",
+        "expected_answer": "It balances the need for calm and creativity perfectly"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to maintain balance between creative pursuits and personal well-being?",
+        "expected_answer": "Incorporating regular breaks and a balanced diet into their routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What cultural elements has the user been inspired by in their recent projects?",
+        "expected_answer": "Traditional Japanese and Middle Eastern music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific musical styles is the user eager to explore in their future projects?",
+        "expected_answer": "Avant-garde techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to balance avant-garde elements with their existing musical style?",
+        "expected_answer": "Finding the right balance between innovation and tradition"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user balance solitude with social interaction?",
+        "expected_answer": "Schedule regular meet-ups with fellow artists for informal and spontaneous discussions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What themes emerge from the user's contrasting environments?",
+        "expected_answer": "Themes of harmony and contrast reflecting the balance between solitude and social interaction"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to integrating new cultural influences into their work?",
+        "expected_answer": "Experiment with blending traditional and contemporary elements to create a unique sound"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's focus for the music academy's curriculum?",
+        "expected_answer": "Innovative composition techniques and creative expression"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for focusing on film music composition in the academy?",
+        "expected_answer": "To ensure students learn to push creative boundaries and redefine traditional music norms"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to measuring the academy's success?",
+        "expected_answer": "Impact on students and their ability to innovate in the music industry"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of coffee does the user prefer for sustained energy?",
+        "expected_answer": "Cold brew espresso"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When did the user attend the coffee workshop that introduced them to cold brew espresso?",
+        "expected_answer": "Dec 28, 2038"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate cold brew espresso into their routine?",
+        "expected_answer": "As a regular part of their daily routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current career status?",
+        "expected_answer": "Full-time freelance composer"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for the music academy?",
+        "expected_answer": "A nurturing ground for future composers, fostering creativity and innovation in film music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What innovative techniques is the user excited to explore?",
+        "expected_answer": "Avant-garde techniques and integrating them into film scores"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What steps does the user take to ensure effective communication in collaborations?",
+        "expected_answer": "Setting up regular meetings and feedback sessions to keep everyone on the same page and address any concerns"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to maintain momentum in their freelance career?",
+        "expected_answer": "Stay adaptable and open to new experiences, learning from each project and collaboration"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What cultural elements has the user been inspired by in their recent projects?",
+        "expected_answer": "Traditional Japanese and Middle Eastern music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific musical styles is the user eager to explore in their future projects?",
+        "expected_answer": "Avant-garde techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate different cultural elements into their compositions?",
+        "expected_answer": "Experiment with blending traditional and contemporary elements to create a unique sound"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for emphasizing the importance of past collaborations?",
+        "expected_answer": "To reflect on their impact on career trajectory and align with future projects"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's reason for prioritizing freelance work?",
+        "expected_answer": "To choose projects that truly inspire creative expansion"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to align freelance work with their vision for the music academy?",
+        "expected_answer": "By selecting projects that contribute to long-term goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their strategic planning?",
+        "expected_answer": "Provide support and inspiration for strategic planning"
+      }
+    ]
+  ],
+  "extractions": [
+    [
+      {
+        "content": "User's name is Donna Gonzalez.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is Female.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was born on 1983-05-06.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is 42 years old.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User currently lives in San Diego.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's highest education level is Master.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's major is Music Composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's personality type is INFP.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is described as Creative, Authentic, and Harmony Seeker.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents are both alive and Married.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has one child.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Father was born on 1952-05-06.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Father is a Retired music teacher.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Father inspired Donna's early interest in music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Mother was born on 1952-05-06.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's Mother is a Former concert pianist.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works in the music production industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is employed at Atmospheric Sounds Inc. as a Film Score Producer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is 8500 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has 15000 USD in savings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health is moderate.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has no chronic diseases.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health is positive and sunny.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a positive mental health due to their passion for music and satisfaction from work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has several important friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named MartinezAnthony, a fellow musician who inspires them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named BrownMary, who encourages them to take breaks and prioritize health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named LopezPaul, a composer who collaborates on projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named GarciaCharles, a sound engineer who ensures atmospheric soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a colleague named MartinezSarah, a talented producer at Atmospheric Sounds Inc.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers music rhythm games for engaging with music in a fun and interactive way.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers puzzle games for challenging their mind and thinking creatively, which is beneficial for their work in composing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers adventure games with rich storylines for inspiration and ideas for soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers simulation games for exploring different scenarios and settings, useful for their creative process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers strategy games for planning and foresight, skills valuable in both gaming and composing music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers music theory books to deepen their understanding of composition and enhance their skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers biographies of famous composers for inspiration and insight into the lives and works of those they admire.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers green tea for its soothing effects and ability to help them stay calm and focused during long composing sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers espresso for its energy boost during demanding projects and tight deadlines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids sugary soft drinks as they make them feel sluggish and disrupt concentration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers cats as pets for their independence and calming presence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers fish as pets for their relaxing presence and inspiration for atmospheric soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers quiet countryside retreats for disconnecting from the world and finding inspiration in nature's tranquility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids crowded city tours as they are overwhelming and distract from the peace needed for creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids adventure travel with extreme sports due to their physical demand and stress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User avoids group tours with rigid schedules as they leave little room for spontaneity and personal exploration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User received a salary increase from 8500 to 9500 USD per month.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend workshops and upgrade equipment to enhance compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to influence 100 films and win multiple Academy Awards.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a music academy as a nurturing ground for future composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's parents' musical background inspired their dedication to music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's clarificatory motivation helps organize thoughts and gain perspective.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to prioritize health and well-being while staying committed to career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's increased income supports professional development and creative capabilities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a chronic disease.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to their career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking medical advice and incorporating healthier practices into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to balance work commitments with health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to inspire others through their journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values authenticity in both personal and professional life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering taking more regular breaks and adopting a balanced diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to achieve their long-term career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reevaluating their lifestyle to improve career prospects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is prioritizing authenticity in their journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to staying aligned with their values.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on personal growth as much as professional success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to their journey despite the challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the opportunity to create a lasting impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to the future.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values relationships for support and inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has health challenges with supportive friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to influence 100 films and establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User collaborates with others for creative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes balance between relationships and personal goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks to inspire others through personal journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees relationships as integral to success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage with community through workshops and talks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to leave a legacy of innovation and inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes well-being and sets boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on balancing career and health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been adapting routine to include regular breaks and balanced diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides emotional and practical support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creativity is influenced by collaboration with social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health adjustments have improved focus and creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User faces challenge of maintaining consistency with new routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to refine strategies as they learn what works best.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values social network's encouragement and advice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to nurture relationships by staying connected and expressing gratitude.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees balance between career and well-being as an ongoing process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative process will become more refined and focused.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees work-life balance strategies as essential for sustaining creativity and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network will provide feedback and encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate feedback by remaining open to suggestions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes adaptability and resilience are essential for long-term goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain adaptability by staying curious and learning from experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User wants to establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy focuses on nurturing future composers and performers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start the academy small, focusing on quality over quantity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges but is prepared to tackle them with support from their network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career goals include influencing film music and contributing to cultural heritage.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains balance through regular breaks and a balanced diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others to pursue their passions despite challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to redefine film music with emotionally and culturally resonant soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates real-world experiences into the academy's curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the academy growing organically, adapting to industry changes and student needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees themselves as a mentor, guiding students through their creative journeys.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to leave a legacy of creativity and innovation, inspiring future generations.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in integrating marathon running into their routine to enhance creativity and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the discipline from marathon running can improve their work ethic and creative output.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to incorporate marathon running and culinary arts into their music academy's curriculum to foster creativity and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to guide students through interdisciplinary projects that connect physical activities, culinary arts, and music composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to keep a journal to document how marathon running and culinary arts influence their compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the academy's curriculum evolving with regular updates and student/faculty feedback to remain relevant and engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire the music community to embrace diverse influences and encourage a culture of innovation.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a composer who uses music rhythm games to enhance their composing skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds advanced music rhythm games particularly beneficial for improving rhythm skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates gaming and painting into their routine to contribute positively to their career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has noticed improvements in creativity and efficiency due to a structured routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's composing style has become more complex and deep due to influences from advanced music rhythm games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore experimental and atmospheric soundtracks in future projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User approaches future projects by experimenting with new techniques and drawing inspiration from gaming experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining originality but plans to overcome them by staying true to their artistic vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions continuing to grow as a composer by exploring new genres and techniques while maintaining their core style.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to seek out new challenges and opportunities for collaboration to achieve growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes maintaining a balance between professional pursuits and personal life will lead to more inspired and focused creative output.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to convey innovation and emotional depth through their upcoming projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aspires to push the boundaries of film music and establish a music academy to nurture future composers.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a music composition workshop that shifted their perspective towards practical application over theoretical knowledge.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate practical insights into their compositions to enhance their skills and influence films.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a music academy that nurtures future composers by offering diverse programs combining innovative and traditional approaches.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social motivation influences their creative process and long-term plans, aiming to express their identity and entertain others through their work.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User avoids sugary soft drinks to maintain focus and energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers green tea and espresso for their ability to support concentration and creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns daily habits with professional goals as a film score producer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User takes regular breaks and balances diet for better well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering integrating exercise, specifically yoga, into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to establish a music academy and influence 100 films.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend workshops to refine skills and network with other composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes workshops provide new ideas and perspectives for compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in collaborating with composers of different styles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to reach out to composers met at workshops for potential collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create innovative and memorable soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain consistency in routines and explore new ways to enhance creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering managing work and personal life balance by setting boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is thinking about incorporating mindfulness practices into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes mindfulness practices will help maintain a calm and clear mind for composing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering enhancing their workspace with plants, natural light, and personal touches.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Lead Composer at Atmospheric Sounds Inc.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes creative exploration and innovation in their music academy curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values resilience and adaptability, aiming to instill these in those they mentor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User fosters a culture of innovation and collaboration in their projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores new storytelling techniques and soundscapes to push film music boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a supportive environment through collaboration and open dialogue.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates regular breaks and a balanced diet to manage health effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career progression is supported by colleagues and friends.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User visited a friend's house and was amazed by their parrot's ability to mimic melodies and rhythms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate the parrot's energy into their compositions to create dynamic soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions future collaborations being more dynamic and open to unconventional ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User supports students by providing tools and techniques to balance lively inspiration with focused work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User implements exercises that encourage students to explore different sources of inspiration and adapt their creative processes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the academy will create an atmosphere of innovation and openness for students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining a balance between structure and freedom for students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions these methods helping students develop a strong sense of individuality in their music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User supports students by encouraging them to explore a wide range of musical styles and techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the academy will lead to a thriving community of innovative composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User fosters collaboration by organizing group projects and workshops for students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions these collaborative efforts helping students build strong networks and gain valuable experience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User supports students by providing opportunities to connect with industry professionals and showcase their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these opportunities will boost students' confidence and encourage ambitious projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User continues supporting students by offering mentorship and guidance beyond the academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions mentorship helping students achieve their goals by providing tools and confidence.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Lead Composer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to redefine film music and establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on balancing health and career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has started exercising regularly and eating better.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health status has improved.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends and colleagues have been a great support system.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to creative autonomy in their new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support from friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative autonomy allows them to innovate and push boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved energy and focus are helping them manage new responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Lead Composer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on maintaining a balance between health and professional responsibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds inspiration in new collaborations and fresh perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges the need to balance health and professional responsibilities to maintain emotional well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support of friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative autonomy aligns with their vision to redefine film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's professional network is a source of inspiration and emotional motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the potential of new collaborations to inspire innovative compositions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a local music festival and found it inspiring for their music compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in festivals that showcase a mix of traditional and contemporary performances.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend more cultural events and music festivals for inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to take notes and recordings during cultural events to capture the essence of performances.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to influence more films with their soundtracks and establish a music academy to nurture future composers.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in integrating strategic thinking from boxing into music composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds inspiration in exploring new activities like boxing and marathon running.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to establish a music academy that encourages exploration and curiosity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate elements of strategy and discipline from boxing into the academy curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions workshops combining music composition with strategic games and guided meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to create an environment where students feel safe to take risks and learn from mistakes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to launch a mentorship program with regular workshops and feedback sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of resilience, adaptability, and embracing diverse influences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares stories about overcoming health challenges and exploring new activities like boxing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User encourages students to be open-minded and view every experience as an opportunity to learn and grow.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in musical puzzle games for enhancing creative thinking in composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from musical puzzle games into their routine for composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to organize a workshop to exchange ideas on the impact of musical puzzle games on composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions an interactive workshop format to maximize engagement and learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to structure exercises focusing on specific elements of composition using insights from musical puzzle games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to measure the success of the workshop through participant feedback and tangible improvements in creative process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions long-term benefits of integrating gaming insights into their professional development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore new games and their insights to ensure ongoing growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees the impact of gaming insights on their ability to entertain and inspire others through their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions their work evolving to incorporate more diverse elements and creative ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share their evolution through soundtracks and collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees establishing a music academy as a long-term goal to nurture future composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate gaming insights into the curriculum of their music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the impact of courses on students' creative development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continually update the curriculum with new insights and experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Creative Director at Atmospheric Sounds Inc.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to redefine film music and establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's income increased to 11,500 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User faces challenges in balancing work and health needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic vision and leadership skills contributed to their promotion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's colleagues and friends provide crucial support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to push creative boundaries and inspire innovative compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the future despite challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to ensure their work contributes positively to the industry and inspires others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Creative Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling overwhelmed with their new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experiencing stress-related physical health issues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking ways to manage stress and improve health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on adjusting work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to pursue life goals despite challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is testing boundaries and staying curious about new strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's exploratory motivation sparks creativity in compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a supportive social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges setbacks in physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is aiming to maintain a positive outlook.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the perspective of small steps adding up.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reassessing strategies to adapt to new role demands.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is aiming for holistic success by balancing life aspects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring various wellness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is creating a personalized plan tailored to lifestyle and goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values social network for stress management and creative output.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends and colleagues provide support and collaboration opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mentors provide crucial support during challenging times.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains relationships through regular catch-ups and collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's family network is a key factor in managing stress and maintaining creative output.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's vision for music academy is inspired by the support received from networks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep engaging with network regularly and involve them in projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's support network fuels confidence and motivation for career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's key strategies for maintaining network include regular communication and openness to new ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network helps manage stress and maintain creative output despite challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks more collaboration and feedback opportunities for refining ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is working on a new soundtrack project benefiting from network insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate network feedback into projects to align with creative vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to build connections with like-minded individuals and seek new collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions network evolving into a community for music and education.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network has been a pillar of strength and inspiration for pursuing dreams.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Creative Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is managing stress through mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering alternative therapies like acupuncture.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating regular breaks into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is leveraging social network for emotional and practical support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to set aside time each morning for guided meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to set aside time each week for creative activities like painting or music composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to dedicate time each evening for meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about maintaining career momentum despite challenges.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User reads biographies of composers overcoming adversity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds inspiration in stories of composers overcoming obstacles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional resilience in achieving career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks emotional resonance and empathetic understanding for creative and personal development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User draws parallels between composers' challenges and personal experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares anecdotes about past struggles and triumphs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to redefine film music and establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is determined to establish a music academy to inspire future composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to using their role as Creative Director to redefine film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has faced career challenges, including financial difficulties and health struggles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values the support from colleagues and friends throughout their journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on balancing career and personal well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about the future and the possibilities that lie ahead.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys specialty green tea blends for relaxation and focus during composing sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is actively refining beverage preferences to enhance creative process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes green tea blends will help overcome creative blocks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User visited a local tea shop and tried various green tea blends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to integrating green tea blends into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is inspired by their cat's playful nature in their creative process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates unexpected rhythms and playful melodies into their music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances structure with improvisation in their compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cat provides both calm and creative stimulation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates more spontaneity and flexibility in their creative process.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys adventure travel for creative inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to express identity and entertain others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds sharing experiences through AI-generated content entertaining and inspiring for others.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User practices power yoga to enhance energy and focus during composing sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate power yoga into their routine with a few sessions per week.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to share power yoga experiences with friends and colleagues to inspire them.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes power yoga will encourage more open and creative collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to making power yoga a regular part of their life.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User received a salary increase from 11500 to 12500 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is a composer and Creative Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend workshops and upgrade music equipment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on balancing their role with self-care practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices power yoga and mindfulness for focus and energy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides support during health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to influence 100 films and establish a music academy with 500 students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated by recognition and aims to inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to travel to music festivals for cultural insights.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Creative Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a chronic condition that has worsened.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is feeling overwhelmed due to workload.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to incorporate regular breaks and mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering delegating tasks to reduce workload.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is thinking about automating administrative tasks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to track health metrics and stress levels.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering using health apps and project management tools.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to adjust schedule for health checks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to delegate tasks and focus on health.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values social network for support during health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a creative partner who helps with projects and stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a mentor partner who provides guidance and support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates mindfulness and regular breaks for self-care.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User practices power yoga for energy and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees mentorship as a key part of their evolving role as Creative Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage more with network, attend events, and explore collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions leveraging relationships for music academy and redefining film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to develop a curriculum with technical and creative elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes network can offer diverse perspectives for curriculum development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in funding and partnerships but is confident in network support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain focus by reminding themselves of academy's impact and staying connected with network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees creative partner as pivotal in navigating academy establishment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a sustainable business model and adapt to industry changes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures academy success by producing innovative composers and industry reputation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the journey and grateful for network support.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Creative Director.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds immersive game soundtracks inspiring for compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates classical orchestral music into leisure activities for creative inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to redefine film music by integrating dynamic elements from game soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to redefine film music by integrating classical music elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees immersive soundtracks and classical elements as complementary in compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds time during weekends to explore immersive soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate immersive game soundtracks into music academy curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional resonance and tension/release in immersive soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create layered and emotionally engaging compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores new soundtracks and experiments with blending elements into compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is working on a film score incorporating dynamic and immersive elements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User ensures music's emotional tone complements film's narrative.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to teach students how to use music to enhance storytelling and evoke emotion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a balance between classical techniques and modern innovations in teaching.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in ensuring students appreciate both classical music and modern soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User previously disliked romance novels but now sees them as a valuable tool for creative expansion.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in integrating elements from romance novels into their compositions to enrich emotional arcs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has expressed curiosity about integrating elements from mystery novels into their compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional exploration in their creative process for creating impactful soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has shared anecdotes with colleagues about how different genres have influenced their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a history of actively disliking science fiction novels, seeing them as a hindrance to creative expansion.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers smoother espresso blends for sustained energy without jitteriness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative journey is driven by emotional resonance and support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to establish a music academy emphasizing emotional engagement in music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes balancing emotional and rational aspects leads to innovative compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate lessons on emotional engagement and energy management in their academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to inspire students to find their unique voice and contribute to the evolution of film music.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User visited an aquarium and was fascinated by the diverse colors and species of fish.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds inspiration in the vibrant colors and movements of fish for their compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared stories from their aquarium visit with friends, highlighting the fish's inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes finding new sources of inspiration is crucial to overcoming creative blocks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering maintaining a diverse aquarium as a source of inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned to independent projects from being employed at Atmospheric Sounds Inc. or SoundWave Productions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income decreased from $12,500 to $10,000 due to the transition to independent projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to explore creative freedom through independent projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to innovate and redefine film music through independent projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on storytelling through music to create emotional connections with audiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to collaborate with diverse artists and explore new musical genres.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goal includes establishing a music academy to nurture future composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in the importance of financial stability while maintaining creative freedom.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize workshops to share experiences and knowledge gained from collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's transition to independent projects is seen as a step towards achieving their life goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned to working independently, leading to improved health and creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health is positive and contributes to creativity and personal satisfaction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User adopted healthier routines like regular exercise and a balanced diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's new direction aligns with long-term goals of establishing a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to emphasize creativity and innovation in the curriculum of the music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's focus on maintaining a balanced lifestyle and positive mental health will be most beneficial for students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate workshops and personal mentoring sessions to share insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to cover topics like creative exploration, work-life balance, and managing health as a creative professional.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use real-life examples and interactive activities to keep workshops engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees workshops evolving to include more diverse perspectives through collaboration with other creatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to invite guest speakers and include collaborative projects to integrate diverse perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes initiatives will inspire students to pursue creative passions while maintaining well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes adaptability and resilience as most influential for students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate exercises and discussions focused on building adaptability and resilience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use role-playing scenarios and reflective journaling to encourage self-awareness and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions activities helping students develop a strong foundation for a successful and fulfilling career in the arts.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning to independent projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about new opportunities for creative partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is working with an emerging composer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on integrating diverse perspectives from various collaborations to redefine film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring themes of resilience and hope in their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to incorporate techniques that combine classical elements with modern soundscapes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is currently working on a project that blends orchestral elements with electronic music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is facing challenges in balancing different influences while maintaining a cohesive sound.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is an independent composer focusing on creative freedom and redefining film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved health has positively impacted productivity and creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to establish a music academy to influence the next generation of composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is currently focused on independent projects but remains open to future collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User experiments with new techniques and diverse influences to create unique soundscapes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on long-term planning for a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to create a place where future composers can thrive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values creativity, resilience, and collaboration for students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions an academy that balances innovation with tradition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate technology in music education through interactive workshops and virtual collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is concerned about ensuring technology enhances rather than overshadows traditional music education.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to communicate the academy's vision through detailed proposals and successful examples.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees themselves as both a mentor and a facilitator, guiding students while allowing them freedom to discover their paths.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking for passionate, innovative, and committed team members to foster a supportive and creative learning environment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes the academy will become a beacon of innovation and creativity, inspiring new generations of composers to redefine music boundaries.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in exploring the intersection of classical and world music to create unique compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with different orchestral arrangements and incorporate traditional instruments to create a cohesive sound.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is working on a film score focusing on the theme of cultural exchange.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about collaborating with artists from different cultural backgrounds to enrich their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize workshops and jam sessions to encourage spontaneous creativity and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these experiences will offer a balanced perspective, combining structured cultural elements with personal introspection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User recently went on a group tour and found it inspiring, appreciating the balance between structured itineraries and creative spontaneity.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a soccer match and found it enlightening.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found inspiration in soccer's teamwork and strategy for music compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User previously disliked soccer but now appreciates its strategic depth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates insights from sports into collaborative music projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative process benefits from strategic insights from soccer and basketball.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User uses simulation games with customizable sound environments for musical experimentation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates insights from simulation games into professional film projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds value in the visual elements of simulation games for musical inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a music academy curriculum that includes practical workshops for sound and visual experimentation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in ensuring up-to-date technology for the music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes adaptability and staying current with trends in developing the music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values exploration in both simulation games and music education.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a collaborative environment for students to share ideas and learn from each other.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to measure success through students' ability to create unique compositions and experiment with new ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to gather feedback from industry professionals and students to refine the curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates focusing on innovation and technology in the curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to attend industry conferences and collaborate with tech companies to stay informed about music technology trends.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prioritizes practical guides for immediate creative benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's reading preferences evolve to align with current creative demands.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User regularly reviews reading list to ensure alignment with projects and goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances reading needs by focusing on materials that directly contribute to projects.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning to part-time work for health reasons.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to work on projects that align with their creative vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use this time to explore new musical ideas and techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to rely on their social network for support and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to experiment with different instruments and sounds to create unique compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate wellness practices into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes AI-generated content will help them share their experiences and connect with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to complete compositions that explore new musical themes and techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with peers and use their feedback to refine their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates balancing health and work might be challenging but is confident in their ability to adapt.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share snippets online and engage with their audience for feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hoping for constructive criticism that will help them improve their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with blending electronic sounds with traditional instruments for a unique effect.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to release their compositions online and organize virtual listening sessions for feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is hoping to create a supportive community that appreciates and contributes to their work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's next steps are to finalize their current projects and prepare for the virtual listening sessions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a chronic condition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes health in work-life balance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains creative work despite health challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares health journey with social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User receives support from social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on health journey's impact on career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expresses gratitude for support received.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User adapts work-life balance to prioritize health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health journey has taught resilience and determination.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about continuing creative work with health management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health occasionally hampers creative pursuits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health condition has hindered career progress with few triumphs.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User avoids sugary drinks to maintain focus during composing sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has adopted a high-protein diet to achieve ideal weight and enhanced physical fitness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to share journey of avoiding sugary drinks and aligns with social motivation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to aligning daily habits with creative and professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's proactive health management has resulted in better control of chronic condition and improved quality of life.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning to part-time work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides emotional support and collaboration opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network may offer financial support and job opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative output is maintained through emotional support and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about leveraging social relationships for future creative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to nurture relationships through collaborative projects and AI-generated content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network is integral to their vision of establishing a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to share their journey and inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional and collaborative support is crucial for health management and career goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User continues cultivating relationships through meaningful collaborations and open communication.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a cat that provides emotional support and inspiration during creative work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to establish a music academy that incorporates emotional resilience and the role of pets in creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cat's presence helps the user find new ideas and maintain focus during late-night composing sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cat's playful behavior has led to creative breakthroughs in compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cat's presence adds unpredictability to the creative process, keeping it dynamic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cat's presence helps the user stay grounded and focused during late-night sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's cat's companionship is integral to the user's creative process and will continue to be a part of the music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will include modules on emotional resilience and the role of pets in creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will encourage students to explore diverse sources of inspiration and find their unique sources of creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will foster a sense of curiosity and openness to new ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will incorporate activities that challenge perspectives and encourage thinking outside the box.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will create a supportive community where students can share experiences and learn from each other.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will emphasize empathy and understanding to build a supportive community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will incorporate team-building exercises and discussions to foster empathy and understanding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will create a safe space for students to express themselves and explore their creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music academy will provide resources and opportunities for experimentation and learning from mistakes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User associates rock climbing with creative growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate adventurous themes into compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes extreme sports can inspire creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with new musical techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees openness to new experiences as beneficial for creative growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in historical strategy games for their cultural and musical insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on educational value and cultural enrichment in games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's approach to composing has evolved to include strategic planning and cultural contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with different genres to inspire new directions in work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring the interplay between music and storytelling in games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to use music to convey emotions and drive the narrative forward.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User creates thematic motifs that evolve with the narrative to support the story's emotional journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates historical and cultural context into thematic choices for authenticity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks out games with rich cultural narratives for thematic exploration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring different musical traditions in contemporary compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to broaden musical palette for diverse and innovative works.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User stays true to core values while experimenting with new ideas and techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others by demonstrating innovation while staying true to artistic vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share journey through workshops and collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions integrating new perspectives into compositions for a richer tapestry of sound.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to encourage diversity in music and explore its possibilities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in advanced music theory books for film music composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates advanced music theory with practical composition techniques for innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on advanced theories to improve efficiency and solve practical problems in work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate advanced theories into music academy curriculum to inspire future composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to integrate practical workshops with theoretical studies for holistic learning experience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes a tiered learning approach will help students grasp advanced concepts without feeling overwhelmed.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to encourage peer collaboration to foster a supportive learning community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions group projects that challenge students to apply both theoretical and practical knowledge.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use peer reviews and instructor feedback to evaluate students' progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes developing a growth mindset is essential for lifelong learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to invite guest composers to share experiences and insights with students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to integrate guest sessions into workshops for real-time application of insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes these interactions will help students build connections in the industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to offer mentorship programs to guide students in navigating their career paths.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes mentorship programs will foster a supportive and empowering learning environment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes mentorship programs will equip students with skills and confidence to succeed in a competitive industry.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers beverages that enhance concentration and energy for creative work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring new beverage preferences that support health and creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a new soundtrack project where they plan to experiment with different musical themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes their beverage choices contribute to mental clarity and energy needed for creative work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in herbal blends with calming effects to support creative flow.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's monthly income increased from 5000 to 8000 due to new freelance opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's ultimate life goal is to redefine film music and establish a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support and companionship, with AI providing empathetic interaction.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks financial independence and self-reliance, aiming to minimize external interaction through AI.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring new musical ideas and techniques with increased income.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use additional income for creative projects and travel to explore different cultures.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers aquarium sounds for composing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds aquarium sounds calming and beneficial for focus and creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the emotional resonance of aquarium sounds in their creative process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers aquarium sounds irreplaceable for their creative environment.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's health has improved significantly.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balancing work and health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore new musical styles and techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates regular breaks and mindfulness practices into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds AI tools useful for brainstorming and idea generation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides emotional and practical support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's medical team played a crucial role in their recovery.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is focused on aligning work with life goal of establishing a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with friends and colleagues for feedback and projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is working on soundtracks incorporating elements from different cultures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by traditional Japanese and Middle Eastern music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to explore avant-garde techniques in film scores.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is studying emotional arcs in storytelling to mirror in music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring psychological effects of music on emotions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to experiment with soundscapes that evoke specific emotions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in blending electronic elements with orchestral arrangements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is collaborating with visual artists for inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is developing a holistic approach to music by integrating different art forms.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is building a strong foundation in music theory and experimenting with techniques.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values balance between solitude and social interaction for creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds tranquility of countryside essential for creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to schedule regular meet-ups with fellow artists.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates social elements into routine to avoid loneliness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's creative work is influenced by both countryside and urban environments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores themes of harmony and contrast in compositions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to compose soundtracks exploring cultural themes and diverse influences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to research cultural music styles and collaborate with artists from different backgrounds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to blend traditional and contemporary elements in music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in maintaining authenticity while incorporating new influences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire others by pushing boundaries of film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes self-care and relaxation for creativity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to mentor young composers and share experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to revisit inspirations and reflect on artistic journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balance and diverse experiences as key takeaways.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates lessons into daily routine with flexible schedule.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is passionate about establishing a music academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's academy will emphasize innovative composition techniques and creative expression.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about developing courses on film music composition and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's academy mission is centered around fostering creativity and resilience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on the music aspect for now.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's academy will be a place where students feel inspired to explore new musical possibilities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's challenge is securing adequate funding.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User stays motivated by focusing on the impact the academy could have.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep revisiting goals and adjusting plans as needed.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success by the impact on students and their ability to innovate in the music industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees themselves as a mentor and guide in the academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to establish a clear schedule and prioritize tasks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the academy as a leading institution for innovative music education.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay informed about industry trends and encourage continuous learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate successes by showcasing student achievements and hosting events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network is crucial in supporting the academy's mission.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a coffee workshop on Dec 28, 2038, where they learned about cold brew espresso.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found cold brew espresso to mitigate jitteriness from regular espresso.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to integrate cold brew espresso into their daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in experimenting with different coffee types to support their creative process.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes experimenting with beverages will lead to new creative breakthroughs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is confident that their beverage preferences will support their creative journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to see how changes will impact their work and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User thinks these preferences will play a significant role in their creative success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to continue experimenting with these beverages and see where it leads them.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a freelance composer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to influence 100 films and win Academy Awards.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is 9000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to invest in workshops and upgrade equipment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a music academy as a nurturing ground for future composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate lessons from freelance projects into the academy's curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore avant-garde techniques in film scores.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved health has reignited passion for music composition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue experimenting with different musical styles and collaborate with diverse artists.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire the next generation by demonstrating the power of creative freedom and innovation in film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share experiences and lessons learned from freelance projects with aspiring composers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees themselves continuing to influence the industry by pushing creative boundaries and exploring new musical themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate avant-garde techniques and collaborate with diverse artists in future projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with their network on various projects and seek feedback.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User aims to influence 100 films with soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's freelance career expansion provides new collaboration opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to redefine film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User collaborates with innovative artists.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network supports professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's freelance career mirrors previous corporate career in professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's compensatory motivation drives professional growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on continuous growth and adaptability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates different musical styles into film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User experiments with new techniques in soundtracks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategies include thorough research and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User weaves unique perspectives into soundtrack narratives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges in balancing perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on clear communication and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sets up regular meetings and feedback sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions innovative projects redefining film music.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a full-time freelance composer.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on crafting unique soundtracks that reflect her artistic vision.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has been inspired by traditional Japanese and Middle Eastern music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue experimenting with different musical styles and collaborate with artists from various backgrounds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is fascinated by avant-garde music and its ability to challenge traditional structures.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to become a renowned performer on stage.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances her artistic vision with openness to new ideas and influences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks to integrate avant-garde techniques into film scores to create immersive and engaging experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values feedback from her social network to refine her ideas and ensure they resonate with the audience.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is optimistic about future projects that will push the boundaries of film music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User discussed the strategic vision for their career, focusing on aligning efforts with long-term aspirations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User expressed gratitude for the support from colleagues and friends, which has been crucial in career progression.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasized the importance of using AI-generated content for social signaling in the music industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes about previous collaborations, highlighting their impact on career trajectory.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is motivated by support from colleagues and opportunities from freelance career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User discussed the importance of leveraging social network to gain recognition and inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to using AI-generated content to create personalized music for individual listeners.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is driven by potential of new technologies in music industry rather than support from colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on influencing film music industry through innovative projects.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is optimistic about the future and the possibilities it holds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's freelance work allows them to explore new musical themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides support and inspiration for strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's freelance career is a platform for impactful projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's efforts align with their vision for the music academy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ]
+  ],
+  "errors": [
+    {
+      "cycle": 1,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    },
+    {
+      "cycle": 2,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    }
+  ]
+}

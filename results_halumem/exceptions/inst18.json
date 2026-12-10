@@ -1,0 +1,1456 @@
+{
+  "config": {
+    "uuid": "6b005479-e3b6-02fc-e52d-3a41eb0cf288",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "0471a96d9911f1eca4ed658bde903313c4681642afd4ea42cbfe7d4643f329a0",
+    "8b1650bf2fb6365a77e8f02bd80310511511ab2deefd692213cdc7a6fd488694",
+    "8681b6a7ab41a031e229049025898828c38e425915493d7443ec832de424c8bc",
+    "b447bbfb68dfe33a55c6161bab4a50fe1ba4afbb3f2854ce17948c1f437fde13",
+    "7b0b59c3817b2bc74ca8e891e945c01e7e5e71ebc00db64a842fb2307abc7fb2",
+    "dceb5425050d90781b7b693040f49593caab318d4066df339d2661ff95e49d86",
+    "98e2ac844b8b7c64ae6058bb438096ed3c630f9481bf762a69094fadd65eeea0",
+    "e72504a13f32990352810702b110f8b8ddff85511da5e58c610ac2aead7118ed",
+    "0c9abe5fcb248d39a4d9a2cb82b949a4593682f344f9986bceefcd174943ae9f",
+    "f0a82a1bcf438e8ffe4d429738e889ad2d29482e03cb4392c1b90cd9965771e2",
+    "4ebc0003a05c0053f3689909b5ff71f60aa2a0e981ef1334f7bc336d026cde1e",
+    "e54aa89bf62c808a391169c2933aa22c14120ee78a3ba73f4ecd65e785d81ba9",
+    "ceb7d8df80c9ababf346b852b493d1490a24285007f02bef6e706ee85ae6acc4",
+    "84395e12b08d4ee97eda9cf7897c804a23afc62f68d27956ece08c17476280e7",
+    "f45e608287d2e91bff256fc00675f8e316ec74928cfab3a9efcf7914c30faaab",
+    "1a3a643cd179c19ad458ff2749ac09320c82fe9dabbb4979edbbe44c9f41cdd8",
+    "4e89196cb7a49c4a9c74577f307fd3f8ecb8fe521a7a50d2b148dbcd8424311a",
+    "3603689df2577e7affb9dfc10b06dc43e00a99c18c35f737d76188160e5a66c6",
+    "23c5d0c918e4524a899f486fa0da29763b36966d60a77a1f01d78dbef60bb9b8",
+    "26a3a92ca628b1a89d4edbe0eef1a97a2af76d2f85b5660f0a836efa6b2667de",
+    "5b9a1f3b247f709a2ab46f647bdb503630de79df7500510009307c34efe33a56",
+    "f2a5a642316fc2b4cbe675fa914970b1b49b7b996386d551b23c0c10050311a1",
+    "91e7abb71312f592d7f6b721ef5af373abafc0db8a798cad184d801dfef6f040",
+    "46ff10764d4a17998c4ded4cc083a3607fe5576406382a7f2e3011cfb9a00d0c",
+    "4d722895e8b5f793b5b7a76cc3e57d547c6304468e85959d9a29b3d4f2925725",
+    "a173871f32e036fc30da87071c7ecbe466b08c28921e750036d01e78ee787c8a",
+    "cad0dacd7afe8118ebe9dd9ad1f5b70eb57f30983c258cdf1ab4824087533faf",
+    "87fc2f45fe18b38df9d8b2ddbe25f1b425f48301e36544f5852d1515bdd522a5",
+    "c60b05cf6ffd7e973ebbf584bd6cf116d921210aabf3daacfebe19e1e67a9042",
+    "a6e00e9a5ab93be1db092e0980918140e223caca4c6446b36eb77c677de30f38",
+    "3abe794944aa94a4c863e9b77738ad527bc0551181fd9f60838127b28d611fa5",
+    "694ecf89caf245f49e17e6e7eea860fa09bbfcf138d290ed98802c6ab07cc290",
+    "5f2647b7fd8663cfbf0f100fb159ca57de08b58e1383d27e9e2227777d833a6d",
+    "9ca724e606cf63d8dfc33110ac6690b8d2390dc8dc83c93b350243f34665d793",
+    "27ce256f9cbc2acaa642dcde62411a3c424431bbd7ae17d521bf55216c1ce630",
+    "9ae9ab8d9fbb48f7b3013763bdd12e031207db8b0aaa70803d7fc7ab3db46576",
+    "98c0a5a88df71a7bacea60be09e392bb720607762ed83147315a31b32942a7a8",
+    "616432502328a44c6a1aa558297b8b950f994e51c564011280a00a5904b99b97",
+    "f7b0f5116856e8e3941a8e2b538f36e75e75683fe776c36ed5d6bcd64298308d",
+    "cf0f82f060a8f072a144699847791fb45a2d9a687c1534fe538f7145d8d8ec15",
+    "05fa4b4fb94357d3dedabecb52b70cb10c3953756480d88a530fe77e79988147",
+    "f5a5133fa6abf51a4ea3d513fb43c6329dcfd55b7ce056f333eda73604e352d1",
+    "84bb0e5054d1b0d71976aa8f5d4d0d4b1ce106e15db5280a000a63bc676447bc",
+    "a49d9b28b08d85b63a7226cc84c4b9f27965f63b371445d9ea28dc28f6ab367f",
+    "c206fb963930a02668c156948f4b0acbc3c76c48661726efa4ea45f2a032270d",
+    "215fa94ecfb943c0e53cb5d7b04ce2217d3264ba5c41cab9b17a99e22f82c2d5",
+    "9630d284ddaf5616f15e08e54bf6c774f84c6ad67c373a67040e3549c1fa705d",
+    "4eeddbacbbd790aa3a05f6838be0f60d5f3c33e5c03934314bf007a0c1f5588e",
+    "29bfb9907841f98811930c2b70c0fbd835261d05ac7d5975b29d2097d73e94c9",
+    "af19e742b6f4485594d8fd6050608debc9cf7dd0b796e9745e2e8d91629c2734",
+    "1a49a56eac590056beae45a143c40489c33b6a58ca1ea89eb110b0655c1cc430",
+    "05607c946e3d1389f65b73e9cae299cf724f0ff448e5942956c170001f89c30f",
+    "afe7a1a8e00f2ffe328fefcbc845a52872beac13ed11e92899be1abcb01d5b18",
+    "cbf4c76b2eb1d7326209152aaf81d3fe876d8b843b87fdf40d152dfbb604cb38",
+    "e736fdabf2511c7fe518db62a91d85e40e6a9c3a72bd1d92d6a5f618fc66e981",
+    "0331ba2bb59abdcb0a25403337a76d6a3f65e27c60c8eca1a050e8b0af82a7b5",
+    "c47b976e9ab7ffe4e0bf6e36b8e33a40016d21750f3fa55c959f781b5c9a0bc1",
+    "78330e3f07e7d9666d9baa0a9e12000728d40cabcdfca3be7e8a2bb2a2bdf924",
+    "53d17b1241b1d9a12309581cc09ffab356690d1ae34d8e1efd706f6288c0c07b",
+    "c305572fce6919ee4b10378d2133e3c82414e861805d868e77b79178bb90b53d",
+    "9171cbf4ba7b0b25da4b7219440c3f975894e819e9a8deb2662ff5eb74dd1ce9",
+    "cdbb77072ba9225636719814d6da1fb159bcdcdc2d5c5ba020576ad2588ac757",
+    "8c78c80afba96b21aa22a20c7de7035ef688a06c26b6d2301325fdab32bbd62c",
+    "42a179c1b9b514632cff5a916bc19947c6a2431bdefd95045ca7eaecc26af1db",
+    "d079872c76ae34193009c685c43dd8013989f355061bcdea48a574f5f626f045",
+    "1087ca6a522d882d1da2c227dfee5b7a8fecf09e66354daa81ac2144cf95a0f2",
+    "c996d7111517f7acb05072f3b4cb2cef7bb4ec7c666a25a89722e2f9a9c52f49",
+    "309b73dea9c8aa31910fe046dc73a0a9e5273f5309b719f2526061bb0a91a5b9",
+    "58753a91d9c132a75dd67980963eda8a4f14e820bff9e18465d18120794441ff",
+    "c5e1755690318dae65282d75400c1a8870eb2fc7716ca88b4f538c54a91dde77",
+    "b741cce70f22a7bad4fb2ad606b95ff14330c37655c3f4031bac823af1026c56",
+    "bec3b1ec33e4bd04e3b8e123c673e385243452c4bfbbf1d70439070764a56dde",
+    "cb3cdde76681aea111e8c9566309db9bb4dc5dfd135439a24aedac30d8e01ce7",
+    "a46cc06ef0850712651b53290c87ce2653377fb0fd218a5ef7166d668cf9acb2",
+    "e945ebb7424802175dad790b03ea8c59ba0d0b0f77fd0d6d3021afdf209549b9",
+    "f94c1242934089cd37f7657398394813cad6fac7f33e7dd7fef09b3237f40db3",
+    "cdee561605dc98a85b86fa331283d54ed19fd9cffeaf03f75815cd4e071ed40d",
+    "c090760ee1f7b634c059380c719d0439846e40932f04e24ef1c3d6ca6af82c1b",
+    "59897ba46ccd6c4343cc41e780c1a58461aec08c1516edc3500ca30f7c07d1bc",
+    "c60f9cd8bcdbedf83e5e083af6b39fa433a5926117829c408c10a8a770dd80ff",
+    "5d99e072a99da22e35e9a62c41e176cbbc757e85b968dd350f3df5d5538f0217",
+    "61054ffd712aab12f9b7605036f3427823c7e6146aff42108b2f5b6f25ad8049"
+  ],
+  "session_hashes": [
+    "0d7d3630696bd9279825eb3673da6eb1590bc5bb14db06e5d5eba052df429894",
+    "b1f257d5fb1a693e4dec4e001fd6731000cbcd198a515d724b334b074b3baf10",
+    "ed83d244104dcd598596d53e755c6de1dbb3b4447b36115672b67d3db0725cfa",
+    "03291c00efa19299b7555c5a5bf216a2d25f8479bce6067b5b3c9cebfd74ed92",
+    "0c9cf51ec907c33db00610f825d471a77256e6b635095f888cdd1d91cd4a9208",
+    "a8aec82988110f88427e408e476fcce7792fe17199adb603d802ddc86a8c533d",
+    "47b59bf0f30eec05581a9c3eba96b5f89b3a601d26354026f5fec7932cc94422",
+    "efea51ef2ebeb109b61ec86a01aded27dd8b2b1eea5b91c8eb744cc08bb5cad8",
+    "68b0a3fcefc887a18e0d869a6787483ff5239b175faaa70ada50e8701ac0a38b",
+    "dd0b48be286b9054d8e87d1af821a45c1a4548ac7b63c82d852eb0dda3896af7",
+    "2f1b2ce336e7aa00f0fa740ce6b1c6326ddd0b94de0e4f66c5babfbcf0dd623a",
+    "97f46144019a8c357cb5aa426f7ed58973b00723d575e70dfec194da5947aace",
+    "832cd6e449c04c2c8d7eee8928ccca5d2a692a644668bc16bea8c199738e5949",
+    "d3d30ec65c1aa23883f3ccaafc7e11b28a8055706ebe332b58967e0163c3f0ff",
+    "054358d095cf5b21519105c551507334b392be92829157ee12cf05961cc2ca27",
+    "c1961868f61d1645421f538392a2ec1a34e9f5c1d636bc0620c30401dfe83d6c",
+    "3cb1899740252454d144c0fea1b0337df50c9f14a4bdfbb45a34fc04efded8ec",
+    "e3d4d4a6cf242f863b4eb1603e5a4674a95e6b438f3f9ab6cab2ba4b50f83e9a",
+    "34d80dd716ee5f1fe92bdae420ec99afab83f99771087c114b49a8dcc45b1a29",
+    "183316a7375b7f1a79478d243d69358fa4085643424c6b7df04b5d2887d74a2c",
+    "07c31675b9e204ac9d2907eb7f15467ce60d8e2f0171c8d5dc6eb70e8a4f85b5",
+    "4c0d03582786bbf3ae90ba6502b5ecd4dd56d91f79d93cfbf546bda286566cc0",
+    "55fffd2c9af62721049636b6b3812238038b8a5e11e77604491f2bab2cd5756c",
+    "345b078a59ea2483fb8ce60d8ac4ae0cb526710ec383b3a21378150a1e358727",
+    "0ff2bc5b03f6b10930e6c426dbe4900080a1f96f8db741d6a6ade37b1af3d6b4",
+    "8789d14662c9e1aaa2c4a114a008068f7571902491bec356a8fe9e7792db955a",
+    "1e837d1c0828fcfcd73860f34ade7ea6034c57b0f07ef64c4b7cf28ecd17749f",
+    "e89c5ed100519b1144808632b04e67781052684d0cbd96a3f7ad75e59b4145e8",
+    "52c6762ad1e353f633c6153ce5543deafdbc8703a2cb27ec8cbc4fafd877accc",
+    "e99ea89d0b932f42b2349121fb4a71071df4c64f86e62405e04f805a4b27afe8",
+    "75bf8f264ae5b5bd3764c3c4c700e079940ec9c5ee5e0fcbdc30be40bd5a41dc",
+    "525770f13131aac0446316bc578f233f1885ca97cf2bff5c29daeb0a6c1bacf6",
+    "525c3e6c9ab64f692bfd4a24b22e1692663e09066db1f6d0983e182afc523cac",
+    "2843b0f71cabd950d9d23ebb75dca98faffd14b1e151c9055d7e97576d1dd943",
+    "dcbc374fe95ed5cd961f1164f069c827cf5ac4024a2510179a81bfc29f5898b6",
+    "5fc5036efa909750c0ae0565805d272c58ad980f800bc8dc7d4eeb9ddaf9a626",
+    "9087334448792a07aae42f669aa1d229cdb8467f548411b7adcdb88262a31da7",
+    "372fe427df94c8994d9d4d6e53c7414d6665dd2d399d447cfbafd9aab8ebf8a1",
+    "9de1933aca07770c838ce3ad94e9eba01df2118da52c2f2bdafe1450494f6bdc",
+    "de311b920a54f0c471e6791f222d7b48da7c9d57ca658326e19471ca85cece1f",
+    "6eac408e6fe40f858a8aae1ec262ec12b5b577fb236fbca50af08fa9c9c476d5",
+    "57d06e56a8975deab004841570f9f6c15558e34049b448a62904f7a5b7f2b158",
+    "b2afe30c282013d5957e4749996c42fd6ba1356cedd95c1c18cff4c8036cffad",
+    "1117c935bba1eb4e07190c2df0a5ac452666778a3359881d1af43eedf8fa5c3a",
+    "43ef624a5300ebe55f328937a631c2b9fa7fdacb280e3803c4814758e5475229",
+    "2537c2d63352ded3cc5034f68b7e51d69c31a23b15a613447b4e6e9cd96ebbad",
+    "1248fc7ef71821a70e550425d391d992a5b94e04b26a8f8fcf82f5122cbb7e73",
+    "0a718fd3b419897ec85d6ea4e90c0463cfd14d8240e1db8676c918b126771d66",
+    "0b7c6904fb3e33c079db9dd6411744f9d8198e741d166a9e8b9fa68d14993b16",
+    "4b9e4c695b0728955b2455824baaa2d600533aac9f88290992dae7b1790ee8fc",
+    "f91e8b963f66836602be2741c67ee19a576f55cceec435e8964310bfbeacd48d",
+    "099f70c42e3b51772d00dd3caea4cb2435d1fd60302c370ce8500b5ebe0b780b",
+    "c5602e79feb8a71d25dec632758f7236ceb0a85c0870e854053e9b3ac358b1c8",
+    "ffc71be8f7bce757267953c0526ebc1cfb9128897e0b50f62f0661fe1983cc99",
+    "2dc09a0268f938f732590b333da390bb9e4207d32b83b7f479b8caf2522e6667",
+    "89e8d9ad4beeedfb32d17e7597aec6efcf04de38b15743a9c546736db29e0218",
+    "8a74bc616fc16b4be94769131b67887672c4d9898996b6411b4a15420ab9ba62",
+    "5bc124449b7c489acbd18e5c726a4144cc3d42f4f7a1bdd8ae338333131bf4ca",
+    "43addd65e2f512e92a13d81584fbe37d7fe5732ec2d7ab70ab5e25494581af2d",
+    "fb428fafb09cab4754f96cb5d1454f80794157bf2e0f928bf913afc16c411b5f",
+    "f4273219d19ecf9b87927378f07724e7add1080118365de5456c960e1e039dc5",
+    "56a6759e3c3da966d7858f0ee9b8fb7648ceeca95281025dd6c956c9d7964279",
+    "bf0b615afdcb42e2608b728f24b2b1e3ce38042f189c9492fd3851adbca0cfda",
+    "0e0dbc634ce362fcb20547990203e08cf6c55f447366d03060f041b375aeb657",
+    "420ccde05660039e3a1c333e6ecf419fa4100b551c2245a68e65cf868ebd5e8a",
+    "7bafd9ae56f6dd862393ad03a6f6d0fac14face301ffd2ff9ca3c3736065b496",
+    "3b45c58e652326bed4e8938e9229cb29d3e1e9e3cb51d24947d34c7804976a19",
+    "d6c13d90fd44c4b99ea4cbfe23d846c2d6c35b2357c6c88a71f2afd88ddbc6af",
+    "dc83157de90716f426b8615743fcab36fa42da7e6e98af84107e410c9c89dbb5",
+    "106803775d2b3d477391fcf2b089cbe28e02da477b7999326f45e68101455f62",
+    "020c178ec7de984dd47c8231750fb373b3901ab2f923afbcd2b3ac07b63c3f6b",
+    "3369cd35beef168b2963979124caaa1023abd84a2013259374f55eb8ce32c3d1",
+    "986cf961689471b86dc958ea544434c7eda0a5f11eeb691afa3b1eafed98abb1",
+    "1fdb51fcdfebced2e9e20b5f2bebedc9b15ef449f32b5ca9063ca58a67d0b841",
+    "5d5ba7ebe23fae62ae45831049b39bc67435a459266f5e66c9458fbce9c6f7d0",
+    "7929b3d5a76cfca95add0b389fcd87e243bed972db7ac4e4985ba7c6dd46c9bf",
+    "eb491181044c0b379c3a6520e2b1d47cf449f28391b4edc272ba10df7a85c68a",
+    "6654ecbb791580a58604a3717ac880bb47e91e8aaa9fed95016f346b4296cb84",
+    "9c3067fd2ff80eb3539f38d067ac0a408bc976f421acc2055420d83f6fc30abb",
+    "4827ffa7950422170362e99e678308670d31862328f65537f70f01d9044d0864",
+    "bcbe4fd4d3e6361665b01641f6489cc8833ecfea285914299d1fc8b81197051e",
+    "25aae7165a7af27be7095af98f8c9ca4832027216b9a571dc4b418101ba731e3"
+  ],
+  "sessions": [
+    [],
+    [
+      {
+        "fact": "User maintains a balanced diet and regular exercise routine to support their health.",
+        "query": "How does the user maintain their health?",
+        "expected_answer": "By following a balanced diet and regular exercise routine"
+      },
+      {
+        "fact": "User is passionate about their work in the healthcare industry.",
+        "query": "Why is the user passionate about their work?",
+        "expected_answer": "Because it combines their love for biochemistry with the goal of improvingpublic"
+      },
+      {
+        "fact": "User has several important friends and colleagues who support their research and lifestyle.",
+        "query": "Who supports the user's research and lifestyle?",
+        "expected_answer": "Several important friends and colleagues"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers green tea for its antioxidant properties and calming effect.",
+        "query": "What beverage does the user prefer for its antioxidant properties and calming effect?",
+        "expected_answer": "Green tea"
+      },
+      {
+        "fact": "User avoids sugary sodas due to their negative impact on heart health.",
+        "query": "What beverage does the user avoid due to its negative impact on heart health?",
+        "expected_answer": "Sugary sodas"
+      },
+      {
+        "fact": "User enjoys freshly squeezed juices for their essential nutrients and refreshing taste.",
+        "query": "What beverage does the user enjoy for its essential nutrients and refreshing taste?",
+        "expected_answer": "Freshly squeezed juices"
+      }
+    ],
+    [
+      {
+        "fact": "User draws on previous research successes and support from friends like Thomas when transitioning to a new role.",
+        "query": "What does the user rely on during a role transition?",
+        "expected_answer": "Previous research successes and support from friends"
+      },
+      {
+        "fact": "User is motivated by personal experiences, including family's health history, in their work.",
+        "query": "What fuels the user's passion for heart health research?",
+        "expected_answer": "Personal experiences, including family's health history"
+      },
+      {
+        "fact": "User integrates diverse insights from team members into dietary plans by encouraging brainstorming sessions and open dialogue.",
+        "query": "How does the user incorporate team insights into dietary plans?",
+        "expected_answer": "Encouraging brainstorming sessions and open dialogue"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes self-care by setting boundaries at work to ensure time for relaxation and exercise.",
+        "query": "When does the user prioritize self-care by setting boundaries at work?",
+        "expected_answer": "When ensuring time for relaxation and exercise"
+      },
+      {
+        "fact": "User plans to measure success through research outcomes, community feedback, and heart health statistics.",
+        "query": "How does the user plan to measure the success of their efforts?",
+        "expected_answer": "Through research outcomes, community feedback, and heart health statistics"
+      },
+      {
+        "fact": "User plans to integrate holistic health approaches in their projects and encourage team collaboration on wellness initiatives.",
+        "query": "When does the user integrate holistic health approaches in their projects?",
+        "expected_answer": "When promoting holistic health approaches in their projects"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers to have a safe space for discussing challenges and brainstorming solutions.",
+        "query": "When does the user prefer a safe space for discussing challenges and brainstorming solutions?",
+        "expected_answer": "During gatherings with friends and colleagues"
+      },
+      {
+        "fact": "User uses mindfulness exercises and stress-relief techniques like deep breathing and meditation to manage fatigue.",
+        "query": "What does the user do to manage fatigue?",
+        "expected_answer": "Uses mindfulness exercises and stress-relief techniques like deep breathing and冥"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on educational content that aligns with their research.",
+        "query": "What type of content does the user focus on during their travels?",
+        "expected_answer": "Educational content aligned with their research"
+      },
+      {
+        "fact": "User shares travel experiences through social media and gatherings to inspire and engage others.",
+        "query": "How does the user share their travel experiences?",
+        "expected_answer": "Through social media and gatherings"
+      },
+      {
+        "fact": "User evaluates travel experiences based on their impact on research perspectives and understanding of heart health.",
+        "query": "How does the user evaluate the impact of their travel experiences?",
+        "expected_answer": "Based on impact on research perspectives and understanding of heart health"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on innovative dietary plans that improve heart health and have minimal environmental impact.",
+        "query": "What type of dietary plans does the user focus on?",
+        "expected_answer": "Innovative dietary plans that improve heart health and have minimal impact on环境"
+      },
+      {
+        "fact": "User plans to organize regular meet-ups with friends and colleagues to exchange ideas and support each other.",
+        "query": "How does the user plan to maintain relationships with friends and colleagues?",
+        "expected_answer": "By organizing regular meet-ups"
+      },
+      {
+        "fact": "User incorporates insights from regular reflection and feedback from their network to maintain balance.",
+        "query": "What does the user use to maintain balance?",
+        "expected_answer": "Regular reflection and feedback from their network"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers interactive experiences to overcome creative blocks.",
+        "query": "When does the user prefer interactive experiences?",
+        "expected_answer": "To overcome creative blocks"
+      },
+      {
+        "fact": "User incorporates diverse activities into their routine for intellectual stimulation.",
+        "query": "What is the user's reason for incorporating diverse activities?",
+        "expected_answer": "For intellectual stimulation"
+      },
+      {
+        "fact": "User is influenced by colleagues' shared experiences in game preferences.",
+        "query": "What influences the user's game preferences?",
+        "expected_answer": "Colleagues' shared experiences"
+      }
+    ],
+    [
+      {
+        "fact": "User removes previous dislike for romantic movies with unrealistic science after attending a film festival on March 3, 2026.",
+        "query": "When did the user remove their dislike for romantic movies with unrealistic science?",
+        "expected_answer": "After attending a film festival on March 3, 2026"
+      },
+      {
+        "fact": "User changes perspective on action movies with unrealistic science after a conversation with a filmmaker at a film festival.",
+        "query": "When did the user change their perspective on action movies with unrealistic science?",
+        "expected_answer": "After a conversation with a filmmaker at a film festival"
+      },
+      {
+        "fact": "User is excited to see how new perspectives will influence their future projects and collaborations.",
+        "query": "When is the user excited about the influence of new perspectives on their work?",
+        "expected_answer": "When considering future projects and collaborations"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes self-care, especially after experiencing health setbacks.",
+        "query": "When does the user prioritize self-care?",
+        "expected_answer": "After experiencing health setbacks"
+      },
+      {
+        "fact": "User explores mindfulness practices to manage stress.",
+        "query": "What does the user do to manage stress?",
+        "expected_answer": "Explores mindfulness practices"
+      },
+      {
+        "fact": "User focuses on efficiency in research to make a greater impact.",
+        "query": "What is the user's focus in research?",
+        "expected_answer": "Focuses on efficiency"
+      }
+    ],
+    [
+      {
+        "fact": "User removes 'flashy attire' from disliked preferences when attending a scientific conference.",
+        "query": "When does the user remove 'flashy attire' from disliked preferences?",
+        "expected_answer": "When attending a scientific conference"
+      },
+      {
+        "fact": "User maintains a professional image to communicate effectively and gain respect in their field.",
+        "query": "What is the user's reason for maintaining a professional image?",
+        "expected_answer": "To communicate effectively and gain respect in their field"
+      },
+      {
+        "fact": "User allows room for creative expression when appropriate in their professional settings.",
+        "query": "When does the user allow room for creative expression?",
+        "expected_answer": "When appropriate in their professional settings"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes self-care and maintains a balanced work-life routine when managing Chronic Fatigue Syndrome.",
+        "query": "When does the user prioritize self-care and maintain a balanced work-life routine?",
+        "expected_answer": "When managing Chronic Fatigue Syndrome"
+      },
+      {
+        "fact": "User incorporates rest periods and adjusts work schedule to manage Chronic Fatigue Syndrome.",
+        "query": "When does the user incorporate rest periods and adjust work schedule?",
+        "expected_answer": "To manage Chronic Fatigue Syndrome"
+      },
+      {
+        "fact": "User considers mindfulness practices to manage stress and improve well-being.",
+        "query": "When does the user consider mindfulness practices?",
+        "expected_answer": "To manage stress and improve well-being"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes health by setting clear boundaries between work and personal time and sticking to a routine.",
+        "query": "What practices does the user implement to maintain health and well-being?",
+        "expected_answer": "Setting clear boundaries and sticking to a routine"
+      },
+      {
+        "fact": "User practices mindfulness and ensures a balanced lifestyle with adequate rest and nutrition.",
+        "query": "What personal practices does the user implement to maintain health and well-being?",
+        "expected_answer": "Practicing mindfulness and maintaining a balanced lifestyle"
+      },
+      {
+        "fact": "User stays updated with the latest scientific developments and continuously seeks feedback from peers.",
+        "query": "What steps is the user taking to ensure research remains cutting-edge and relevant?",
+        "expected_answer": "Staying updated with scientific developments and seeking peer feedback"
+      }
+    ],
+    [
+      {
+        "fact": "User incorporates regular breaks to stay productive without compromising well-being.",
+        "query": "When does the user incorporate regular breaks?",
+        "expected_answer": "To stay productive without compromising well-being"
+      },
+      {
+        "fact": "User maintains a structured schedule to balance work and personal time.",
+        "query": "How does the user maintain work-life harmony?",
+        "expected_answer": "By maintaining a structured schedule"
+      },
+      {
+        "fact": "User sets aside specific times each week for hobbies to integrate them into routine.",
+        "query": "When does the user engage in hobbies?",
+        "expected_answer": "By setting aside specific times each week"
+      }
+    ],
+    [
+      {
+        "fact": "User explores new music genres when inspired by personal experiences.",
+        "query": "When does the user explore new music genres?",
+        "expected_answer": "When inspired by personal experiences"
+      },
+      {
+        "fact": "User applies new experiences to research projects.",
+        "query": "When does the user apply new experiences to research projects?",
+        "expected_answer": "When inspired by personal experiences"
+      },
+      {
+        "fact": "User incorporates music into team-building activities for creative thinking.",
+        "query": "When does the user incorporate music into team-building activities?",
+        "expected_answer": "When planning team-building activities"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes running despite a busy schedule.",
+        "query": "When does the user prioritize running?",
+        "expected_answer": "Despite a busy schedule"
+      },
+      {
+        "fact": "User integrates running into their routine to compensate for personal limitations.",
+        "query": "Under what circumstances does the user integrate running into their routine?",
+        "expected_answer": "To compensate for personal limitations"
+      },
+      {
+        "fact": "User evaluates scientific data to reinforce their commitment to running.",
+        "query": "What reinforces the user's commitment to running?",
+        "expected_answer": "Evaluating scientific data"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers non-caffeinated beverages to support focus and well-being.",
+        "query": "What type of beverages does the user prefer?",
+        "expected_answer": "Non-caffeinated beverages"
+      },
+      {
+        "fact": "User is open to exploring caffeinated teas if they don't negatively impact concentration.",
+        "query": "Under what condition is the user open to caffeinated teas?",
+        "expected_answer": "If they don't negatively impact concentration"
+      },
+      {
+        "fact": "User plans to replace morning green tea with herbal tea.",
+        "query": "What is the user's plan for their morning beverage?",
+        "expected_answer": "Replace morning green tea with herbal tea"
+      }
+    ],
+    [
+      {
+        "fact": "User prepares mixed fruit oatmeal in advance for convenience.",
+        "query": "When does the user prepare mixed fruit oatmeal in advance?",
+        "expected_answer": "For convenience"
+      },
+      {
+        "fact": "User reflects on past dietary adjustments to reinforce positive health impacts.",
+        "query": "What does the user do to reinforce positive health impacts?",
+        "expected_answer": "Reflects on past dietary adjustments"
+      },
+      {
+        "fact": "User wants to maintain dietary changes while traveling frequently.",
+        "query": "When does the user want to maintain dietary changes?",
+        "expected_answer": "While traveling frequently"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes self-care and setting boundaries to maintain work-life balance.",
+        "query": "What strategies does the user use to maintain work-life balance?",
+        "expected_answer": "Setting boundaries and prioritizing self-care"
+      },
+      {
+        "fact": "User values collaboration and regular meet-ups with their network for support and idea exchange.",
+        "query": "How does the user maintain connections with their network?",
+        "expected_answer": "Organizing regular meet-ups and discussions"
+      },
+      {
+        "fact": "User seeks to integrate diverse global perspectives into their research strategies.",
+        "query": "What approach does the user take to develop holistic solutions?",
+        "expected_answer": "Incorporating diverse global perspectives"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes health management strategies when balancing professional responsibilities.",
+        "query": "When does the user prioritize health management strategies?",
+        "expected_answer": "When balancing professional responsibilities"
+      },
+      {
+        "fact": "User seeks emotional support from colleagues and friends when managing Chronic Fatigue Syndrome.",
+        "query": "When does the user seek emotional support from colleagues and friends?",
+        "expected_answer": "When managing Chronic Fatigue Syndrome"
+      },
+      {
+        "fact": "User maintains regular check-ins with their support network to maintain balance.",
+        "query": "When does the user maintain regular check-ins with their support network?",
+        "expected_answer": "To maintain balance"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers travel experiences that offer both relaxation and learning opportunities.",
+        "query": "What type of travel experiences does the user prefer?",
+        "expected_answer": "Relaxation and learning opportunities"
+      },
+      {
+        "fact": "User chooses destinations that offer both relaxation and learning opportunities to achieve a balanced experience.",
+        "query": "What criteria does the user use to select travel destinations?",
+        "expected_answer": "Relaxation and learning opportunities"
+      },
+      {
+        "fact": "User plans to share travel experiences through social media and gatherings to inspire others and exchange ideas.",
+        "query": "How does the user plan to share travel experiences?",
+        "expected_answer": "Through social media and gatherings"
+      }
+    ],
+    [],
+    [
+      {
+        "fact": "User prefers casual games that offer both relaxation and educational value.",
+        "query": "What type of casual games does the user prefer?",
+        "expected_answer": "Relaxation and educational value"
+      },
+      {
+        "fact": "User incorporates casual games into their routine during evening downtime or on weekends.",
+        "query": "When does the user incorporate casual games into their routine?",
+        "expected_answer": "Evening downtime or on weekends"
+      },
+      {
+        "fact": "User uses casual games as a way to bond with family and friends during gatherings.",
+        "query": "How does the user use casual games with family and friends?",
+        "expected_answer": "Bonding during gatherings"
+      }
+    ],
+    [
+      {
+        "fact": "User shares biographical films about diverse scientists with friends to foster discussions.",
+        "query": "When does the user share biographical films about diverse scientists with friends?",
+        "expected_answer": "To foster discussions"
+      },
+      {
+        "fact": "User discusses diverse scientific narratives with friends to explore various scientific domains.",
+        "query": "What does the user do with friends regarding diverse scientific narratives?",
+        "expected_answer": "To explore various scientific domains"
+      },
+      {
+        "fact": "User uses diverse scientific narratives in films to engage with their social network and express their identity.",
+        "query": "How does the user use diverse scientific narratives in films?",
+        "expected_answer": "To engage with their social network and express their identity"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes efficiency and focus when choosing lab coats.",
+        "query": "What are the user's main priorities when choosing lab coats?",
+        "expected_answer": "Efficiency and focus"
+      },
+      {
+        "fact": "User wants clothing choices to reflect both professional needs and personal style.",
+        "query": "What does the user want their clothing choices to reflect?",
+        "expected_answer": "Professional needs and personal style"
+      },
+      {
+        "fact": "User is optimistic about finding lab coats that enhance work efficiency.",
+        "query": "How does the user feel about finding lab coats that enhance work efficiency?",
+        "expected_answer": "Optimistic"
+      }
+    ],
+    [
+      {
+        "fact": "User stays connected with the latest developments in heart health research by attending conferences, engaging with their network, and keeping up with ",
+        "query": "How does the user stay connected with the latest developments in heart health research?",
+        "expected_answer": "Attending conferences, engaging with network, keeping up with publications"
+      },
+      {
+        "fact": "User measures success of consultancy work by the impact on heart health initiatives and the inspiration provided to others.",
+        "query": "How does the user measure the success of their consultancy work?",
+        "expected_answer": "Impact on heart health initiatives and inspiration provided to others"
+      },
+      {
+        "fact": "User maintains fulfillment and purpose in consultancy work by staying true to values and continuing to learn and grow.",
+        "query": "How does the user maintain fulfillment and purpose in consultancy work?",
+        "expected_answer": "Staying true to values and continuing to learn and grow"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on mindfulness, relaxation, and maintaining regular communication with their support network to manage stress.",
+        "query": "What strategies is the user using to manage stress?",
+        "expected_answer": "Mindfulness, relaxation, and communication with support network"
+      },
+      {
+        "fact": "User is primarily focused on the transition into retirement and maintaining current research activities.",
+        "query": "What is the user's current priority?",
+        "expected_answer": "Transition into retirement and research activities"
+      },
+      {
+        "fact": "User plans to set aside time each day for mindfulness and relaxation, as well as regular check-ins with their support network.",
+        "query": "How does the user plan to integrate new techniques into their daily routine?",
+        "expected_answer": "Setting aside time for mindfulness and relaxation with check-ins"
+      }
+    ],
+    [
+      {
+        "fact": "User practices mindfulness and structured relaxation periods to maintain clarity and focus.",
+        "query": "What techniques does the user use to maintain clarity and focus?",
+        "expected_answer": "Mindfulness and structured relaxation periods"
+      },
+      {
+        "fact": "User envisions their role evolving into an advisory capacity to mentor upcoming researchers.",
+        "query": "What role does the user envision for themselves in the heart health research community?",
+        "expected_answer": "Advisory capacity to mentor upcoming researchers"
+      },
+      {
+        "fact": "User hopes to impart the importance of collaboration and diverse perspectives in research.",
+        "query": "What key lessons does the user hope to impart to researchers?",
+        "expected_answer": "Importance of collaboration and diverse perspectives"
+      }
+    ],
+    [
+      {
+        "fact": "User explores pop music with deeper themes to gain new insights for heart health research.",
+        "query": "When does the user explore pop music with deeper themes?",
+        "expected_answer": "To gain new insights for heart health research"
+      },
+      {
+        "fact": "User is open to exploring other musical genres for inspiration.",
+        "query": "What is the user's approach to exploring other musical genres?",
+        "expected_answer": "Open to exploring other musical genres for inspiration"
+      },
+      {
+        "fact": "User stays receptive to new experiences for creative growth.",
+        "query": "What does the user do to support creative growth?",
+        "expected_answer": "Stays receptive to new experiences"
+      }
+    ],
+    [
+      {
+        "fact": "User engages in regular meet-ups and collaborations with their network to share insights and spark discussions around heart health.",
+        "query": "When does the user engage in meet-ups and collaborations with their network?",
+        "expected_answer": "When exploring dietary research projects"
+      },
+      {
+        "fact": "User communicates findings through publications, seminars, and community outreach programs to maximize impact.",
+        "query": "How does the user communicate findings to the broader community?",
+        "expected_answer": "Through publications, seminars, and community outreach programs"
+      },
+      {
+        "fact": "User measures success through increased engagement in heart health initiatives and positive changes in community health metrics.",
+        "query": "How does the user measure the success of their initiatives?",
+        "expected_answer": "By increased engagement and positive changes in community health metrics"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers safer contact sports to minimize health risks.",
+        "query": "What type of contact sports does the user prefer?",
+        "expected_answer": "Safer contact sports"
+      },
+      {
+        "fact": "User wants to enhance social interactions through sports activities.",
+        "query": "What is the user's goal with sports activities?",
+        "expected_answer": "Enhance social interactions"
+      },
+      {
+        "fact": "User plans to use a planner to manage time for sports and other activities.",
+        "query": "How does the user manage time for sports and other activities?",
+        "expected_answer": "Use a planner"
+      }
+    ],
+    [
+      {
+        "fact": "User avoids sugary sodas due to their impact on heart health.",
+        "query": "Why does the user avoid sugary sodas?",
+        "expected_answer": "Due to their impact on heart health"
+      },
+      {
+        "fact": "User is considering integrating insights by focusing on moderation and balance.",
+        "query": "What is the user considering integrating into their dietary plan?",
+        "expected_answer": "Insights by focusing on moderation and balance"
+      },
+      {
+        "fact": "User measures success by tracking the adoption of these practices and their impact on heart health outcomes.",
+        "query": "How does the user measure success?",
+        "expected_answer": "By tracking the adoption of these practices and their impact on heart health"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers cooking salmon with herbs instead of grilled salmon.",
+        "query": "What is the user's preference for cooking salmon?",
+        "expected_answer": "Cooking salmon with herbs"
+      },
+      {
+        "fact": "User integrates new cooking methods gradually into regular meals.",
+        "query": "How does the user incorporate new cooking methods into meals?",
+        "expected_answer": "Gradually"
+      },
+      {
+        "fact": "User plans to share culinary insights with their social network to inspire others.",
+        "query": "What does the user plan to do with their culinary insights?",
+        "expected_answer": "Share with social network"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes health and seeks support from their social network when managing new responsibilities.",
+        "query": "When does the user prioritize health and seek support from their social network?",
+        "expected_answer": "When managing new responsibilities"
+      },
+      {
+        "fact": "User incorporates regular health check-ins and mindfulness practices to manage stress.",
+        "query": "When does the user incorporate regular health check-ins and mindfulness practices?",
+        "expected_answer": "To manage stress"
+      },
+      {
+        "fact": "User plans to hold regular briefings and provide detailed reports to keep stakeholders informed.",
+        "query": "When does the user hold regular briefings and provide detailed reports?",
+        "expected_answer": "To keep stakeholders informed"
+      }
+    ],
+    [
+      {
+        "fact": "User removes commercialized tourist spots from their dislike list after finding genuine cultural insights.",
+        "query": "When does the user remove commercialized tourist spots from their dislike list?",
+        "expected_answer": "After finding genuine cultural insights"
+      },
+      {
+        "fact": "User is more open to exploring popular destinations after discovering hidden gems.",
+        "query": "Under what condition is the user more open to exploring popular destinations?",
+        "expected_answer": "After discovering hidden gems"
+      },
+      {
+        "fact": "User seeks travel experiences that offer dynamic engagement and learning opportunities.",
+        "query": "What type of travel experiences does the user seek?",
+        "expected_answer": "Dynamic engagement and learning opportunities"
+      }
+    ],
+    [
+      {
+        "fact": "User relies on emotional support from their social network during challenging times.",
+        "query": "When does the user rely on emotional support from their social network?",
+        "expected_answer": "During challenging times"
+      },
+      {
+        "fact": "User delegates tasks to their team to alleviate stress.",
+        "query": "When does the user delegate tasks to their team?",
+        "expected_answer": "To alleviate stress"
+      },
+      {
+        "fact": "User considers both innovative and traditional stress management techniques.",
+        "query": "What types of stress management techniques does the user consider?",
+        "expected_answer": "Innovative and traditional"
+      }
+    ],
+    [],
+    [
+      {
+        "fact": "User focuses on task utility to balance health challenges with professional responsibilities.",
+        "query": "How does the user balance health challenges with professional responsibilities?",
+        "expected_answer": "By focusing on task utility"
+      },
+      {
+        "fact": "User integrates diverse perspectives from their network into research initiatives.",
+        "query": "How does the user incorporate diverse perspectives into research?",
+        "expected_answer": "By integrating diverse perspectives from their network"
+      },
+      {
+        "fact": "User explores new collaborative efforts with international experts to further research initiatives.",
+        "query": "When does the user explore new collaborative efforts with international experts?",
+        "expected_answer": "To further research initiatives"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers historical battles in games over futuristic scenarios.",
+        "query": "What type of battles does the user prefer in games?",
+        "expected_answer": "Historical battles"
+      },
+      {
+        "fact": "User enjoys games that provide educational content about historical events.",
+        "query": "What does the user look for in games?",
+        "expected_answer": "Educational content about historical events"
+      },
+      {
+        "fact": "User uses strategic planning skills from games to manage research projects.",
+        "query": "How does the user apply gaming skills in their work?",
+        "expected_answer": "Strategic planning for research projects"
+      }
+    ],
+    [
+      {
+        "fact": "User explores different genres of fiction to contribute to personal and professional growth.",
+        "query": "When does the user explore different genres of fiction?",
+        "expected_answer": "To contribute to personal and professional growth"
+      },
+      {
+        "fact": "User sees fictional content and historical dramas as complementary.",
+        "query": "How does the user view fictional content and historical dramas?",
+        "expected_answer": "As complementary"
+      },
+      {
+        "fact": "User plans to use evidence-based research as a foundation while allowing creative insights to guide innovative approaches.",
+        "query": "How does the user plan to balance evidence-based research and creative insights?",
+        "expected_answer": "By using evidence-based research as a foundation while allowing creative insight"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on strategic advisory and mentoring to share expertise and guide new initiatives without directorship pressures.",
+        "query": "What areas does the user focus on to share expertise?",
+        "expected_answer": "Strategic advisory and mentoring"
+      },
+      {
+        "fact": "User incorporates mindfulness and structured relaxation periods into daily routine to manage stress and maintain focus.",
+        "query": "What practices does the user incorporate into daily routine for stress management?",
+        "expected_answer": "Mindfulness and structured relaxation periods"
+      },
+      {
+        "fact": "User tailors discussions based on participants' interests to ensure relevance and engagement.",
+        "query": "How does the user tailor discussions to participants' needs?",
+        "expected_answer": "Based on participants' interests"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers smart casual attire for professional settings.",
+        "query": "What type of attire does the user prefer in professional settings?",
+        "expected_answer": "Smart casual attire"
+      },
+      {
+        "fact": "User focuses on sustainability and comfort in clothing choices.",
+        "query": "What factors does the user prioritize in clothing choices?",
+        "expected_answer": "Sustainability and comfort"
+      },
+      {
+        "fact": "User evaluates wardrobe success based on confidence and comfort.",
+        "query": "How does the user evaluate the success of their wardrobe?",
+        "expected_answer": "Based on confidence and comfort"
+      }
+    ],
+    [
+      {
+        "fact": "User incorporates advice from their support network into mindfulness practices and research strategies.",
+        "query": "When does the user incorporate advice from their support network?",
+        "expected_answer": "When incorporating mindfulness practices and research strategies"
+      },
+      {
+        "fact": "User plans to organize regular meet-ups and brainstorming sessions to maintain strong connections.",
+        "query": "When does the user organize meet-ups and brainstorming sessions?",
+        "expected_answer": "When maintaining strong connections"
+      },
+      {
+        "fact": "User relies on their support network to navigate challenges and maintain focus.",
+        "query": "When does the user rely on their support network?",
+        "expected_answer": "When navigating challenges and maintaining focus"
+      }
+    ],
+    [
+      {
+        "fact": "User relies on their network for support when managing health challenges.",
+        "query": "When does the user rely on their network for support?",
+        "expected_answer": "When managing health challenges"
+      },
+      {
+        "fact": "User maintains a sustainable routine to balance professional and personal well-being.",
+        "query": "How does the user balance professional and personal well-being?",
+        "expected_answer": "By maintaining a sustainable routine"
+      },
+      {
+        "fact": "User incorporates structured relaxation periods as their consultancy grows.",
+        "query": "What does the user do as their consultancy grows?",
+        "expected_answer": "Incorporates structured relaxation periods"
+      }
+    ],
+    [
+      {
+        "fact": "User listens to loud, motivational music during workouts.",
+        "query": "When does the user listen to loud, motivational music?",
+        "expected_answer": "During workouts"
+      },
+      {
+        "fact": "User incorporates dynamic elements into projects to enhance outcomes.",
+        "query": "What type of elements does the user incorporate into projects?",
+        "expected_answer": "Dynamic elements"
+      },
+      {
+        "fact": "User engages their network in brainstorming sessions for feedback.",
+        "query": "When does the user engage their network?",
+        "expected_answer": "For brainstorming sessions"
+      }
+    ],
+    [
+      {
+        "fact": "User uses mindfulness to manage stress and maintain productivity.",
+        "query": "What does the user use to manage stress?",
+        "expected_answer": "Mindfulness"
+      },
+      {
+        "fact": "User relies on their social network for support and feedback.",
+        "query": "What does the user rely on for support?",
+        "expected_answer": "Social network"
+      },
+      {
+        "fact": "User regularly assesses and adjusts strategies to align with goals and health needs.",
+        "query": "When does the user adjust their strategies?",
+        "expected_answer": "Regularly"
+      }
+    ],
+    [],
+    [
+      {
+        "fact": "User indulges in taste while focusing on nutritional benefits.",
+        "query": "When does the user indulge in taste while focusing on nutritional benefits?",
+        "expected_answer": "Always"
+      },
+      {
+        "fact": "User balances enjoyment with health benefits in dietary changes.",
+        "query": "Under what circumstances does the user balance enjoyment with health benefits?",
+        "expected_answer": "When making dietary changes"
+      },
+      {
+        "fact": "User prefers to indulge in taste while maintaining a focus on nutritional benefits.",
+        "query": "What is the user's preference regarding taste and nutritional benefits?",
+        "expected_answer": "Indulging in taste while maintaining a focus on nutritional benefits"
+      }
+    ],
+    [
+      {
+        "fact": "User integrates new ingredients gradually to maintain balance in their salads.",
+        "query": "How does the user integrate new ingredients into their salads?",
+        "expected_answer": "Gradually"
+      },
+      {
+        "fact": "User seeks feedback from their social network to refine their recipes.",
+        "query": "Who does the user seek feedback from to refine their recipes?",
+        "expected_answer": "Social network"
+      },
+      {
+        "fact": "User experiments with different combinations to find the perfect balance in their salads.",
+        "query": "What method does the user use to find the perfect balance in their salads?",
+        "expected_answer": "Experimenting with different combinations"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers hands-on exhibits for personal engagement and emotional resonance.",
+        "query": "What type of exhibits does the user prefer for personal engagement?",
+        "expected_answer": "Hands-on exhibits"
+      },
+      {
+        "fact": "User is interested in exhibits focusing on health and science for their research on heart health.",
+        "query": "What subject matter does the user focus on in exhibits?",
+        "expected_answer": "Health and science"
+      },
+      {
+        "fact": "User plans to incorporate interactive elements into dietary plans inspired by exhibits.",
+        "query": "What elements does the user plan to incorporate into dietary plans?",
+        "expected_answer": "Interactive elements"
+      }
+    ],
+    [
+      {
+        "fact": "User schedules regular breaks and incorporates meditation sessions into their day.",
+        "query": "When does the user schedule regular breaks and incorporate meditation sessions?",
+        "expected_answer": "When managing new responsibilities"
+      },
+      {
+        "fact": "User engages with their network for advice and encouragement.",
+        "query": "When does the user engage with their network for advice and encouragement?",
+        "expected_answer": "When managing new responsibilities"
+      },
+      {
+        "fact": "User plans to encourage a culture of open communication and continuous learning in their team.",
+        "query": "When does the user plan to encourage a culture of open communication and continuous learning?",
+        "expected_answer": "When leading a team"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers to maintain contributions to heart health research while managing stress.",
+        "query": "When does the user prefer to maintain contributions to heart health research?",
+        "expected_answer": "While managing stress"
+      },
+      {
+        "fact": "User is open to exploring new experiences like hiking or rock climbing.",
+        "query": "When is the user open to exploring new experiences?",
+        "expected_answer": "When considering stress management strategies"
+      },
+      {
+        "fact": "User finds sharing experiences with their network beneficial for motivation.",
+        "query": "When does the user find sharing experiences with their network beneficial?",
+        "expected_answer": "When seeking motivation"
+      }
+    ],
+    [
+      {
+        "fact": "User uses games to simulate dietary scenarios for heart health research.",
+        "query": "When does the user use games for heart health research?",
+        "expected_answer": "When simulating dietary scenarios"
+      },
+      {
+        "fact": "User balances game time with research and educational goals by allocating specific times.",
+        "query": "How does the user balance game time with research and educational goals?",
+        "expected_answer": "By allocating specific times"
+      },
+      {
+        "fact": "User plans to organize brainstorming sessions with team and collaborators to explore ideas further.",
+        "query": "When does the user plan to organize brainstorming sessions?",
+        "expected_answer": "To explore ideas further"
+      }
+    ],
+    [],
+    [
+      {
+        "fact": "User communicates successes through presentations and reports.",
+        "query": "How does the user communicate successes?",
+        "expected_answer": "Through presentations and reports"
+      },
+      {
+        "fact": "User measures success by tangible reduction in heart disease rates and influence on global health policies.",
+        "query": "How does the user measure success?",
+        "expected_answer": "By tangible reduction in heart disease rates and influence on global health poli"
+      },
+      {
+        "fact": "User plans to hold regular meetings to gather feedback for continuous improvement.",
+        "query": "When does the user gather feedback?",
+        "expected_answer": "When holding regular meetings"
+      }
+    ],
+    [
+      {
+        "fact": "User incorporates mindfulness sessions into their daily schedule to maintain mental health.",
+        "query": "When does the user incorporate mindfulness sessions?",
+        "expected_answer": "Daily"
+      },
+      {
+        "fact": "User allocates specific times for meditation and mindfulness throughout the day.",
+        "query": "How does the user integrate meditation and mindfulness into their schedule?",
+        "expected_answer": "By allocating specific times throughout the day"
+      },
+      {
+        "fact": "User engages their network actively for insights and collaboration opportunities.",
+        "query": "When does the user engage their network for insights and collaboration?",
+        "expected_answer": "Continuously"
+      }
+    ],
+    [
+      {
+        "fact": "User chooses films that relax them and stimulate intellectual curiosity.",
+        "query": "What type of films does the user choose?",
+        "expected_answer": "Films that relax and stimulate intellectual curiosity"
+      },
+      {
+        "fact": "User sets aside time each week for watching films that inspire and educate.",
+        "query": "When does the user watch films that inspire and educate?",
+        "expected_answer": "Each week"
+      },
+      {
+        "fact": "User plans to use insights from films to refine current projects and explore new research questions.",
+        "query": "How does the user plan to use insights from films?",
+        "expected_answer": "Refine current projects and explore new research questions"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes comfort and style in footwear for lab work.",
+        "query": "What does the user prioritize in footwear for lab work?",
+        "expected_answer": "Comfort and style"
+      },
+      {
+        "fact": "User wants shoes that provide support during long lab hours.",
+        "query": "What does the user want in shoes during long lab hours?",
+        "expected_answer": "Support"
+      },
+      {
+        "fact": "User plans to organize a discussion about comfort and style in the lab.",
+        "query": "What does the user plan to organize in the lab?",
+        "expected_answer": "A discussion about comfort and style"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers music that blends traditional and contemporary influences to enhance their work atmosphere.",
+        "query": "What type of music does the user prefer for their work atmosphere?",
+        "expected_answer": "Music blending traditional and contemporary influences"
+      },
+      {
+        "fact": "User uses music as a conversation starter in social contexts to express identity and entertain others.",
+        "query": "When does the user use music as a conversation starter?",
+        "expected_answer": "In social contexts"
+      },
+      {
+        "fact": "User integrates music into their routine to inspire creativity and maintain focus.",
+        "query": "Under what condition does the user integrate music into their routine?",
+        "expected_answer": "To inspire creativity and maintain focus"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on consultancy roles but remains open to teaching roles.",
+        "query": "What roles is the user open to besides consultancy?",
+        "expected_answer": "Teaching roles"
+      },
+      {
+        "fact": "User plans to leverage their network to find new opportunities.",
+        "query": "What strategy does the user use to find new opportunities?",
+        "expected_answer": "Leverage their network"
+      },
+      {
+        "fact": "User is cautious about their finances during the transition period.",
+        "query": "How does the user manage their finances during the transition?",
+        "expected_answer": "Cautious with finances"
+      }
+    ],
+    [],
+    [
+      {
+        "fact": "User focuses more on personal enjoyment and mental clarity rather than competition in trail running.",
+        "query": "Does the user focus more on competition or personal enjoyment in trail running?",
+        "expected_answer": "Personal enjoyment"
+      },
+      {
+        "fact": "User uses trail-specific shoes to handle rough terrains during trail running.",
+        "query": "What type of shoes does the user use for trail running?",
+        "expected_answer": "Trail-specific shoes"
+      },
+      {
+        "fact": "User plans to keep trail running as a regular part of their routine while exploring other outdoor activities.",
+        "query": "What is the user's plan regarding trail running and other outdoor activities?",
+        "expected_answer": "Keep trail running as a regular part of their routine while exploring other户外活动"
+      }
+    ],
+    [
+      {
+        "fact": "User incorporates mindfulness practices and regular exercise to manage stress and maintain energy levels.",
+        "query": "How does the user manage stress and maintain energy levels?",
+        "expected_answer": "By incorporating mindfulness practices and regular exercise"
+      },
+      {
+        "fact": "User celebrates milestones with their team and network through small gatherings or recognition events.",
+        "query": "How does the user celebrate milestones?",
+        "expected_answer": "Through small gatherings or recognition events with their team and network"
+      },
+      {
+        "fact": "User stays adaptable by continuously updating knowledge, attending conferences, and engaging with the latest research.",
+        "query": "How does the user stay adaptable?",
+        "expected_answer": "By continuously updating knowledge, attending conferences, and engaging with the"
+      }
+    ],
+    [
+      {
+        "fact": "User involves their social network in brainstorming sessions for projects.",
+        "query": "When does the user involve their social network in brainstorming sessions?",
+        "expected_answer": "When planning projects"
+      },
+      {
+        "fact": "User keeps their network engaged by regularly updating them on progress.",
+        "query": "How does the user keep their network engaged?",
+        "expected_answer": "By regularly updating them on progress"
+      },
+      {
+        "fact": "User sustains momentum by continuously innovating and engaging their network for support and collaboration.",
+        "query": "How does the user sustain momentum?",
+        "expected_answer": "By continuously innovating and engaging their network"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers herbal teas like hibiscus and chamomile for health benefits.",
+        "query": "What types of teas does the user prefer?",
+        "expected_answer": "Herbal teas like hibiscus and chamomile"
+      },
+      {
+        "fact": "User plans to organize a tea-tasting event and write a blog post about their experiences with hibiscus.",
+        "query": "What plans does the user have regarding hibiscus?",
+        "expected_answer": "Organize a tea-tasting event and write a blog post"
+      },
+      {
+        "fact": "User intends to include feedback from their social network in the blog post.",
+        "query": "What does the user plan to include in the blog post?",
+        "expected_answer": "Feedback from their social network"
+      }
+    ],
+    [
+      {
+        "fact": "User shares insights about healthier cooking oils with their social network.",
+        "query": "When does the user share insights about healthier cooking oils?",
+        "expected_answer": "When planning to inspire others"
+      },
+      {
+        "fact": "User experiments with different oils and cooking methods to enjoy food while sticking to heart health principles.",
+        "query": "Under what conditions does the user experiment with different oils and cooking methods?",
+        "expected_answer": "When wanting to enjoy food while sticking to heart health principles"
+      },
+      {
+        "fact": "User is excited to try different oils and cooking methods as part of their culinary journey.",
+        "query": "What motivates the user to try different oils and cooking methods?",
+        "expected_answer": "Their excitement about culinary adventure"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers films that portray both scientific achievements and human stories.",
+        "query": "What type of films does the user prefer?",
+        "expected_answer": "Films that portray both scientific achievements and human stories"
+      },
+      {
+        "fact": "User is drawn to themes that explore the personal challenges and triumphs of scientists.",
+        "query": "What themes is the user drawn to in films?",
+        "expected_answer": "Themes that explore the personal challenges and triumphs of scientists"
+      },
+      {
+        "fact": "User is eager to explore stories of scientists who overcame significant obstacles to achieve groundbreaking discoveries.",
+        "query": "What type of stories is the user eager to explore?",
+        "expected_answer": "Stories of scientists who overcame significant obstacles to achieve breakthrough"
+      }
+    ],
+    [
+      {
+        "fact": "User listens to modern classical fusion during their morning routine.",
+        "query": "When does the user listen to modern classical fusion?",
+        "expected_answer": "During their morning routine"
+      },
+      {
+        "fact": "User listens to dynamic classical music during brainstorming sessions.",
+        "query": "When does the user listen to dynamic classical music?",
+        "expected_answer": "During brainstorming sessions"
+      },
+      {
+        "fact": "User listens to certain modern composers' compositions with strong, energetic rhythms for research themes.",
+        "query": "When does the user listen to compositions with strong, energetic rhythms?",
+        "expected_answer": "For research themes"
+      }
+    ],
+    [
+      {
+        "fact": "User involves their social network in brainstorming sessions and feedback loops.",
+        "query": "When does the user involve their social network in brainstorming sessions?",
+        "expected_answer": "When planning projects"
+      },
+      {
+        "fact": "User uses time management tools and mindfulness practices to maintain focus and productivity.",
+        "query": "Under what circumstances does the user use time management tools and mindfulness practices?",
+        "expected_answer": "When balancing collaboration with personal well-being"
+      },
+      {
+        "fact": "User ensures feedback is specific and actionable, aligning with project goals.",
+        "query": "When does the user ensure feedback is specific and actionable?",
+        "expected_answer": "When leading a project"
+      }
+    ],
+    [
+      {
+        "fact": "User enjoys trail running for mental clarity and aligns it with health goals.",
+        "query": "When does the user enjoy trail running?",
+        "expected_answer": "For mental clarity and aligning with health goals"
+      },
+      {
+        "fact": "User plans to integrate physical activities gradually into their schedule.",
+        "query": "How does the user plan to integrate physical activities?",
+        "expected_answer": "Gradually into their schedule"
+      },
+      {
+        "fact": "User shares reflections with their network to spark new ideas and provide feedback.",
+        "query": "When does the user share reflections with their network?",
+        "expected_answer": "To spark new ideas and provide feedback"
+      }
+    ],
+    [
+      {
+        "fact": "User integrates health practices into their routine to maintain focus and productivity.",
+        "query": "When does the user integrate health practices into their routine?",
+        "expected_answer": "To maintain focus and productivity"
+      },
+      {
+        "fact": "User seeks support from their network to maintain balance between professional and personal commitments.",
+        "query": "When does the user seek support from their network?",
+        "expected_answer": "To maintain balance between professional and personal commitments"
+      },
+      {
+        "fact": "User is focused on introducing innovative research strategies that align with their life goal of improving global heart health.",
+        "query": "When is the user focused on introducing innovative research strategies?",
+        "expected_answer": "When aligning with their life goal of improving global heart health"
+      }
+    ],
+    [
+      {
+        "fact": "User engages in policy discussions with their network to align with shared goals.",
+        "query": "When does the user engage in policy discussions with their network?",
+        "expected_answer": "To align with shared goals"
+      },
+      {
+        "fact": "User organizes workshops and discussions with their network to generate new ideas and strategies.",
+        "query": "When does the user organize workshops and discussions with their network?",
+        "expected_answer": "To generate new ideas and strategies"
+      },
+      {
+        "fact": "User prioritizes optimizing collaboration tools to ensure efforts are efficient and impactful.",
+        "query": "When does the user prioritize optimizing collaboration tools?",
+        "expected_answer": "To ensure efforts are efficient and impactful"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on task utility and practical benefits when balancing diverse research interests.",
+        "query": "When does the user focus on task utility and practical benefits?",
+        "expected_answer": "When balancing diverse research interests"
+      },
+      {
+        "fact": "User involves their social network in brainstorming sessions and feedback loops.",
+        "query": "When does the user involve their social network in brainstorming sessions and feedback loops?",
+        "expected_answer": "When planning to involve their social network in technological integrations"
+      },
+      {
+        "fact": "User measures success by the impact of research on global heart health outcomes and the collaboration's effectiveness.",
+        "query": "When does the user measure success by the impact of research on global heart health outcomes and the collaboration's有效性?",
+        "expected_answer": "When measuring the success of strategies in advancing heart health research"
+      }
+    ],
+    [
+      {
+        "fact": "User participates in community sports events to connect with others and express identity.",
+        "query": "Why does the user participate in community sports events?",
+        "expected_answer": "To connect with others and express identity"
+      },
+      {
+        "fact": "User plans to incorporate more sports into their routine for social and fitness benefits.",
+        "query": "What is the user's plan regarding sports?",
+        "expected_answer": "To incorporate more sports into their routine"
+      },
+      {
+        "fact": "User considers setting aside specific days for sports and other days for arts events.",
+        "query": "How does the user plan to balance sports and arts events?",
+        "expected_answer": "By setting aside specific days for each"
+      }
+    ],
+    [
+      {
+        "fact": "User adds seeds to meals to enhance nutritional value while keeping things simple.",
+        "query": "When does the user add seeds to meals?",
+        "expected_answer": "To enhance nutritional value while keeping things simple"
+      },
+      {
+        "fact": "User plans to start with small amounts of chia or flaxseeds on avocado toast.",
+        "query": "What does the user plan to start with when adding seeds to avocado toast?",
+        "expected_answer": "Small amounts of chia or flaxseeds"
+      },
+      {
+        "fact": "User wants to maintain simplicity in meal prep when incorporating seeds.",
+        "query": "What is the user's goal when incorporating seeds into meals?",
+        "expected_answer": "Maintain simplicity in meal prep"
+      }
+    ],
+    [
+      {
+        "fact": "User prefers community-based sports activities to enhance motivation.",
+        "query": "What type of sports activities does the user prefer?",
+        "expected_answer": "Community-based sports activities"
+      },
+      {
+        "fact": "User uses social interactions to overcome personal limitations in maintaining motivation.",
+        "query": "How does the user overcome personal limitations in maintaining motivation?",
+        "expected_answer": "Using social interactions"
+      },
+      {
+        "fact": "User plans to incorporate social interactions into the programs they design.",
+        "query": "What does the user plan to incorporate into the programs they design?",
+        "expected_answer": "Social interactions"
+      }
+    ],
+    [
+      {
+        "fact": "User focuses on mentorship to support emerging researchers.",
+        "query": "What is the user's focus in their new role?",
+        "expected_answer": "Mentorship"
+      },
+      {
+        "fact": "User values strategic partnerships for long-term goals in heart health research.",
+        "query": "What does the user value for achieving long-term goals?",
+        "expected_answer": "Strategic partnerships"
+      },
+      {
+        "fact": "User aims to ensure their work continues to impact heart health globally even after stepping back from active research.",
+        "query": "What is the user's goal regarding their work's impact?",
+        "expected_answer": "Ensure global impact after stepping back"
+      }
+    ],
+    [
+      {
+        "fact": "User mentors young researchers as part of their legacy building.",
+        "query": "When does the user mentor young researchers?",
+        "expected_answer": "As part of their legacy building"
+      },
+      {
+        "fact": "User shares anecdotes with their network about their instrumental role in career development.",
+        "query": "When does the user share anecdotes with their network?",
+        "expected_answer": "About their instrumental role in career development"
+      },
+      {
+        "fact": "User reflects on balancing mentorship responsibilities with personal well-being for sustainable growth.",
+        "query": "When does the user reflect on balancing mentorship with personal well-being?",
+        "expected_answer": "For sustainable growth"
+      }
+    ],
+    [
+      {
+        "fact": "User prioritizes well-being by setting boundaries and incorporating mindfulness practices.",
+        "query": "How does the user prioritize their well-being?",
+        "expected_answer": "By setting boundaries and incorporating mindfulness practices"
+      },
+      {
+        "fact": "User incorporates mentees' ideas into projects to keep research dynamic.",
+        "query": "When does the user incorporate mentees' ideas into projects?",
+        "expected_answer": "To keep research dynamic"
+      },
+      {
+        "fact": "User expands mentorship to include international collaborations to bring diverse perspectives.",
+        "query": "Why does the user expand mentorship to include international collaborations?",
+        "expected_answer": "To bring diverse perspectives"
+      }
+    ],
+    [],
+    [
+      {
+        "fact": "User focuses on heart health despite reflecting on cancer research impact.",
+        "query": "What is the user's focus despite reflecting on cancer research impact?",
+        "expected_answer": "Focus on heart health"
+      },
+      {
+        "fact": "User remains optimistic about the future of heart health research despite initial skepticism.",
+        "query": "When does the user remain optimistic about heart health research?",
+        "expected_answer": "Despite initial skepticism"
+      },
+      {
+        "fact": "User engages with their network through collaborative projects and mentorship opportunities.",
+        "query": "How does the user engage with their network?",
+        "expected_answer": "Through collaborative projects and mentorship opportunities"
+      }
+    ]
+  ],
+  "errors": []
+}

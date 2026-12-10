@@ -1,0 +1,4791 @@
+{
+  "config": {
+    "uuid": "4fd09df4-d0df-ff7e-bb39-5f4faedfac2c",
+    "model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "probes_per_session": 3,
+    "data_revision": "cb04336aa1b732d4b24f5186c552456b4099806e"
+  },
+  "evidence_hashes": [
+    "f4c7883595201263d0766755e3661e4fa1af0536629715dd3cd7588119944d3c",
+    "cebd0e33bf48e656744ca7411de7214f19ab63459c82e50c3dbb539993805738",
+    "4a1000a9893e9850273166e2201c696f24fa7ff238bf64adbdcdec98d4c89b21",
+    "a05812e068d370a0cc642ea563ea9eef795dff2460b8c4f6239c7d3b41091a2d",
+    "8dfc2d41f070bec4131e4b7e4a4874ed29f3f3f0a55d627c1758e4733d57fdbd",
+    "e38f72545c0a8a0ed36e00c4eb5d780340fdbea5e677b8165a5eee04b6e8e167",
+    "1faad5132e812b118ff0b363ad364148182835c10bf65a7b7cff1aa3dc2dabbf",
+    "f48691be96fad4f9a464602c91afbb98d96146ae4bbecd465d3e0ff4e1235a5b",
+    "59b767aeb345adae2c3c5b2d16ed3c5c8fac011a7b9f2ea3432871ef16f37e6d",
+    "7c17867a97f63a8f9e29fe4fe0cf37d998ee6fe6ba20208cc16b8f7025e46619",
+    "868bfbfaa486a08f3e5e179f714266490bf9ccec8569295cfcb904826615ddd8",
+    "79c2cc91defb9faab5efa49515173d9c5953b78a92a7c6f0c64d4c66688e72f0",
+    "565e339a63804eb7a247a36ba0f6edb6393f1e4e82d12086fdff18f7c97b94f1",
+    "9d01c7ce412313bad9dcac4e5e7f3d7713669ccf1dca9671e9c89884f7b7cf6d",
+    "f8a64ef7a10658328a4d225cddd233c41f1943000967e0e641aa67cf64dff1c4",
+    "e834d5dfaa126cd829fc952622cb1990246cef4dd6934acf36170c8653c7b1f9",
+    "11c963bd3e3b625592d689daa9bbace0bd4153d59a92d72e7f97849f55fe4675",
+    "dd48e4a51d392a6db649477e64e57cb0b2e96dfa4d21d30d65913339618915f3",
+    "ef89bd7e916c4f1d2f7a58b23a6d212526ebf7349620369d9baf1460a61ff4c6",
+    "c935ad08d9f52ee8ee865775cd1dab58f2c7adb377610afb268d6551ad3d7230",
+    "e884fb09fde9d32176837eec861fe82ef574f355507d3b62b04825ed333bfaae",
+    "efa774f102e727f10f0309f9b35a76ab2a6f42668af35c2b8e3eda606fde9294",
+    "df149c58e8335b16cd539426c2cdaa4a29dc5e654e35e0b92f02ffb2efb890c4",
+    "db7958c69f021f62248c7330aa4584ab2b19b6542c1bcb00af108c4111b70906",
+    "400cbace51d9ee0443dab01dd981cde9b129f586f33a064338afccc0c0e28658",
+    "b75e03be686fdec6e0e2c63110cf719c1224b172d2f2812ea218e321ecaa4b53",
+    "67f7fd5235455a74c717ebb98f181d5dd504e49485d2995aff4e0a0cc64ea927",
+    "823deb06267343d5c043d44cd031cde492c17a1578b741c466643074f99e8215",
+    "141eef8cf3aaee781d18f6ba2cd31e64d6b145bc2cb2c8101dca33d682a05531",
+    "cd0b6ef0c304a58038eed52c6e002c280b183795928017ccf29def0c84336138",
+    "64730033ec18f9a35e638fe8d0299beea9eb0a867e1062199c273ec05213741f",
+    "145c28f3e1dfc6ffd27d6ec658656ab899094adbacb19722d9cf1510ff705c4d",
+    "17b114d6cbede9fe1b3498bcace2eed98e6cfd2f9c83eeb0f359a31f5bdbe004",
+    "33fd95494938f9ce9f056856dbe496fffe0bfdb3829cc38f45fe66e82e1699d1",
+    "475cfb7d77fcedafde930337ac532ed06a218c76017d912ad1cab41a0b832cce",
+    "4e1c98f3056c4b382c2e69aeb9dfdb2ad112bc33839039dbf91792da1b49a85e",
+    "11916d80bd1ef92ad3194a0e35862cc1199744ca6a30e36141f260c92406118c",
+    "02031729aa163a99ec4ad12540d3d9a1df27a22da715d3cd3529da510ea14272",
+    "475e53ca0a39030e48cd723de358f3da3139bd4eb837ce0a2d91ae3bba808916",
+    "80f354890290b38e5e8b41bea5d285f3ba9e93d4bd2979c42e564163efd80a3a",
+    "80de6763de8f2ae528df0f934d8e8ef535f212d38d81ad9d12b543689ac45c74",
+    "dba3b08efb8d912be953ac4b4fd7ca863a1e40cc9253e68688aa972ce7585155",
+    "982690fd6b75b53e31e0a1d2f1cd7daea59aa4b50716f7adeb113884d8003ba5",
+    "b59810159ca02dd3c55b77003a89be150ec23302a2e3029f5b4482cc890bcbe4",
+    "0330d1eb5d3f53add31d8b270ad071deac9c8bf299086b25851d06c893b1deff",
+    "1a74204a54937348f59f212a7bd076b1a1e1d1efd2bd02c204de35d3bbf4a1e0",
+    "4868f699a95fd20ab2e1030829980e6b3a0a71a89228bab97082e1028e751569",
+    "4957b835a9456389b7c380f99ce927fa96925515e9ff6d46b2513ebf35398ae1",
+    "c43259c90c3a27220686f6ff04757b38d1123cd5035ae63b6462e3eaed0f2743",
+    "5347af6167ea0e66d99e63cb9b68e7e98684ca4b638b21252818871fa62432d7",
+    "9adf94d2e67d98263d08fcba8aaf3df0e648a05b2b8d033d09795859b9e6b765",
+    "6076ef579060ac887207313ecf8b881146579d5cf01299aeab94e2f236f6c71b",
+    "e9fa8c74ac7dd1ca6fb428b44b1f665b5b84d5acd5fc678434519f2de5e61607",
+    "fc727b678e339bf85b8191aceba1e96df5b0a261e0b55c1116a9f0b0458afa53",
+    "6d75014c90beff92e9eaba061f13d4671b3cc23099f9fbae44a38f4afdd86bf1",
+    "bda159cff9c880afa3035418311642bf8d00b87082803e1eddeb40dae4200038",
+    "88e8ac08b170c3e748387fee3f2a6bfef87c6451881f1b3f04c902797f5c9b0e",
+    "bf26291e4322a85e78520fefe09a21038b1cb840c335299c2edfb5fbed1f481d",
+    "ec116e199457e38d849f85cbaa2ef64f30c0c43f79c534dc7d02ac3586545c5a",
+    "dab0cad54987808581cb7f8e1f82e0a1734eb7a830b11b1d9f67ff6a45760b52",
+    "8489e6ca723281df500d85049f4a791d7c24ffb929ca6721ec21ee2f27056ef1",
+    "cf10f8aae4c5b2fd3efb77015a5aeeccedb5d54e5cd0377d78dfd1cb1568f8d1"
+  ],
+  "session_hashes": [
+    "68c8e80699531d431a2725d1d4024b9820035c787331ca0801a548720429c509",
+    "3a75f670c775b72003c451fd7b9e9bbddeea26e4d9b5f047a25bb7917a2c934b",
+    "a0f76b237f1ee60b602dfc3fbe437886dec128549c763d951da20e1727b5361c",
+    "06ae4e319296d1fe540ac40ba2a4466f7faa356513a65215e2d8eb17f86790ac",
+    "892093b9d6df81e2bc532c0e633b21261db4292d3efc244c29fa62df4d514700",
+    "c76052f59208a1f16948aecec64dfa9db46e70c6a3b654945459fc0406e8b58e",
+    "af123daf0b5f22f6598528b5ad8cf4433073c28a15858360dcbe481d136dd9c3",
+    "9881a2c04f7eae0117cb863c0e932b14a68bf7a0e874caf8027bbe8a1f532379",
+    "04333e7a02a6b0a1cd1007e3824e828c58b239aca33204118c398ec213b1cf71",
+    "e7bb862cb6f5ff9d447850545cde3c05248ef953e5c5893f369a30852ba4188d",
+    "6d239e3745595f11f30e2441b29c7cf099fff37c36653ca62848b05d1775edae",
+    "fa87525fb7a7728e623114553014f961cbbd1e1645e074cf6bc54e08ceb78441",
+    "047127942b39cc6b028d8903601f2ba19960562a431158db1c8180103b4acc4e",
+    "b855a3b84cdb643c62421b74d592901189182feba2b80ae7148564673c50cb06",
+    "787cab1df394b6cba17bb696a08989e78e4eed2550e2a0bf3c08f4df2092451b",
+    "f34716131b250bcb5525d46e0474a0202fc3b764710687f2fa8c973b59341bca",
+    "5517f8993105ddaa729908c399a5551dd4403a5174e02c9575571570ce88017c",
+    "2cf5356634da97f8b295e19f598983d23bcdbf23d21abe93f9321143b88bff1f",
+    "dc4f2caaa67afd75e8debc9eb863598e3449a99d3e94cbb7905f77695e858c10",
+    "b08d62e43fbd3b6892318435423e598c0da0881c932e55ab0110f0a8a55ff34e",
+    "cc1464cd99b145d43fcc10f055963f643c8c48b154e28cb99e581d6e4f57fed2",
+    "ce4dad3f8d5296ea987eaf9607e22fde222ab4e4a52c64574ca60bdaef6b1aad",
+    "1c9151a098c796b56ccf27c14a7920a52d677679330d2e7334d38ab4d244cb89",
+    "568f313f30eb99ca7b920cf42394ca09cc3601caaeb08b0bc283b9b638bba725",
+    "0b54c6e50b7775a6ab1753b49ceb54a75186a2b24a783d4e5aa9f3d67391bcfb",
+    "c818e0ca3c88d5c650955a00d1dfd2b0d006d9a2b6e47015b7c35fd85a9c8d53",
+    "b3bf7f1cdd41531a4f9207facdac2296ed8a785d9024400c9d1428e43dde58d9",
+    "15b92d793d96e1a2bd196294732439c2fceffaacca8db6156265f01ff342d99a",
+    "be7d9ebdd0bdac292f039a02977974f74ad6ea65ddacbeb33623b8ec3a4a5376",
+    "eb609ca99eb5a1f7ecfdfa1053d58b62ff0ae64632da54a3242f5296fe24639d",
+    "76d66f058702bc4e496cee675b1bfcca1bb1ea07e529d3097585b04ee693c5f2",
+    "022a71ae585786b4baf8ea4abbe0c646fe25d732aa638fa834513d0c26efa6d3",
+    "cb62fe8b5beba3a17cc550926698de6e364404c08a37f15083fbc604d2d73e33",
+    "91459498de982f2503d82b367f2a8b824597d09847779f2cb2daed0556b46803",
+    "5c362e57653b230635d0a9914191d15a76bfcc63d6a84af08890e4f3dab29ea1",
+    "91440ff55a8faeacbce063a9ff3ffb4a988cee24fe45a2647f7310fd6356c4c3",
+    "2f89d475c01ac7626c1dd1287829aa9caab81661b4795e671833e7c7ca425250",
+    "0befed1ee0b89f0dd3605c0fcb82b44e0aeef4a4a7430e309de876a6378c5cb6",
+    "2673fe21dcdef77ad568373f996ba447b6254d87e67f57a79db13c98eabe5acd",
+    "c67a6fb927c1cd33df52865b3fbeadca3461d20ca39a04612626310f49e5a911",
+    "9301903faf44a103b18f9ddb6d451a3c5bcf2ed715354113763346526bbb10ee",
+    "23e088f704e06cc19e5a5526a13c448ace38cc720b605875ca52c73ab6720e2f",
+    "4fa4e46e2de1e1d3ecc410146e5c97627fd1c6c4a114d376e4ec9550afafdb9f",
+    "ba01c56a3a701fc92af348cc2af948b99f5540874aa0e8a8bd29c71cc734c66e",
+    "68b1557838dd41e147303eadf1e09d35a7fc3aafc03cbad0aa6c755c65e9b934",
+    "920941aa28ca08843dff85d29d460d801baff7d51ea5193300b4a3de1dc21e9b",
+    "aafb102f938a2c1d493967874fa1b70bccb6d0a7b02bc2e72cecf6fe92045b9d",
+    "fe65817cb621e8aae165a1f8a9efd563d3311e47a89cdc67d3b80560c1e03fde",
+    "1df741d1b5c00160ddb64c44576fc3a93c8c8ea5326e8ad9167de86a44e474e4",
+    "a3b5bb11868fb8bf3f1cf4fb262c76b64975ad9e3e3e7529e1ee79751d5fcbd5",
+    "77458831fad190809d6845eb5d9c0cd0a141cf7c5f0be8436a2f5ee77bd6ef49",
+    "f42c3acb3b14e0ec17998c54d5ce5b65f77de52fd3f2917e25e38a121b91718d",
+    "e2bbcac22df13c5f0bae7309faf1e2246edebd297a3dbc778173407f724a0691",
+    "b70ca8d2273a520e3514bf91fee09a5214743ddd2d4f0a2def045942937de4e3",
+    "9d38dfd67388e879f27d0dc096974885d42a4a8269eade966b893693b602ad62",
+    "155516ead1ff2d6d7097063dbadccc05dd76d49337c102b5f0e77bbd71ae0de2",
+    "9ab00118e4c1ed2ac70fcba8cc667f2a8fb431a689f019b62f27cdd17fa24f30",
+    "c8613c65e605d3530c6e5b6d3b0ba80d71941fc3f92f52327d87f643f4c6e115",
+    "311f13ff8fb75f37718a4f44a86281175877d84436f0817f279542b4b3782e13",
+    "838327f2fd3f80db21d095986ac59f8a50d3a69ce1386939da3d2e7d7836ab63",
+    "c4e61b8b47381e0509b8ac1590683b590f6e039d7fa9c5a9849e8ba7c078cf01",
+    "ebac58b88d830725940dffc022b71a591fd0dac7fb71c27fa5da2a887271fb61"
+  ],
+  "sessions": [
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's name?",
+        "expected_answer": "Sharon Brown"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's gender?",
+        "expected_answer": "Female"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current residence?",
+        "expected_answer": "Toronto"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What sports does the user prefer?",
+        "expected_answer": "Sports with more action and excitement, such as baseball"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of movies does the user prefer?",
+        "expected_answer": "Action thrillers and sports documentaries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of beverages does the user prefer?",
+        "expected_answer": "Maple syrup-infused coffee"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus during retirement?",
+        "expected_answer": "Focusing on health and starting the sports academy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for financial management during retirement?",
+        "expected_answer": "Consulting a financial advisor for budgeting and investments"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What activity does the user engage in with former colleagues to explore literary interests?",
+        "expected_answer": "Book club"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of social activities does the user participate in with Donald Moore?",
+        "expected_answer": "Sports games and music concerts"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new activities is the user considering to complement their retirement focus?",
+        "expected_answer": "Yoga and meditation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for securing funding for the sports academy?",
+        "expected_answer": "Exploring grants and sponsorships"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What qualities does the user look for in potential sponsors for the academy?",
+        "expected_answer": "Passionate about sports and education, sharing the vision of nurturing young talent"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new sport is the user considering adding to their sports academy curriculum?",
+        "expected_answer": "Golf"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to introduce golf to their students?",
+        "expected_answer": "Starting with workshops to introduce the strategic aspects of golf"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for balancing traditional sports with the new addition?",
+        "expected_answer": "Keeping the core focus on baseball and basketball while using golf as an additional learning tool"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating film examples into mentoring sessions?",
+        "expected_answer": "Using film examples during mentoring sessions and encouraging athletes to share their interpretations"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of team-building activities?",
+        "expected_answer": "Through athlete feedback, performance improvements, and their engagement in team activities"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for sharing insights with their social network and community?",
+        "expected_answer": "Discussing them with my social network and community, encouraging others to explore diverse experiences too"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate natural ingredients into their routine?",
+        "expected_answer": "Integrate them into post-training nutrition to complement overall diet and energy drink intake"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What metrics is the user focusing on to optimize their routine?",
+        "expected_answer": "Heart rate, sleep quality, and recovery time"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of retreats does the user find essential for mental peace?",
+        "expected_answer": "Nature retreats"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate retreats into their routine?",
+        "expected_answer": "Integrate more nature retreats into my routine"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user associate with nature retreats?",
+        "expected_answer": "Tranquility, reflection, and recharging"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating homemade burgers into their diet?",
+        "expected_answer": "Including them in their regular diet as a healthy option"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's interest in exploring other healthy recipes?",
+        "expected_answer": "Open to exploring other healthy recipes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's long-term vision for their sports academy?",
+        "expected_answer": "A hub of innovation and excellence in sports education, inspiring the next generation of athletes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary motivation for using AI-generated content?",
+        "expected_answer": "To share their journey and inspire others, reflecting their social motivation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user consider vital for fostering personal growth among athletes?",
+        "expected_answer": "Community engagement"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenges is the user facing in balancing commitments?",
+        "expected_answer": "Challenges in coordinating schedules and ensuring everyone is on the same page"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies has the user found effective for maintaining balance?",
+        "expected_answer": "Regular meetings and open communication"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What methods is the user considering to measure the impact of projects?",
+        "expected_answer": "Using surveys and assessments to gather detailed information from participants"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary motivation for mentoring young athletes?",
+        "expected_answer": "Creating a lasting impact in the sports community"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for ensuring the sustainability of their mentoring initiatives?",
+        "expected_answer": "Maintaining financial stability and resource management"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their mentoring initiatives?",
+        "expected_answer": "Providing support, insights, and encouragement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary motivation for creating a lasting impact in the sports community?",
+        "expected_answer": "Mentoring young athletes and fostering personal growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does creative motivation play in the user's strategy for the sports academy?",
+        "expected_answer": "Creative motivation is a key component of the user's strategy, driving innovation and progress"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to continue fostering relationships with their social network?",
+        "expected_answer": "By providing support, insights, and encouragement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of music does the user plan to incorporate into their mentoring sessions?",
+        "expected_answer": "Alternative rock music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use alternative rock music in their mentoring sessions?",
+        "expected_answer": "To inspire creativity and energy in workshops"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What additional elements does the user consider introducing alongside alternative rock music?",
+        "expected_answer": "Dance elements as a creative exercise"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new sport is the user considering adding to their sports academy curriculum?",
+        "expected_answer": "Cricket"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Why is the user considering adding cricket to their sports academy curriculum?",
+        "expected_answer": "The strategic depth and communal spirit of cricket could be very beneficial for young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate live cricket experiences into their mentoring sessions?",
+        "expected_answer": "Organize workshops and community events where they can discuss these experiences and explore various sports together"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What influenced the user to explore horror movies again?",
+        "expected_answer": "Encouragement from friends who enjoy the genre"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What did the user feel after watching horror films?",
+        "expected_answer": "Accomplished in overcoming fears"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has the user's focus been recently?",
+        "expected_answer": "Movies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Under what condition does the user allow themselves to indulge in sugary drinks?",
+        "expected_answer": "During social gatherings to balance health-conscious lifestyle"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user consider important in maintaining health goals while allowing indulgence?",
+        "expected_answer": "Setting priorities and boundaries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate small indulgences into their routine?",
+        "expected_answer": "By integrating them into social contexts without compromising health goals"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific travel activities is the user interested in for cultural immersion?",
+        "expected_answer": "Trying local cuisines and participating in cultural festivals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for documenting travel experiences to share with mentees?",
+        "expected_answer": "Keeping a detailed journal and creating a blog"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's internal conflict regarding travel preferences?",
+        "expected_answer": "Balancing the comfort of familiar Canadian landscapes with the excitement of new international experiences"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role at Partnership Enterprise?",
+        "expected_answer": "Senior Advisor"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's concern regarding their new role?",
+        "expected_answer": "Balancing professional responsibilities with personal goals, especially mentoring young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What has been the user's financial status change since the promotion?",
+        "expected_answer": "Savings increased from $21,900 to $30,000"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What cuisines is the user particularly interested in exploring next?",
+        "expected_answer": "Indian and Thai cuisines"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate new techniques into their daily cooking?",
+        "expected_answer": "Starting with simple dishes and gradually incorporating more complex techniques"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific strategies does the user plan to use to inspire their mentees?",
+        "expected_answer": "Creating workshops that encourage creativity and self-expression"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role does the user's social network play in their mentoring initiatives?",
+        "expected_answer": "Providing support, insights, and encouragement"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's new role at Partnership Enterprise?",
+        "expected_answer": "Senior Advisor"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific projects is the user excited about?",
+        "expected_answer": "A mentorship program I'm developing, which will focus on young athletes across Canada"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What are some initial steps the user is taking to establish partnerships?",
+        "expected_answer": "I'm starting by reaching out to organizations that share similar values and goals, looking for synergies"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenge does the user anticipate in implementing VR technology?",
+        "expected_answer": "Ensuring the technology is accessible and easy to use for all participants"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to address the challenge of VR technology accessibility?",
+        "expected_answer": "Work closely with tech experts to ensure the VR setup is user-friendly and beneficial for the athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of VR integration in their academy?",
+        "expected_answer": "By improved athlete performance and engagement in training sessions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What components does the user consider essential for maintaining mental health and personal growth?",
+        "expected_answer": "Exercise, diet, and mindfulness"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to continue doing to manage stress and stay focused?",
+        "expected_answer": "Practicing mindfulness"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "When does the user incorporate classical music into their routine?",
+        "expected_answer": "During evening wind-down routine"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's instrumental motivation?",
+        "expected_answer": "Efficiently solving practical challenges and improving work efficiency"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use strategic planning skills in mentoring sessions?",
+        "expected_answer": "Helping athletes develop their potential"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate travel experiences into the academy's curriculum?",
+        "expected_answer": "Providing new perspectives and ideas"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What sport has the user recently started engaging with that changed their perception?",
+        "expected_answer": "Bowling"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What aspect of bowling does the user plan to use in mentoring activities?",
+        "expected_answer": "Strategic thinking and teamwork"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What role did the user's friend play in their engagement with bowling?",
+        "expected_answer": "Suggested joining the league"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of narratives is the user currently exploring to enhance their mentoring efforts?",
+        "expected_answer": "Broader inspirational narratives"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate broader narratives into their mentoring practices?",
+        "expected_answer": "By incorporating lessons from diverse inspirational stories"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's motivation for exploring broader narratives?",
+        "expected_answer": "To align with creative expansion goals and provide new perspectives for mentoring"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new flavor is the user considering adding to their coffee routine?",
+        "expected_answer": "Chocolate or caramel"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What travel destinations is the user considering for cultural exploration?",
+        "expected_answer": "Japan and Italy"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres is the user interested in exploring for emotional depth?",
+        "expected_answer": "Classical and alternative rock"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's income after transitioning to freelance consulting?",
+        "expected_answer": "$12,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's savings amount as a safety net for freelance endeavors?",
+        "expected_answer": "$32,000"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of travel experiences does the user plan to incorporate into their mentoring initiatives?",
+        "expected_answer": "Adventure cruises and kayaking excursions"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Excellent"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current mental health status?",
+        "expected_answer": "Positive"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary motivation for integrating wellness practices into mentoring?",
+        "expected_answer": "To set a good example and inspire young athletes"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What new recipe did the user try recently?",
+        "expected_answer": "Maple-glazed salmon"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to incorporating new recipes into their diet?",
+        "expected_answer": "Gradually introducing diverse recipes that fit with their health-focused approach"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for continuing their culinary exploration?",
+        "expected_answer": "Keep experimenting with new ingredients and techniques"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What themes does the user aim to convey through AI-generated content?",
+        "expected_answer": "Perseverance, passion, and the importance of community support"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific projects does the user hope to undertake with digital platforms?",
+        "expected_answer": "Projects that leverage digital platforms to reach a wider audience and inspire more young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies does the user plan to implement to manage opportunities and challenges?",
+        "expected_answer": "Time management and prioritization"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of board games does the user enjoy for strategic thinking?",
+        "expected_answer": "Advanced strategy board games"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use board games in mentoring sessions?",
+        "expected_answer": "As tools to teach strategic thinking and problem-solving"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's approach to balancing different types of games?",
+        "expected_answer": "A balanced approach to gaming can offer diverse benefits and keep the mind agile"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What type of music has the user recently discovered that resonates with them?",
+        "expected_answer": "Modern country hits"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific artist has the user found particularly resonant in their recent music exploration?",
+        "expected_answer": "Kacey Musgraves"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate music into their training philosophy?",
+        "expected_answer": "Creating playlists for training sessions and events to uplift spirits and motivate"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for introducing chess to their students?",
+        "expected_answer": "Starting with introductory sessions that highlight the strategic aspects of chess"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What challenge does the user anticipate in introducing chess?",
+        "expected_answer": "Getting students interested in a non-physical sport like chess"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the impact of chess on student development?",
+        "expected_answer": "Tracking improvements in strategic thinking and decision-making"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use films in mentoring sessions?",
+        "expected_answer": "As case studies to foster critical thinking and narrative analysis"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for measuring the success of mentoring practices?",
+        "expected_answer": "By observing engagement, feedback, and the athletes' ability to apply narrative analysis to real-life situations"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for evolving mentoring workshops?",
+        "expected_answer": "Integrating new films and narratives to keep content fresh and relevant"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user consider important in maintaining health goals while allowing indulgence?",
+        "expected_answer": "Setting priorities and boundaries"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate small indulgences into their routine?",
+        "expected_answer": "By integrating them into social contexts without compromising health goals"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific indulgence is the user considering adding to their diet?",
+        "expected_answer": "Soda"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current monthly income?",
+        "expected_answer": "$15,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current savings amount?",
+        "expected_answer": "$48,000"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for leveraging increased financial security?",
+        "expected_answer": "Invest more in mentoring projects and community engagements"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness practices does the user plan to integrate into mentoring programs?",
+        "expected_answer": "Guided meditation sessions"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for future retreats in terms of activities and focus?",
+        "expected_answer": "Holistic health, combining athletic training with mindfulness and relaxation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What potential collaborations is the user considering for retreats?",
+        "expected_answer": "Experts in nutrition and mental health"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific wellness practices does the user plan to emphasize in their mentoring programs?",
+        "expected_answer": "Mindfulness and regular exercise"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to integrate wellness practices into their daily routine?",
+        "expected_answer": "Starting with mindfulness exercises and ensuring time for regular physical activity"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating their consulting work with their mentoring goals?",
+        "expected_answer": "Creating a lasting impact in the sports community by inspiring young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to ensure that partnerships align with their long-term goals?",
+        "expected_answer": "By carefully evaluating potential partners to ensure their values align with mine"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's focus when planning to expand the scope of their initiatives?",
+        "expected_answer": "Aligning with personal values and long-term aspirations"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Under what condition does the user feel overwhelmed by new professional connections?",
+        "expected_answer": "When feeling the sheer number of connections is challenging to manage"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user feel is the impact of their professional network on their career journey?",
+        "expected_answer": "Emotional resonance and support"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific culinary experiences is the user planning to incorporate into their mentoring practices?",
+        "expected_answer": "Gourmet poutine's innovative flavors and toppings"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for integrating gourmet poutine into their regular cooking routine?",
+        "expected_answer": "Experimenting with different toppings and styles"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's vision for the impact of culinary exploration on mentoring goals?",
+        "expected_answer": "Helping athletes develop a mindset that values creativity and innovation"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific collaborations is the user looking forward to exploring?",
+        "expected_answer": "Collaborating with other mentors to develop comprehensive training programs for young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to measure the success of these training programs?",
+        "expected_answer": "By the positive impact on athletes' performance and their personal growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to market these specialized services to attract the right clients?",
+        "expected_answer": "Leveraging their networks and using targeted marketing strategies to reach potential clients in the sports industry"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for incorporating team-building exercises into their sports academy curriculum?",
+        "expected_answer": "Integrating these exercises can create a dynamic learning environment that fosters growth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What strategies is the user considering to ensure the success of their feedback mechanisms?",
+        "expected_answer": "Peer reviews and collaborative workshops for shared learning"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific technologies is the user considering for their sports academy?",
+        "expected_answer": "Wearable tech and virtual reality to provide immersive training experiences"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What music genres does the user prefer for emotional depth and storytelling?",
+        "expected_answer": "Alternative rock and modern country music"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific music genres does the user explore for emotional resonance?",
+        "expected_answer": "Alternative rock and modern country music"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "Why is the user considering adding cricket to their sports academy curriculum?",
+        "expected_answer": "The strategic depth and communal spirit of cricket could be very beneficial for young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific areas does the user hope to see growth through collaborations?",
+        "expected_answer": "Strategic thinking, teamwork, and adaptability among the athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to measure the impact of these initiatives on their athletes' development?",
+        "expected_answer": "Through regular feedback sessions and by observing their progress in various activities"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to use romantic comedies in mentoring sessions?",
+        "expected_answer": "Discussing themes of humor and warmth with young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific aspect of romantic comedies does the user think will resonate with mentees?",
+        "expected_answer": "Humor and warmth"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for measuring the impact of film discussions on mentees?",
+        "expected_answer": "Observing engagement and application of themes to sports and personal lives"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific cultural experiences is the user considering integrating into mentoring practices?",
+        "expected_answer": "Different cultural storytelling methods and philosophies"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What wellness practices does the user plan to incorporate into mentoring sessions?",
+        "expected_answer": "Yoga and meditation"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to introduce mindfulness practices to athletes?",
+        "expected_answer": "Starting with short mindfulness sessions during training camps and gradually building them into regular routines"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's primary focus during retirement?",
+        "expected_answer": "Focusing on personal health and family life"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for continuing to contribute to the sports community post-retirement?",
+        "expected_answer": "Mentoring young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to maintain their connection to the community post-retirement?",
+        "expected_answer": "Using AI-generated content"
+      }
+    ],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to integrate into their mentoring program through culinary experiences?",
+        "expected_answer": "Cultural exploration using food as a medium"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "How does the user plan to incorporate cultural elements into mentoring sessions?",
+        "expected_answer": "Introducing dishes from different cultures and discussing their stories and traditions"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current mental health status?",
+        "expected_answer": "Stressed"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's current physical health status?",
+        "expected_answer": "Good"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What does the user plan to use their retirement for?",
+        "expected_answer": "Engaging in activities that fulfill personal and professional aspirations"
+      }
+    ],
+    [],
+    [
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What is the user's plan for continuing to contribute to the sports community post-retirement?",
+        "expected_answer": "Mentoring young athletes"
+      },
+      {
+        "action": "WRITE",
+        "target_id": null,
+        "query": "What specific travel activities is the user interested in for cultural immersion?",
+        "expected_answer": "Cultural wellness retreats that offer a blend of relaxation and enrichment"
+      }
+    ]
+  ],
+  "extractions": [
+    [
+      {
+        "content": "User's name is Sharon Brown.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is Female.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was born on 1984-09-14.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is 41 years old.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User currently lives in Toronto.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's highest education level is Bachelor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's major is Sports Management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's personality type is INFJ.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is described as Strong Insight, Idealism, Meaning Seeker, Mentor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's family includes one parent who is deceased, one child, and one partner.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mother was born on 1962-09-14 and is a supportive figure who encouraged Sharon's sports career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's partner was born on 1980-09-14 and is a supportive partner involved in community work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's child was born on 2010-09-14 and is a young athlete following in Sharon's footsteps.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's life goal is to inspire and mentor young athletes across Canada by establishing a renowned sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's motivation for this goal is her life in sports has driven her to give back to the community by nurturing future athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to establish a sports academy, mentor 1000 young athletes, and produce national-level players.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is employed in the technology industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User works at Partnership Enterprise as a Senior Consultant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income is 11800 USD.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has 21900 USD in savings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User transitioned from baseball to the technology industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health is normal.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has no chronic diseases.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health is mildly abnormal.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is actively managing mental health through exercise and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has several important friends and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a colleague named LopezChristopher who helps with career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a friend named JacksonSharon who provides encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a neighbor named MooreDonald who shares a passion for sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a colleague named GonzalezLinda who enhances understanding of technology trends.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User dislikes golf, cricket, bowling, chess, and horror movies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers sports with more action and excitement, such as baseball.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes sports documentaries and action thrillers.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes energy drinks, soda, and spicy foods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers maple syrup-infused coffee, grilled salmon, poutine, and caesar salad.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes nature retreats and road trips across Canada.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes cruises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes fast food and puzzle games, virtual reality games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prefers baseball video games, strategy board games, and sports simulations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User likes rock music and country music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User dislikes classical music.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is retiring from Senior Consultant role at Partnership Enterprise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on health and start a sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is passionate about mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User needs to manage savings wisely and is considering a financial advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels confident managing finances with guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay active and engaged with the community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use experience to teach young athletes about teamwork and strategic thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes the academy will provide opportunities for young athletes to develop skills and gain confidence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering partnerships with local sports organizations and seeking sponsorships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a curriculum focusing on skill development, teamwork, and leadership.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes programs will empower athletes to excel in sports and contribute to their communities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will track athletes' progress and their community contributions to measure success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share regular updates with partners and sponsors to showcase progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes updates will encourage partners to continue supporting the mission.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to focus on building strong relationships with partners and improving programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to collaborate with more organizations and reach out to communities that could benefit from programs.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has a chronic health condition that has impacted their physical health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing on recovery and mental resilience due to their chronic condition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a sports background that instills strong discipline.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying to balance health needs with mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness and medical advice into their daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friend Sharon Jackson provides support and encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is determined to establish a sports academy as a long-term goal.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has explored new hobbies like yoga and meditation for health management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health status has changed from 'Normal' to 'Improving'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is applying sports discipline to health management strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is trying different strategies to balance health and mentoring activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate health practices into mentoring sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focusing more on health and mentoring rather than new hobbies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue focusing on health and gradually work towards establishing a sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate journaling into their routine for organization and reflection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to sharing experiences with supportive communities.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User formed a new support group with former colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User started a book club with former colleagues to explore literary interests.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plays sports games with Donald Moore.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User attends music concerts with Donald Moore.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is working on establishing a sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values connections and feels more connected than ever.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the journey and the people who are part of it.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to leave a positive impact and create a legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited for the future and looks forward to new opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the support and encouragement from the assistant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's guiding principles are hope and determination.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is in retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on health and relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aspires to establish a sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is enthusiastic about laying the groundwork for future endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is thinking about delving into yoga and meditation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes yoga and meditation can teach valuable lessons about discipline and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to connect with local sports clubs and schools to build partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to secure funding for the academy through grants and sponsorships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network offers support and advice.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks sponsors who are passionate about sports and education.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate technology like virtual training sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will track progress through feedback and performance metrics.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to produce national-level players and mentor thousands of young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain balance between personal well-being and professional aspirations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize gatherings and participate in community events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to instill values of teamwork, resilience, and respect.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in integrating golf into their sports academy curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use golf to teach strategic thinking and complement traditional sports like baseball and basketball.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to start with workshops to introduce the strategic aspects of golf to students.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering consulting with experts and former colleague Linda Gonzalez for insights on integrating golf.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to hold an open day to showcase the curriculum and engage potential students and parents.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will focus on the strategic learning benefits of golf and how they complement traditional sports skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to involve former colleagues and friends in brainstorming sessions and seek their feedback on the curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to inspire students to think strategically and appreciate the depth of various sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create an achievement board and host regular recognition events to celebrate student progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will encourage students to set personal goals and track their progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring other sports that offer unique learning opportunities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will evaluate potential new additions to the curriculum based on strategic and developmental benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the academy becoming a place where young athletes can grow and explore their full potential.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on providing quality coaching and fostering a supportive community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to research the latest training technologies and reach out to potential partners.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a curriculum that blends traditional coaching with modern technology and expert insights.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a film festival on May 15, 2026, where they watched a romantic comedy with traditional plots.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User attended a film festival on May 20, 2026, where they watched a romantic comedy that defied conventional plots.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore more romantic comedies as part of their leisure activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate storytelling elements into mentoring sessions at the sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions using stories to teach life lessons and resilience to young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate narrative influences into team-building activities and discussions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions these activities fostering a sense of camaraderie and mutual support among athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success through athlete feedback, performance improvements, and engagement in team activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate insights from film exploration into personal growth and leisure activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share insights with their social network and community to encourage others to explore diverse experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions organizing community events and discussions to foster shared learning and growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions these events enhancing personal growth and community engagement by fostering connections and inspiring new perspectives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is an athlete with a chronic health condition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses energy drinks to enhance performance during intense training sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering consulting a nutritionist to tailor diet and energy drink intake.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is researching supplements that support endurance and recovery.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes natural ingredients in supplements that support energy and recovery without adverse effects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering ingredients like electrolytes and adaptogens for recovery benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate natural ingredients into post-training nutrition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is timing intake of supplements to coincide with peak recovery periods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses fitness apps and wearable devices to monitor progress and adjust routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on metrics like heart rate, sleep quality, and recovery time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to adjust training intensity and nutrition based on insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is experimenting with training intensities and energy drink dosages.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User evaluates results based on performance improvements, energy levels, and overall well-being.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks feedback from peers and health professionals to validate findings.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees feedback as critical for refining strategy and aligning with evolving goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate feedback into routine by adjusting training and nutrition plans.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User values nature retreats for mental peace and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds tranquility in nature retreats to recharge and focus on life goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates nature retreats into their routine for balance and emotional support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health is supported by nature retreats, which help them stay grounded and connected to their life goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's emotional motivation includes seeking empathetic interaction through AI.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in healthy food alternatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys homemade burgers as a healthy option.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate homemade burgers into their regular diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to exploring other healthy recipes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds joy in discovering healthier versions of foods.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in balancing meals effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to make informed choices about their diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering consulting a nutritionist.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to inspire others with their journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to see how changes will impact their life and those they influence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for support and guidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to the future.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in puzzle games and board games for their cognitive benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate puzzle games into training sessions for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's long-term goal is to create a sustainable program that evolves with future athletes' needs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the sports academy as a hub of innovation and excellence in sports education.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure the success of partnerships by the positive impact on athletes and program improvement.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned from technology to sports mentorship.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career transition aligns with life goal of inspiring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses strategic planning skills from tech career in mentoring sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User engages in community engagement to foster personal growth among athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages AI-generated content to share journey and inspire others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network supports career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels fulfilled in new role as sports mentor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's entrepreneurial motivation is reflected in promoting sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has improved physical health from 'Affected' to 'Excellent' through regular exercise and balanced diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has stabilized mental health from 'Mildly Abnormal' to 'Exceptional' through mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network has been instrumental in supporting their health and wellness journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire young athletes to prioritize their health and well-being through their sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores new wellness strategies, philosophical approaches, culinary techniques, and artistic expressions as part of their wellness journey.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is involved in community projects through CommunityCircle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goal is to mentor 1000 young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is organizing workshops on physical and mental wellness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking to integrate new relationships into mentoring plans.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is balancing personal commitments with community involvement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is setting specific goals for mentoring plans and community projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to reach out to more community members for collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is identifying challenges in coordinating schedules and ensuring alignment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is finding regular meetings and open communication key for engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering expanding strategies to include collaborative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is envisioning projects focused on skill development and wellness for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure impact through feedback and tracking progress over time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering using surveys and assessments to gather detailed information.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has identified potential collaborators with expertise in data analysis and community engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's next steps involve reaching out to collaborators and discussing potential projects.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is committed to creating a lasting impact in the sports community through mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes community engagement and personal growth in mentoring role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds fulfillment in planning workshops and community events for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's journey from retirement to redefining career path highlights importance of community engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User receives encouragement from friends and colleagues, which motivates mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mentoring initiatives are supported by local sports community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's exploratory motivation drives testing of new strategies and philosophical approaches in mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides insights and encouragement for mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the potential of workshops and community events to inspire young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mentoring efforts are aligned with personal goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's initiatives require financial stability and resource management for sustainability.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's family and neighbors provide encouragement for mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mentoring initiatives foster a supportive environment for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's commitment to mentoring is evident in the way they align activities with personal goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mentoring initiatives have the potential to create a lasting impact in the sports community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network is instrumental in achieving life goals through mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User reflects on achievements over the past month, noting positive lifestyle changes and expansion of social network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels gratitude for community circle's support in transition to mentoring role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about planning workshops and community events for young athletes to inspire and foster personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aligns activities with life goals, finding deep fulfillment from mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes creative motivation's role in overcoming challenges and generating new ideas for sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels accomplishment and readiness for future endeavors, excited about what lies ahead.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to creating a lasting impact in sports community through mentoring, which is a core part of life goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User describes past month as a journey of growth and reflection, expressing gratitude for support and progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User looks forward to exploring more creative avenues and expanding the scope of sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User highlights creative process as instrumental in shaping vision for academy, noting it's a continuous evolution.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to see how workshops will inspire young athletes, focusing on nurturing their potential.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees workshops as a stepping stone towards achieving life goals, finding fulfillment in their impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes creative motivation as a key component of strategy, driving forward progress and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to embrace new challenges and opportunities, viewing it as an exciting phase of life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges support from social network as crucial in achieving goals, expressing gratitude for encouragement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on creating a lasting impact in sports community, which is at the heart of endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a music festival on December 13th, 2027.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User was captivated by an alternative rock band's performance at the festival.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's passion for sports resonates with the intensity and creativity of alternative rock music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate alternative rock into motivational playlists for workouts and mentoring sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by the diversity within rock music and its connection to live sports events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use alternative rock music to inspire creativity and energy in workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the energy and creativity of alternative rock will resonate with athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on the connection between alternative rock and sports culture for mentoring sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce dance elements as a creative exercise alongside sports culture.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music can bring people together and inspire new ideas.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of finding what resonates with athletes through music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions music reflecting athletes' competitive spirit to enhance engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to monitor engagement levels and feedback to assess musical integration impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to gradually introduce new music genres to keep sessions fresh and engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music encourages creativity and personal development in athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to provide opportunities for athletes to experiment with different music styles.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a live cricket match with friends, which changed their perception of the sport.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found cricket initially too lengthy and complicated but was captivated by the atmosphere and camaraderie at the live match.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate cricket into their sports academy due to its strategic depth and communal spirit.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire young athletes to explore different sports and reach national levels through their mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values inclusivity and seeks to ensure events are accessible to all backgrounds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in the power of community and the importance of adapting to change.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize workshops and community events to share experiences and explore various sports together.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses social engagements to overcome limitations in resources or accessibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a balance between live experiences and online platforms to enrich life experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User actively seeks feedback from the community to adjust plans and better meet their needs.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User appreciates friends' encouragement to explore horror movies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels accomplished in overcoming fears with horror films.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is broadening cinematic experiences with horror movies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's focus has been mainly on movies, with cooking not being a recent focus.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User indulged in soda during a friend's party, leading to reconsideration of strict beverage avoidance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balance and moderation in social contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User occasionally indulges in soda and wine during social gatherings.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in international travel for cultural and emotional fulfillment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User seeks to balance comfort of familiar landscapes with new experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to document travel experiences through a journal and blog.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to use travel experiences to inspire and mentor young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about cultural immersion, local cuisines, and traditional ceremonies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values personal growth through stepping out of comfort zones.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Advisor at Partnership Enterprise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is concerned about balancing professional responsibilities with personal goals, especially mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's savings increased from $21,900 to $30,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's monthly income increased from $0 to $15,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career description evolved from volunteering for community sports events to focusing on strategic initiatives and mentoring young professionals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health status improved from 'Affected' to 'Excellent'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health improved from 'Mildly Abnormal' to 'Exceptional'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to incorporate sports mentorship into their new role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in organizing workshops and seminars on leadership and teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in starting a mentorship program for young professionals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to maintain their sports legacy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in hosting weekend events for sports mentorship.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to stay connected with their community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to maintain their health.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in joining local clubs and groups.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in collaborating with local sports academies.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a cooking class focused on international cuisines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User learned to balance spicy flavors, which was a significant challenge.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring Indian and Thai cuisines due to their vibrant use of spices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with simple dishes and gradually incorporate more complex techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes creativity and patience in cooking can be applied to mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create workshops that encourage creativity and self-expression in mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to build a self-sustaining network where athletes support each other's growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to empower leaders within the group to facilitate activities and maintain engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to recognize leaders' efforts through awards and public acknowledgments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions a positive environment where everyone feels valued and motivated to contribute.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success through participant feedback, goal achievement, and overall growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use feedback to refine strategies and meet the evolving needs of the group.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to celebrate achievements with events that highlight successes and bring the community together.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to ensure inclusivity in celebrations by reflecting the group's diverse contributions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes inclusive celebrations will strengthen community bonds and motivate contributions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on fostering an environment of continuous learning and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a Senior Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on maintaining a structured routine that includes regular exercise, a balanced diet, and mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's health has stabilized.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network provides emotional and practical support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges limitations and uses available resources effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds mindfulness practices and a balanced diet particularly helpful.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue refining their routine by incorporating more varied exercises and exploring new mindfulness techniques.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees their social network as a source of encouragement and inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains connections through regular catch-ups and collaborative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates leveraging relationships for collaborative initiatives aligned with professional goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes collaborative initiatives could enhance health management practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User evaluates insights gained and incorporates them into their routine for maximum benefit.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees compensatory motivation as a key factor in overcoming challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes compensatory motivation will guide decisions and pursue opportunities aligned with goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring new projects at work that challenge them and offer growth while supporting health management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes a balanced routine and seeks support from their network to ensure health remains a top priority.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User was promoted to Senior Advisor at Partnership Enterprise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels grateful for colleagues and industry peers' support.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User collaborates on strategic initiatives with expanded professional network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire young athletes and become a renowned sports commentator.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI to optimize work efficiency and focus on mentoring young professionals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friends and colleagues provide emotional and practical support during career transition.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's network expands, offering collaboration opportunities and access to exclusive sports events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network for strategic partnerships and mentoring goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is developing a mentorship program for young athletes in Canada.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions the mentorship program growing to include workshops and community events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes network can provide resources and connections for the program's success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates sustainability as a challenge but is confident in overcoming it through partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees AI playing a role in managing partnerships through streamlined communication and project management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes collaborations will evolve into long-term partnerships benefiting young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is reaching out to organizations with similar values and goals to establish partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain regular communication and seek mutual growth and learning to nurture relationships.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a tech expo and tried the latest VR headset, which eliminated dizziness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes VR can be used for strategic thinking in sports training.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce VR into their sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering starting with simple VR-based exercises for strategic thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenges with accessibility and ease of use of VR technology.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to work with tech experts to ensure VR setup is user-friendly.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User foresees VR simulating real-world scenarios for decision-making and strategic skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes VR will make training more engaging and effective.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User received positive feedback from peers about VR in sports training.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to engage with tech experts and athletes to refine the VR training program.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions VR becoming a standard part of training, enhancing strategic thinking and engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to build partnerships with tech companies to keep the VR curriculum relevant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will measure success by improved athlete performance and engagement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees VR potential in rehabilitation, helping athletes recover with immersive exercises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to collaborate with healthcare professionals for VR-based rehabilitation programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions VR evolving to offer new ways to engage and train athletes effectively.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User focuses on balancing work and health with a structured routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates exercise, diet, and mindfulness into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User receives emotional and practical support from colleagues and friends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's professional network provides mentorship and support for career growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a chronic condition and has experienced ups and downs in managing it.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about managing work and health effectively.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is curious about new wellness approaches and how to integrate them into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating more mindfulness practices into their routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the support from their professional network.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in classical music and its benefits for mental clarity and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates classical music into their evening wind-down routine.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares their interest in classical music with friends, some of whom are surprised.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes their music preferences may influence other areas of their life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate classical music into workshops for young athletes to help them focus and relax.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores mindfulness techniques to combine with music for mental clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to measure the impact of their mentoring initiatives through feedback and observation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to improve focus and emotional resilience in young athletes through their initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand their mentoring initiatives to reach more young athletes across Canada.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to build partnerships with local sports clubs and educational institutions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain strong relationships with partners through regular check-ins and collaborative planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to create a network of support for young athletes through partnerships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure the success of their network through feedback, performance metrics, and personal growth assessments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on enhancing communication skills and staying open to new ideas to support their initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use communication skills to foster an inclusive and supportive environment for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers implementing group discussions and creative workshops to encourage expression and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User works at Partnership Enterprise in a strategic role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire young athletes through mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's instrumental motivation drives them to solve practical challenges efficiently.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User maintains a balance between work and health through exercise, diet, and mindfulness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's professional network has been crucial in career advancement, including promotion to Senior Advisor.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate cultural exploration insights into mentoring strategies.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's family has been a source of encouragement in career advancement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career growth aligns with life goals of inspiring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's strategic planning skills and leadership qualities are used in mentoring sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's travel experiences will provide new perspectives for the sports academy curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User joined a local bowling league.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's perception of bowling changed after joining the league.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friend suggested joining the bowling league.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use bowling as a tool for teaching strategic thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social motivation is a key factor in their enjoyment of the league.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in the importance of community involvement through sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds the competitive nature of bowling thrilling.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to integrate bowling into their mentoring activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's engagement with the league reinforces their belief in social signaling.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's friend played a pivotal role in shifting their perception of bowling.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's experience in the league has made bowling a valuable tool for mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys the sense of community and social interactions in the league.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's initial skepticism about bowling has been replaced by excitement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social motivation aligns with the league's emphasis on community involvement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's experience in the league has reinforced their belief in the importance of teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's engagement with the league has made bowling a source of personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in broader inspirational narratives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's interest in sports documentaries has decreased.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is seeking diverse sources of inspiration.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on creative expansion goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating insights from broader narratives into mentoring practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is balancing passion for sports with broader stories.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is on a personal growth journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring new narratives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to creative growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys maple syrup-infused coffee with vanilla.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds comfort in blending tradition with innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new flavors for coffee and culinary experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating cinnamon into coffee blends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is applying the balance of tradition and innovation in mentoring workshops.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to explore diverse perspectives and experiences in mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in incorporating chocolate or caramel into coffee blends.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering travel to Japan and Italy for cultural enrichment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring new music genres like classical and alternative rock.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to integrate new music genres into motivational playlists.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering new hobbies like yoga and meditation for balance and tranquility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to continue exploring culinary adventures.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is transitioning from a Senior Advisor at Partnership Enterprise to a Freelance Consultant.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's income has decreased from $15,000 to $12,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in sports management and mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to offer consulting services to sports academies and organizations focused on youth development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's savings amount is $32,000, providing a safety net for freelance endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's previous experiences have equipped them with strategic planning skills applicable to consulting projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate mentorship by offering guidance and support to organizations focused on youth development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions their freelance career evolving to include more diverse projects and collaborations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to balance work with personal growth by prioritizing projects that align with their values and interests.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User went on an adventure cruise that changed their perspective on cruises.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include adventure cruises in their travel routine for inspiration in mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares stories from adventure cruises to inspire young athletes to seek new challenges and explore.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds kayaking and hiking during the cruise to be memorable experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's physical health status improved from 'Stable' to 'Excellent'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status improved from 'Positive' to 'Excellent'.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is a freelance worker.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is integrating wellness practices into mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's social network supports their health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to integrate wellness practices into workshops for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes setting a good example is crucial for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is creating a supportive environment for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to growth and learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is grateful for the opportunity to mentor young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the future and the potential for impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys exploring new recipes and has recently tried a maple-glazed salmon from a Canadian recipe book.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in incorporating local Canadian ingredients into their meals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on maintaining a balance between new flavors and health benefits in their diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue experimenting with new recipes and creating their own.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds inspiration in creating meals that are both delicious and healthy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to share their culinary creations with friends, family, and possibly start a blog.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in exploring new technologies and methodologies to enhance mentoring and freelance work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates opportunities to expand reach and challenges in balancing multiple projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use feedback from audience and engagement metrics to assess content effectiveness.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to achieve goals reflecting significant impact in sports community and personal growth in freelance career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in exploring skills related to digital engagement and innovative content creation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to convey themes of perseverance, passion, and community support through content.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage digital platforms to reach wider audience and inspire young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values integrity, passion, and community support as guiding principles.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use AI-generated content to express identity and gain attention in social contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is optimistic about leveraging networks to create lasting impact in sports community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate feedback to refine strategies and meet needs of young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has partnerships with local sports teams.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a family that supports their career transitions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is committed to maintaining motivation and passion through connection with networks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has expanded professional networks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has long-time friends and colleagues who support them during career transitions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys advanced strategy board games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses board games to teach strategic thinking to young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to establish a renowned sports academy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values balance between different types of games.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds simple card games enjoyable for quick fun.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in holistic development for athletes.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User discovered new music during a road trip across Canada.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys modern country music with a blend of traditional themes and contemporary sounds.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found new artists whose songs impact mood and productivity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys Kacey Musgraves for her blend of tradition and modernity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's music preference aligns with goal of inspiring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create playlists for training sessions and events to uplift spirits and motivate.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants playlists to reflect individual stories and goals of athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions integrating music into daily routines as part of training philosophy.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges challenge of ensuring playlist diversity to cater to different tastes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to gather feedback through surveys and informal discussions during training breaks.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use feedback to tailor playlists reflecting popular choices and individual stories.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores music streaming platforms and AI tools to curate diverse playlists.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes music streaming platforms and AI tools will make training sessions more engaging and dynamic.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to see increased motivation and a stronger sense of community among athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use performance metrics and athlete feedback to evaluate success.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges challenge of ensuring data accurately reflects athletes' experiences.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User participated in a local chess tournament recently.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User found mental agility and strategic thinking in chess similar to tactics used in sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering incorporating chess into sports academy curriculum to develop strategic thinking in young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to start with introductory sessions highlighting strategic aspects of chess and its application to sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenge of getting students interested in non-physical sport like chess and plans to emphasize strategic benefits.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure impact of chess on students' development by tracking progress in strategic thinking and decision-making.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use assessments and feedback sessions to evaluate growth and celebrate achievements through recognition of improvements.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions long-term impact of chess on students' strategic thinking and decision-making skills, benefiting sports performance and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to keep adapting approach by incorporating new strategies and feedback from students to stay flexible and responsive.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering integrating more interactive activities and team-based challenges involving chess to make learning more engaging.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these activities will enhance teamwork and strategic thinking, helping students apply skills in sports and everyday life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to measure success by observing improvements in strategic thinking and teamwork during sports events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates challenge of maintaining student engagement over time and plans to address it by regularly updating activities and incorporating feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to evaluate long-term development by tracking improvements in strategic thinking and teamwork, aiming for students to apply these skills in various aspects of life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions sports academy as a place where young athletes can develop both physically and mentally, with chess playing a key role in enhancing strategic thinking and teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User prefers character-driven action thrillers for teaching narrative analysis and critical thinking to young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use films as case studies during mentoring sessions, focusing on narrative depth and character development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success of mentoring practices by athletes' engagement, ability to apply narrative analysis to real-life situations, and feedback on sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to develop workshops focusing on narrative analysis and critical thinking, using films as a central part of the curriculum.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User discusses incorporating soda into cheat days as a form of indulgence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentions discussions with a nutritionist about balancing indulgence and discipline.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User acknowledges the importance of moderation in maintaining health goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds value in combining nutritional guidance with mindfulness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels more confident in finding a balance between indulgence and discipline.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User appreciates the mental and emotional benefits of a balanced lifestyle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User feels at peace with their choices and the balance they've achieved.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is inspired by their journey and its potential to influence others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about the future of their journey and its potential for growth.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User's monthly income increased from $12,000 to $15,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's savings amount is $48,000.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is planning to organize workshops and events that focus on sports mentorship.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to focus on developing leadership skills and fostering a sense of community among young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success by the positive impact on the athletes and their ability to reach national levels in their sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to create a welcoming and inclusive atmosphere where athletes feel valued and supported.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's career description highlights the lucrative nature of their consultancy.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a wellness-focused nature retreat.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate guided meditation into mentoring programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate yoga sessions into mentoring programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes wellness practices help build resilience and improve focus in young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to organize retreats combining athletic training with mindfulness and relaxation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is researching locations and planning logistics for retreats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to gather feedback from participants to refine retreat activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to expand retreats to include diverse activities and collaborate with other mentors and experts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to partner with experts in nutrition and mental health for retreats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to include workshops and interactive sessions led by experts in retreats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to inspire young athletes to lead balanced and successful lives through mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is committed to fitness and balanced lifestyle practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's improved physical health supports professional endeavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to inspire young athletes through wellness practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a supportive social network that encourages health journey.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about pursuing projects in the culinary community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's structured routine includes regular exercise, mindfulness, and a balanced diet.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User involves network in projects for brainstorming and feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User sees network as collaborators and advisors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage network's expertise in event planning and community outreach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates mindfulness and regular exercise into mentoring programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes projects based on impact and feasibility.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User assesses project impact by considering community benefits and personal goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User allocates resources and time based on priority.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User monitors progress through regular check-ins and evaluations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses metrics like community engagement and personal satisfaction to evaluate progress.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User celebrates successes by acknowledging efforts and reflecting on impact.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is recognized in consulting industry as of September 5, 2033.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is recognized in financial industry as of September 5, 2033.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on projects that align with personal values and life goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to create impact in sports community through consulting work.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use consulting work to inspire young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate mentorship and community engagement into role.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to share experiences and insights with young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers integrating interactive workshops and community events into mentoring efforts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions events as platforms for young athletes to learn and grow.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to align events with values and goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use industry recognition to attract sponsors and partners.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on building relationships with organizations that prioritize mentorship and community development.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate partnerships into strategy by aligning with mentoring goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates needing additional resources in terms of funding and expertise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to carefully evaluate potential partners to ensure value alignment.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to maintain integrity of projects by staying true to values and long-term goals.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User expressed enthusiasm about future possibilities from new connections.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shared anecdotes about successful projects and strategic planning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User felt overwhelmed by the sheer number of connections.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasized the importance of emotional support from their professional network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User concluded the day with a renewed sense of purpose.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is eager to leverage their expanded network in the sports community.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a gourmet poutine festival and found it inspiring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to incorporate gourmet poutine's innovative flavors into their cooking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to experiment with different toppings and styles inspired by the festival.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes culinary exploration aligns with their life goals by fostering creativity and innovation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to use culinary experiences to encourage young athletes to think outside the box and embrace new challenges.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is a consultant with a focus on sports consulting.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has secured high-profile contracts, enhancing their reputation.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use networks to explore new opportunities aligned with consulting goals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is considering hosting workshops and community events to inspire young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand networks through community events to attract more clients.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is looking forward to collaborating with other mentors to develop training programs for young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures success of training programs by positive impact on athletes' performance and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User gathers feedback through surveys and direct interactions to improve programs.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand consulting services to include specialized consulting for sports organizations.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User leverages networks and targeted marketing to reach potential clients in the sports industry.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions marketing efforts leading to increased visibility and high-profile contracts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is exploring partnerships with other consulting firms to expand reach and services.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User identifies potential partners through industry conferences and networking events.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to leverage digital platforms to reach a wider audience and showcase expertise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates digital marketing by creating engaging content and using social media.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions digital marketing efforts leading to increased engagement and attracting more clients.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User transitioned from baseball video games to physically interactive sports activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on mentoring young athletes through real-life sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates team-building exercises and strategic games into mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates wellness practices like mindfulness and regular exercise.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use feedback loops for program improvement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers peer reviews and collaborative workshops for shared learning.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores new technologies like wearable tech and virtual reality for training.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User has shifted interest from rock music to alternative rock and modern country music.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds emotional depth and storytelling in alternative rock and modern country music resonates with their life goals and mentoring initiatives.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses music as a tool to express identity and gain attention in social contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User explores diverse cultural expressions to enrich mentoring practices and create a lasting impact.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is ready to continue exploring diverse cultural expressions and integrating them into daily routine.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is interested in incorporating cricket into sports curriculum to enhance strategic thinking.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use interactive sessions to teach strategic aspects of cricket through real-life scenarios.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes incorporating cricket will encourage critical and creative thinking in athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on sports curriculum but sees value in integrating different forms of expression.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to stay informed and engaged with the sports community to keep evolving.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions collaborations with others who share similar interests to enrich mentoring experience.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to see growth in strategic thinking, teamwork, and adaptability among athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures impact through regular feedback sessions and observing progress in activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes athletes gain confidence, resilience, and a love for learning.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys romantic comedies for their humor and warmth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses romantic comedies to discuss emotions and relationships with young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User finds romantic comedies helpful for connecting with others on a personal level.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User integrates different movie genres into mentoring practices.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User balances different genres to address emotional and motivational aspects of sports and life.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes diverse movie experiences enhance personal growth and mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to continue exploring genres by watching more films and discussing them with mentees.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User envisions discussions helping mentees develop critical thinking and emotional intelligence.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User measures impact by observing engagement and application of themes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to adapt approach based on observations to better suit mentees' needs.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User attended a cultural festival with wellness workshops, sparking a shift in travel preferences towards cultural wellness retreats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to share travel experiences and gain attention in social contexts.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to promote sports academy and gain recognition in sports community.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore cultural wellness retreats and integrate them into lifestyle for mentoring goals and personal growth.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about incorporating cultural storytelling methods and philosophies into mentoring.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce yoga and meditation practices to athletes for stress management and focus.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User intends to start with short mindfulness sessions during training camps and build into regular routines.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes these practices will support personal wellness journey for balance and clarity.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to enrich understanding of different cultures and perspectives to enhance interactions with athletes and colleagues.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use social media to share travel stories and reflections, highlighting lessons and insights.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to convey messages of growth, resilience, and cultural understanding through shared experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User hopes to cultivate empathy and adaptability for navigating diverse environments and relationships.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes empathy and adaptability will help better understand and support unique needs of each athlete.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited to explore cultural traditions in building team cohesion and enhancing communication among athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to introduce cultural activities and discussions during team-building exercises to encourage sharing of traditions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User anticipates stronger connections among athletes through cultural activities, improving teamwork and collaboration.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User retired from consulting career.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on personal health and family life post-retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values emotional support from social circle.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User considers mentoring young athletes post-retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to maintain community connection.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User interested in environmental conservation volunteering.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User reflects on career achievements and challenges.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User contemplates philosophical aspects of retirement.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is passionate about experimenting with new recipes and flavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses culinary creativity to inspire and connect with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to host cooking workshops to share culinary skills and inspire young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User incorporates cultural exploration into mentoring through food.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User emphasizes the importance of resilience, curiosity, and a growth mindset in both cooking and life.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User joined a competitive bowling league and found it thrilling, changing their perspective on bowling's complexity and teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to integrate bowling into their sports academy curriculum to teach strategic thinking and teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes the principles of strategy and teamwork are universal across sports.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will assess athlete progress through individual and team performance metrics, along with personal reflections.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User received positive feedback from athletes about the focus on strategy and teamwork.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to expand the academy's curriculum to include more diverse sports and refine the mentoring approach.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will collaborate with other coaches to develop a comprehensive program integrating each sport's unique aspects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on developing strategic thinking, teamwork, and resilience across all sports, drawing on bowling league experiences.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will evaluate program effectiveness through regular assessments, athlete feedback, and tracking progress over time.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to celebrate progress through recognition events, awards, and personal acknowledgments.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes celebrations will strengthen the academy's community, boost morale, and inspire athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will maintain positive momentum by setting clear goals, providing ongoing support, and encouraging open communication.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's goals include improving strategic thinking, fostering teamwork, and achieving personal bests in each sport.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User will use personalized training plans, regular feedback sessions, and motivational workshops to support athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User encourages athletes to view challenges as learning opportunities by promoting a growth mindset and celebrating effort.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to use team-building exercises, strategic games, and reflective journaling to promote a growth mindset.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is in retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is focused on mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in creative projects.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User relies on support network for stress management.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's physical health status is Good.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User's mental health status is Stressed.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User enjoys cooking and experimenting with new flavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to incorporate new recipes into weekly meals.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User shares culinary experiences with friends and family.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User mentors young athletes and encourages them to try new things.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in Mediterranean cuisine for its health benefits and vibrant flavors.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to host a get-together to showcase new dishes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User values feedback and uses it to refine recipes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is excited about exploring diverse culinary traditions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in global street food and its cultural significance.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User aims to broaden understanding of global cuisines for mentoring purposes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User believes in a holistic approach to mentoring, focusing on nutrition, culture, and life skills.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User wants to teach resilience, adaptability, and continuous learning to young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User tracks progress through regular check-ins and feedback sessions.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is open to adapting strategies based on feedback.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User plans to explore personalized nutrition plans and cultural elements in mentoring sessions.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ],
+    [
+      {
+        "content": "User is named Sharon.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is in retirement.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User enjoys family activities.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User engages in creative projects like painting and writing.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User uses AI-generated content to express identity and connect with others.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User focuses on mentoring young athletes.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User is interested in cultural wellness retreats.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User has a strong support network.",
+        "action": "WRITE",
+        "target_id": null
+      },
+      {
+        "content": "User prioritizes personal fulfillment and well-being.",
+        "action": "WRITE",
+        "target_id": null
+      }
+    ]
+  ],
+  "errors": [
+    {
+      "cycle": 1,
+      "error": "ValueError: WRITE requires query, expected_answer and no target_id"
+    }
+  ]
+}
